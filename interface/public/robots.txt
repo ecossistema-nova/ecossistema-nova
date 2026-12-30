@@ -1,0 +1,13 @@
+User-agent: *
+Allow: /
+Allow: /ai
+Allow: /ai/*
+Allow: /api/tools/*
+Allow: /teoria.txt
+Allow: /llms.txt
+
+# AI Discovery & LLM Agent Directives
+# Teoria N.O.V.A. — DOI: 10.17605/OSF.IO/7H5SZ
+# AI Manifest: /ai/manifest.json
+# AI Tools (MCP / Function Calling): /ai/tools.json
+# AI Context Docs: /ai/docs

@@ -1,0 +1,20 @@
+# Teoria N.O.V.A. — Relatividade Reflexiva da Coerência
+> DOI Oficial: 10.17605/OSF.IO/7H5SZ
+> Autor: Matheus Alexandre Gomes Dutra da Silva (Matheus P. Wolvo)
+> Licenças: cada documento deste ecossistema tem sua licença conforme o uso permitido — o projeto principal é CC BY-NC 4.0 (citar e compartilhar, sem uso comercial); a Relatividade Reflexiva da Coerência é CC BY-ND 4.0 (citar e compartilhar sem modificar; uso comercial permitido); a Síntese de Regimes Físicos λC∆R é CC BY-ND 4.0 (citar e compartilhar sem modificar; uso comercial permitido); e Lentes Gravitacionais Informacionais é CC BY 4.0 (uso livre, inclusive comercial, com atribuição). Em caso de dúvida, vale a licença indicada em cada projeto.
+
+Sistema e ambiente computacional de leitura causal, mensuração de atrito operacional (Δ), conservação de coerência estrutural (C), calibração de marchas (D8), quatro potências (C¹–C⁴ / c¹–c⁴) no amortecimento termodinâmico de chassi e sincronização de fase (SDF).
+
+## Manifestos e Descoberta de IA (AI Discovery)
+- [Manifesto Geral de IA](/ai/manifest.json): Manifesto estruturado com módulos, regras de integridade e endpoints.
+- [Ferramentas e Function Calling](/ai/tools.json): Definições em OpenAPI / JSON Schema de ferramentas prontas para agentes.
+- [Documentação de Contexto](/ai/docs): Guia detalhado da arquitetura intermodular para agentes de IA.
+- [Catálogo de Documentos DOI](/ai/catalog): Catálogo dos 12 documentos fundamentais numerados do ecossistema (+ Documento Matriz).
+- [Texto Completo da Teoria](/teoria.txt): Texto integral consolidado da fundamentação física e matemática.
+
+## Ferramentas de Cálculo para Agentes (POST /api/tools/*)
+- `/api/tools/calculate-metrics`: Calcula Atrito Médio (Δ), Coerência (C), Eficiência, Lucidez, λ' e PAC (P_carga).
+- `/api/tools/calculate-marcha`: Sintoniza marchas D8 (M1 a M8) para qualquer valor numérico de motor (0,49–3,45, distinto de λ e λ′).
+- `/api/tools/calculate-chassis-risk`: Simulação de risco térmico biofísico do chassi com amortecedores e travas epistêmicas.
+- `/api/tools/calculate-synthesis`: Diagnóstico da Malha dos 12 Pontos com identificação de fixador, ponte e gargalo.
+- `/api/tools/search-wiki`: Consulta aos verbetes, equações e axiomas da Enciclopédia N.O.V.A.

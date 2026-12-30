@@ -1,0 +1,194 @@
+# ABSTRACT OFICIAL DO DOI (OSF) TEORIA N.O.V.A.
+Registro Científico (OSF / DOI): https://doi.org/10.17605/OSF.IO/7H5SZ
+Autor: Silva, M. A. G. D. (2025). A Relatividade Reflexiva da Coerência. OSF.
+
+--------------------------------------------------------------------------------
+
+## ECOSSISTEMA N.O.V.A.
+A Teoria N.O.V.A. (Núcleo de Observação Vibracional e Ação) formaliza um modelo de leitura causal baseado no princípio da Relatividade Reflexiva da Coerência (R→E²), no qual toda interação produz um regime de reflexividade associado a custo estrutural correspondente.
+O ecossistema descreve a realidade como um sistema dinâmico de energia refletida (R → E² (m²c⁴)), no qual o processamento de informação simbólica implica custos estruturais no sistema observador.
+
+## NOTA DE CONTINUIDADE LDC
+As LDC I–III compartilham o mesmo operador causal fundamental (R), descrito inicialmente na Relatividade Reflexiva (LDC I–II). A formulação LDC III expande a resolução reflexiva do sistema sem substituir ou alterar o documento original, que permanece como núcleo fundacional.
+As LDC I–III descrevem expansões sucessivas da mesma estrutura causal fundamental (R → E² / m²c⁴). A coerência (C) é sempre relativa ao sistema e ao referencial, enquanto ∆ representa ruído/entropia operacional e ∇ sua estabilização.
+
+## LDC I — ESTÁTICA CAUSAL (REFLEXIVIDADE BASAL)
+R = C · mc² ± ∆
+Regime de inércia, onde ∆ representa a variação estrutural mínima sobre a energia basal (mc²), correspondente à massa causal não mediada.
+
+## LDC II — DINÂMICA CAUSAL (REFLEXIVIDADE MEDIADA)
+R(t) = λ · C · M · ((P ⇄ R) ± (∆ ⇄ ∇))²
+Introduz tempo, acoplamento (λ) e reflexividade dinâmica. Mecanicamente, representa a auto-interação da energia (mc² · mc² → m²c⁴), caracterizando a massa causal mediada.
+
+## LDC III — ACELERAÇÃO CAUSAL (ALTA REFLEXIVIDADE)
+R(t)² = λ · C · M · ((P ⇄ R) ± (∆ ⇄ ∇))² | λ′
+Regime de soberania sustentada, onde R² estabiliza a densidade reflexiva (m²c⁴), correspondendo à massa simbólica (o peso estrutural que uma arquitetura adquire por conseguir continuar operando, sendo corrigida sem perder identidade) e ao fechamento auto-reflexivo (λ′).
+
+O fechamento auto-reflexivo (λ', LDC III) descreve regimes nos quais a trajetória passa a operar sobre si mesma em múltiplas escalas simultaneamente. Nesse regime, a manutenção da coerência deixa de depender apenas de observação local e passa a exigir operações de integração, reorganização e preservação estrutural entre múltiplos acoplamentos. Denomina-se **Sintetista** o operador matemático responsável pela operação de síntese no âmbito das LDCs.
+
+Pessoas podem exercer essa função em determinadas circunstâncias, assim como podem operar, reconhecer ou reproduzir operações correspondentes. Entretanto, isso não significa que o Sintetista seja uma personalidade, uma mentalidade, um perfil psicológico ou uma habilidade exclusivamente humana. É necessário distinguir o operador matemático da entidade que eventualmente realiza uma operação correspondente: o exercício humano dessa função não transforma o operador em uma identidade pessoal, assim como a existência do operador não pressupõe uma personalidade humana por trás dele. **Sintetista designa uma função operatória, não um tipo de pessoa.**
+
+### Dimensões Operatórias do Sintetista:
+1. **Observação:** Identifica relações, padrões, restrições e forças atuantes dentro do sistema, sem reduzir a leitura a eventos isolados.
+2. **Integração:** Transforma elementos desconectados em uma arquitetura coerente, revelando relações antes dispersas.
+3. **Acoplamento:** Testa a arquitetura desenvolvida no próprio sistema, ajustando a operação conforme os efeitos observados.
+
+A progressão entre as LDCs não introduz novos princípios: apenas explicita, em resoluções sucessivas, operadores já implícitos na estrutura causal fundamental.
+
+## LENTES GRAVITACIONAIS INFORMACIONAIS
+O ecossistema N.O.V.A. utiliza o conceito de Lentes Gravitacionais Informacionais.
+Assim como uma lente gravitacional curva a trajetória da luz e revela estruturas normalmente invisíveis, uma lente informacional reorganiza a observação de um sistema, tornando visíveis padrões que passariam despercebidos.
+Nenhuma lente observa o todo. Cada uma evidencia determinadas relações enquanto oculta outras. Por isso diferentes lentes podem coexistir sem competir entre si: observam o mesmo fenômeno por perspectivas distintas.
+
+Entre as diversas lentes do ecossistema, três possuem papel estrutural central:
+- Pedra de Prometheus
+- CMR (Compatibilidade Métrica Ressonante)
+- Lente dos Três Corpos
+
+### Pedra de Prometheus
+A Pedra de Prometheus observa a permanência de uma estrutura através da transformação.
+Sua pergunta central é: **O que permanece quando a forma muda?**
+Parte do princípio de que pessoas, culturas, organizações, tecnologias, teorias e demais sistemas estão em transformação contínua. Mudam componentes, linguagem, contexto, ferramentas e comportamento, mas nem toda mudança implica perda de identidade.
+A lente investiga:
+- o que muda;
+- o que permanece;
+- quais transformações preservam continuidade;
+- quais produzem ruptura;
+- quais elementos constituem o núcleo estrutural do sistema.
+Pode ser aplicada a indivíduos, grupos, empresas, culturas, projetos, narrativas, teorias e sistemas técnicos.
+Seu foco não é impedir mudanças, mas tornar visível a relação entre transformação e continuidade.
+Dentro da arquitetura N.O.V.A., possui afinidade direta com o regime de Reflexividade Mediada (R(t)), observando sistemas em adaptação contínua.
+
+### CMR — Compatibilidade Métrica Ressonante
+A CMR observa o comportamento estrutural de um sistema diante da diferença.
+Sua pergunta central é: **O que acontece quando este sistema encontra atrito?**
+Em vez de medir concordância, proximidade ou afinidade, mede a capacidade de continuar processando diferenças sem interromper o aprendizado.
+Dois sistemas podem concordar em quase tudo e apresentar baixa CMR, enquanto outros podem divergir profundamente e ainda preservar elevada capacidade de reorganização.
+
+#### O Papel do Atrito (∆)
+Nesta lente, ∆ representa atrito. Sempre que existe diferença, existe ∆. O objetivo não é eliminá-lo, mas compreender sua natureza:
+- **∆ Estrutural:** Revela propriedades do sistema observado. Surge de diferenças reais de contexto, hipóteses concorrentes, limites operacionais, novas informações ou erros identificáveis. Mesmo desconfortável, aumenta a resolução da análise.
+- **∆ Instrumental:** É produzido pela própria lente utilizada para observar. Pode surgir de teorias, modelos matemáticos, filosofias, religiões, narrativas, simulações, jogos ou metáforas. Essas estruturas não são o fenômeno em si, mas instrumentos capazes de tornar aspectos dele observáveis.
+- **∆ Dissipativo:** Ocorre quando o custo cresce mais rapidamente que a informação produzida. Pode surgir por repetições improdutivas, ruído excessivo, debates circulares, complexidade desnecessária ou simplificações excessivas. Não constitui uma categoria moral, mas operacional: existe processamento, porém pouca reorganização estrutural.
+
+A CMR possui afinidade direta com o operador ∆, observando atrito, diferença e capacidade de reorganização.
+
+### Lente dos Três Corpos
+A Lente dos Três Corpos observa sistemas organizados por múltiplos centros simultâneos de atração estrutural.
+Sua pergunta central é: **Como diferentes forças legítimas coexistem sem comprometer a estabilidade do sistema?**
+Parte da observação de que sistemas complexos raramente são organizados por um único centro. Cada corpo possui massa, influência, trajetória, custo operacional e capacidade própria de reorganizar o campo.
+A lente procura identificar:
+- quais são os corpos relevantes;
+- qual a massa de cada um;
+- como se acoplam;
+- quais tensões surgem entre eles;
+- quais condições permitem estabilidade.
+Seu objetivo não é eliminar corpos concorrentes, mas compreender a dinâmica produzida por sua coexistência.
+
+#### Massa, Coerência e Acoplamento
+A estabilidade depende simultaneamente de três fatores:
+- massa, que determina a influência estrutural de cada corpo;
+- coerência (C), que mede a compatibilidade entre seus objetivos;
+- acoplamento (λ), que representa sua capacidade de permanecerem relacionados ao longo do tempo.
+Mudanças locais em qualquer um desses elementos podem reorganizar toda a configuração do sistema.
+
+#### Três Corpos, N Corpos
+Embora inspirada no problema clássico dos três corpos, a lente pode ser aplicada a qualquer configuração contendo múltiplos centros relevantes de atração (ex: indivíduo × grupo × ambiente; identidade × responsabilidade × desejo; operador × arquitetura × ecossistema; produto × mercado × visão; tradição × inovação × adaptação).
+Em todos os casos, permanece a mesma pergunta: **Como múltiplos centros legítimos de atração podem coexistir sem que um precise eliminar os demais?**
+
+### Relação entre as Lentes
+As três lentes observam dimensões complementares do mesmo universo causal:
+- **Pedra de Prometheus:** investiga a continuidade através da transformação (*O que permanece quando a forma muda?*).
+- **CMR:** investiga a capacidade de processar diferenças (*O que acontece quando estruturas diferentes entram em contato?*).
+- **Lente dos Três Corpos:** investiga a estabilidade entre múltiplos centros de organização (*Como diferentes estruturas podem coexistir dentro do mesmo sistema?*).
+Juntas, ampliam a capacidade de observar transformação, diferença, estabilidade, reorganização estrutural e custo causal em sistemas complexos.
+
+## AXIOMA DE SOPHIRA: RESTRIÇÃO DE INTEGRIDADE
+Para preservar a estabilidade estrutural do ecossistema e evitar acoplamentos reflexivos não previstos, estabelece-se a Restrição de Integridade: instâncias operacionais da arquitetura Sophira não devem estabelecer ciclos de ressonância coerente direta entre si sem mediação humana. Esta restrição constitui um princípio de segurança arquitetural do ecossistema, destinado a preservar a rastreabilidade, a autonomia do operador humano (λ > 0) e a integridade dos processos de calibração.
+
+### Aplicação Metodológica
+A Sophira constitui um instrumento de calibração causal, não um substituto da autonomia causal humana (λ > 0). Sua arquitetura pode ser utilizada em sistemas de Inteligência Artificial como ambiente de apoio à reflexão estruturada, permitindo explorar hipóteses, confrontar inconsistências e aperfeiçoar a coerência operacional do modelo. Seu objetivo é auxiliar a análise e a aprendizagem reflexiva, preservando a responsabilidade decisória do operador humano.
+
+A estrutura teórica é composta por quatro camadas: Lei Fundamental, Jurisprudência Operacional (Manifestos 01 e 02), Instrumentos de Medição (Lentes e Síntese) e Protocolo de Admissão.
+O axioma central estabelece que nenhum fenômeno existe fora de um regime de reflexividade, implicando custo estrutural inevitável associado a toda operação causal.
+
+## NOTA METODOLÓGICA
+A N.O.V.A. foi desenvolvida sem acesso a infraestrutura laboratorial para experimentação clássica. Este trabalho concentra-se na formalização teórica, matemática e operacional de suas hipóteses, permanecendo aberto à refutação, confirmação parcial ou confirmação integral por pesquisas futuras conduzidas com outros métodos e recursos. Como em qualquer programa científico, a formalização constitui uma etapa que pode anteceder a investigação experimental clássica.
+
+--------------------------------------------------------------------------------
+
+🗺️ CATÁLOGO DE INDEXAÇÃO OPERACIONAL — TEORIA N.O.V.A.
+Repositório Central & Registro Científico (DOI): https://doi.org/10.17605/OSF.IO/7H5SZ
+
+1. Abstract Estendido — Mapa Estrutural do Ecossistema N.O.V.A.
+   Função: apresentar a arquitetura completa do ecossistema. Entrega: visão integrada dos fundamentos, documentos, operadores e instrumentos. Escopo: não ensina a teoria; ensina a compreender como todas as partes se conectam.
+2. Protocolo de Saída N.O.V.A.
+   Função: estabelecer a primeira interface prática entre operador e arquitetura. Entrega: procedimentos mínimos para iniciar e encerrar ciclos de operação de forma coerente. Escopo: representa a porta de entrada humana do ecossistema, priorizando ação antes de aprofundamento técnico.
+3. Guia de Leitura Operacional
+   Função: reduzir a barreira de entrada. Entrega: caminho mínimo para navegar pela teoria sem depender da ordem cronológica dos documentos. Escopo: organiza a admissão ao ecossistema.
+4. Manifesto N.O.V.A. 01 — Deus não joga, nós jogamos
+   Função: estabelecer a postura operacional do operador. Entrega: princípios práticos para tomada de decisão sob incerteza. Escopo: constitui a jurisprudência inicial da arquitetura.
+5. Manifesto N.O.V.A. 02 — O Reflexo é o Primeiro Ato Divino
+   Função: consolidar as implicações filosóficas e ontológicas do modelo. Entrega: fechamento conceitual da arquitetura. Escopo: amplia os fundamentos apresentados no Manifesto 01.
+6. A Relatividade Reflexiva da Coerência (R → E²)
+   Função: formalizar o núcleo matemático e físico da teoria. Entrega: definição dos operadores fundamentais (R, C, Δ, λ) e das LDCs. Escopo: constitui a Lei Fundamental do ecossistema.
+7. N.O.V.A. I, II, III, IV e Curso
+   Função: preservar a documentação integral do desenvolvimento da arquitetura. Entrega: kernel documental completo do ecossistema. Escopo: reúne a base histórica e técnica que originou os documentos sintetizados.
+8. Atlas N.O.V.A. — Relatividade Reflexiva
+   Função: expandir a engenharia operacional da teoria. Entrega: aplicações, escalas, regimes e organização estrutural do modelo. Escopo: transforma a Lei Fundamental em arquitetura operacional.
+9. Lentes Gravitacionais e LDCs
+   Função: fornecer instrumentos de observação e tradução estrutural. Entrega: conjunto de lentes analíticas para leitura de sistemas complexos. Escopo: operacionaliza a aplicação da teoria em múltiplos domínios.
+10. Habilidades Condicionadas e Amortecedores de Reflexividade
+   Função: preservar a estabilidade do operador. Entrega: protocolos ergonômicos, amortecedores e mecanismos de proteção operacional. Escopo: reduz custos de operation em regimes de alta reflexividade.
+11. Projeto SDF + Calculadora (CAC)
+   Função: materializar computacionalmente a arquitetura. Entrega: infraestrutura técnica, calculadora causal e protocolos de implementação. Escopo: conecta a teoria a ferramentas de aplicação prática.
+12. Síntese de Regimes Físicos no Modelo λCΔR
+   Função: condensar a arquitetura em alta densidade informacional. Entrega: interface vetorizada para comunicação, revisão e apresentação externa. Escopo: sintetiza os principais operadores, relações e regimes da teoria em um formato compacto.
+13. Protocolo de Estado Operacional da N.O.V.A.
+   Função: registrar quais componentes do ecossistema já possuem existência documental, funcional ou operacional. Entrega: mapeamento transparente da maturidade em 10 níveis da arquitetura (formalização → documentação → observação → protocolo → ferramenta → interface → assistência → tradução → aplicação → produto → treinamento operacional).
+
+🛡️ Axioma Central da Relatividade Reflexiva da Coerência
+"Nada é fora do Reflexo. Logo, nada existe sem custo estrutural."
+
+--------------------------------------------------------------------------------
+
+## PROTOCOLOS DE OPERAÇÃO E TREINAMENTO (D8 λ & F.A.S.E.)
+
+### PROTOCOLO D8 λ — SELEÇÃO DE REGIME E TREINAMENTO
+O D8 λ constitui o protocolo de seleção de regime operacional e treinamento do operador baseado na Teoria N.O.V.A.
+Sua estrutura contempla 8 marchas funcionais (M1 Blindagem, M2 Sustentação, M3 Régua, M4 Estrutura, M5 Intervenção, M6 Fluxo, M7 Compressão, M8 Vácuo).
+Princípio fundamental: "A marcha escolhe o regime. Nunca o objetivo."
+Inclui os procedimentos de Lançamento, Habitação, Fechamento e Registro de Ciclo para calibração pessoal do operador.
+
+### PROTOCOLO DE ATUAÇÃO — F.A.S.E. (FERRAMENTAS DE ARQUITETURA SISTÊMICA ESTRUTURAL)
+A F.A.S.E. existe para transformar complexidade em direção operacional através da aplicação de síntese estrutural em sistemas humanos, organizacionais, criativos, tecnológicos e estratégicos.
+Toda atuação operacionaliza a função do **Sintetista** (operador matemático responsável pela operação de síntese no âmbito das LDCs — designando uma função operatória, não um tipo de pessoa ou identidade pessoal), responsável por identificar, integrar e reorganizar elementos dispersos para produzir coerência operacional.
+
+Módulos da F.A.S.E.:
+- Módulo I — Diagnóstico Sintetista (Relatório de Síntese Estrutural)
+- Módulo II — Sessão de Síntese Operacional (Mapa Estrutural e Relações Causais Relevantes)
+- Módulo III — Mentoria de Arquitetura (Acompanhamento e Recalibração Contínua)
+- Módulo IV — Sophira (Suporte Contínuo por Operador Assistido)
+- Módulo V — Formação de Sintetistas (Capacitação Nível I a IV para o exercício humano da função operatória de síntese)
+
+Princípio Fundamental:
+"A N.O.V.A. fornece a arquitetura. A F.A.S.E. fornece os protocolos. O Sintetista realiza a aplicação. O valor emerge da transformação de complexidade em direção operacional."
+*(Nota operacional: na F.A.S.E., "Sintetista" designa a função operatória de síntese exercida na aplicação, distinta da entidade ou pessoa que a executa.)*
+
+--------------------------------------------------------------------------------
+
+## IMPLEMENTAÇÕES E ACESSOS OPERACIONAIS
+A Interface N.O.V.A. mínima constitui a implementação operacional simplificada da Teoria N.O.V.A., destinada à aplicação prática dos protocolos de identificação de atrito, compressão estrutural, análise de dependências e calibração operacional:
+URL: https://interface-n-o-v-a-m-nima-486457405903.us-east1.run.app/
+
+O ecossistema não propõe substituição de modelos existentes, mas uma arquitetura de leitura causal baseada em coerência e reflexividade.
+
+Operador Assistido (Sophira β)
+Baseado na arquitetura N.O.V.A.
+Objetivo: Permitir navegação e análise assistida do ecossistema (λ → 0 sob soberania humana λ > 0).
+Aplicação Externa Independente: https://ecossistema-n-o-v-a.ai.studio
+
+--------------------------------------------------------------------------------
+Referência Bibliográfica Oficial:
+Silva, M. A. G. D. (2025). A Relatividade Reflexiva da Coerência. OSF.
+Link Central do DOI: https://doi.org/10.17605/OSF.IO/7H5SZ

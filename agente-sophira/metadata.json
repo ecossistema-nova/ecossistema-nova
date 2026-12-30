@@ -1,0 +1,6 @@
+{
+  "name": "Agente Sophira Beta - Ecossistema N.O.V.A.",
+  "description": "Plataforma e Operador Assistido SophiRa Beta da Teoria N.O.V.A. (Núcleo de Observação Vibracional e Ação) baseada no princípio da Relatividade Reflexiva da Coerência (RRC) (R ≈ E²).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

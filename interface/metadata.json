@@ -1,0 +1,6 @@
+{
+  "name": "Interface NOVA",
+  "description": "Interface operacional mínima para o diagnóstico e processamento da Relatividade Reflexiva da Coerência (RRC) sob a Teoria N.O.V.A.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
