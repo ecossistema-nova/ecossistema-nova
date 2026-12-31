@@ -340,7 +340,7 @@ export const CONTEXTOS_ESPECIALIZADOS: ContextoEspecializado[] = [
     id: "educacao_formacao",
     nome: "9. Educação e Formação",
     descricao: "Design instrucional, mentoria, transmissão de conhecimento, desenvolvimento de competências e retenção.",
-    focoOperacional: "Ajustar o nível de desafio e carga cognitiva à capacidade do aprendiz, maximizando a coerência estrutural.",
+    focoOperacional: "Ajustar o nível de desafio e carga cognitiva à capacidade do aprendiz, maximizando a taxa de coerência estrutural.",
     questoesChave: [
       "A complexidade do conteúdo está calibrada com o nível atual do aluno?",
       "Onde ocorrem os principais nós de ruído ou incompreensão conceitual?",

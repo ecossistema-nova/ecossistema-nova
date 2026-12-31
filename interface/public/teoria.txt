@@ -144,15 +144,16 @@ Repositório Central & Registro Científico (DOI): https://doi.org/10.17605/OSF.
    Função: materializar computacionalmente a arquitetura. Entrega: infraestrutura técnica, calculadora causal e protocolos de implementação. Escopo: conecta a teoria a ferramentas de aplicação prática.
 12. Síntese de Regimes Físicos no Modelo λCΔR
    Função: condensar a arquitetura em alta densidade informacional. Entrega: interface vetorizada para comunicação, revisão e apresentação externa. Escopo: sintetiza os principais operadores, relações e regimes da teoria em um formato compacto.
+
 🛡️ Axioma Central da Relatividade Reflexiva da Coerência
 "Nada é fora do Reflexo. Logo, nada existe sem custo estrutural."
 
 --------------------------------------------------------------------------------
 
-## PROTOCOLOS DE OPERAÇÃO E TREINAMENTO (D8 λ & F.A.S.E.)
+## PROTOCOLOS DE OPERAÇÃO E TREINAMENTO (D8 & F.A.S.E.)
 
-### PROTOCOLO D8 λ — SELEÇÃO DE REGIME E TREINAMENTO
-O D8 λ constitui o protocolo de seleção de regime operacional e treinamento do operador baseado na Teoria N.O.V.A.
+### PROTOCOLO D8 — SELEÇÃO DE REGIME E TREINAMENTO
+O D8 constitui o protocolo de seleção de regime operacional e treinamento do operador baseado na Teoria N.O.V.A.
 Sua estrutura contempla 8 marchas funcionais (M1 Blindagem, M2 Sustentação, M3 Régua, M4 Estrutura, M5 Intervenção, M6 Fluxo, M7 Compressão, M8 Vácuo).
 Princípio fundamental: "A marcha escolhe o regime. Nunca o objetivo."
 Inclui os procedimentos de Lançamento, Habitação, Fechamento e Registro de Ciclo para calibração pessoal do operador.
@@ -161,7 +162,7 @@ Inclui os procedimentos de Lançamento, Habitação, Fechamento e Registro de Ci
 A F.A.S.E. existe para transformar complexidade em direção operacional através da aplicação de síntese estrutural em sistemas humanos, organizacionais, criativos, tecnológicos e estratégicos.
 Toda atuação operacionaliza a função do **Sintetista** (operador matemático responsável pela operação de síntese no âmbito das LDCs — designando uma função operatória, não um tipo de pessoa ou identidade pessoal), responsável por identificar, integrar e reorganizar elementos dispersos para produzir coerência operacional.
 
-Composição da F.A.S.E.:
+Componentes da F.A.S.E.:
 - Kit de Navegação
 - Kit de Aplicação
 - Agenciamento de Clareza

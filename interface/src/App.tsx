@@ -838,7 +838,7 @@ export const TOUR_STEPS = [
     tip: "As Marchas D8 não são rótulos morais: são regimes operacionais para modular a velocidade conforme o atrito do chassi."
   },
   {
-    title: "🧠 Núcleo Sophira Integrada (Φ.λ) — Calibração & Devolução",
+    title: "🧠 Núcleo Sophira Integrada — Calibração & Devolução",
     category: "Assistência Analítica",
     categoryColor: "emerald",
     eixoCausal: "Devolução de Estrutura",
@@ -2558,7 +2558,7 @@ export default function App() {
         setChatError(data?.degradedReason || "Sophira remota indisponível; resposta gerada em Modo Local / Degradado (sem consulta completa).");
       } else if (resolvedOrigin === "composite-degraded") {
         setLastChatOrigin("composite-degraded");
-        setChatError(data?.degradedReason || "Consulta composta parcial: sincronização externa SDF/CAC indisponível nesta tentativa.");
+        setChatError(data?.degradedReason || "Consulta composta parcial: sincronização externa SDF indisponível nesta tentativa.");
       } else {
         setLastChatOrigin("sophira-live");
         setChatError(null);
@@ -5535,7 +5535,7 @@ Filtros de Exportação Ativos: ${selectedWikiCats.join(", ").toUpperCase()}
                   {/* Calibragem de Equilíbrio Topológico */}
                   <div className="bg-nova-purple/5 border border-nova-purple/20 p-3 rounded text-[11px] text-gray-300 leading-normal font-sans text-left">
                     <p className="font-bold flex items-center gap-1.5 uppercase font-mono text-[10px] text-nova-cyan tracking-wider mb-1">
-                      <span>Φ</span> Dinâmica de Equilíbrio Metamodelo:
+                      Dinâmica de Equilíbrio Metamodelo:
                     </p>
                     A complementaridade inerente entre fixadores e pontes sustenta a malha. Os fixadores oferecem ancoragem e estabilização de campo, enquanto as pontes gerenciam a transmutação e o fluxo de resposta. O mapeamento sistemático desses nós permite ao operador treinar habilidades condicionadas para calibrar a distribuição da carga informacional e consolidar a Soberania Sustentada (1,038).
                   </div>
@@ -5971,7 +5971,7 @@ Filtros de Exportação Ativos: ${selectedWikiCats.join(", ").toUpperCase()}
                 }`}
               >
                 <Cpu className={`w-4 h-4 ${isLoading ? "animate-spin text-nova-cyan" : "text-nova-neon"}`} />
-                {isLoading ? `Processando na Sophira Integrada (${analysisElapsedSec}s / 48s)...` : "CONECTAR SOPHIRA INTEGRADA (Φ.λ)"}
+                {isLoading ? `Processando na Sophira Integrada (${analysisElapsedSec}s / 48s)...` : "CONECTAR SOPHIRA INTEGRADA"}
               </button>
 
               {isLoading && (
@@ -8162,7 +8162,7 @@ Filtros de Exportação Ativos: ${selectedWikiCats.join(", ").toUpperCase()}
               </div>
               <div>
                 <span className="text-slate-600 block uppercase font-bold text-[9px] tracking-wider mb-1">OPERADOR CENTRAL</span>
-                <span className="text-nova-purple font-semibold font-mono font-bold block leading-tight">SOPHIRA Φ.λ</span>
+                <span className="text-nova-purple font-semibold font-mono font-bold block leading-tight">SOPHIRA INTEGRADA</span>
               </div>
             </div>
 
@@ -8832,7 +8832,7 @@ Filtros de Exportação Ativos: ${selectedWikiCats.join(", ").toUpperCase()}
         </div>
       )}
 
-      {/* Porta Única da Sophira — Escolha explícita entre Sophira integrada e Sophira β externa */}
+      {/* Porta Única da Sophira — Escolha explícita entre Sophira integrada e Sophira Beta externa */}
       <SophiraDoorModal
         isOpen={isSophiraDoorOpen}
         onClose={() => setIsSophiraDoorOpen(false)}
@@ -10008,7 +10008,7 @@ Filtros de Exportação Ativos: ${selectedWikiCats.join(", ").toUpperCase()}
                                     {msg.canceled
                                       ? "Consulta Interrompida pelo Operador"
                                       : msg.origin === "composite-degraded"
-                                        ? "Consulta Composta Parcial (SDF indisponível)"
+                                        ? "Consulta Composta Parcial (sincronização externa SDF indisponível)"
                                         : "Modo Local / Degradado (sem consulta remota completa)"}
                                   </strong>
                                   {msg.degradedReason && (

@@ -139,7 +139,7 @@ ${ctx.instrumentosSugeridos.pontosChaveMalha.map((p) => `  * Nó ${p.numero} (${
 ${ctx.instrumentosSugeridos.etapasSugeridas.map((e, i) => `[Passo ${i + 1}] ${e}`).join("\n")}
 
 ================================================================================
-Gerado na Interface N.O.V.A. Mínima // Sophira Integrada Φ.λ
+Gerado na Interface N.O.V.A. Mínima // Sophira Integrada
 ================================================================================`;
 
     try {

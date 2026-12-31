@@ -318,7 +318,7 @@ export const ProdutosServicosModal: React.FC<ProdutosServicosModalProps> = ({
             )}
           </div>
 
-          {/* Nota sobre Sophira β */}
+          {/* Nota sobre SophiRa Beta */}
           <div
             id="modal-info-servicos-sophira"
             className="p-3 rounded-xl bg-black/50 border border-slate-700/80 flex items-start gap-2"

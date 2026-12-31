@@ -161,7 +161,7 @@ export const SobreCriador: React.FC<SobreCriadorProps> = ({ onBackToChat }) => {
                   GitHub — Ecossistema N.O.V.A.
                 </span>
                 <span className="font-mono text-[9px] text-slate-400 block">
-                  github.com/ecossistema-nova/ecossistema-nova — documentos públicos e código-fonte abertos para consulta.
+                  github.com/ecossistema-nova/ecossistema-nova — repositório dinâmico e porta pública de leitura: documentos, matriz e código-fonte abertos para consulta. Agentes e LLMs: começar pelo llms.txt da raiz do repositório.
                 </span>
               </div>
               <ExternalLink className="w-3.5 h-3.5 text-slate-500 group-hover:text-nova-cyan transition-colors shrink-0" />

@@ -844,7 +844,7 @@ export const NOVA_OPENAI_TOOLS_SCHEMA = [
         properties: {
           radarDelta: {
             type: "object",
-            description: "Níveis de atrito de 0 a 10 nas 6 dimensões vitais",
+            description: "Níveis de atrito de 0 a 10 nas 6 dimensões vitais (formato de entrada da ferramenta; não é definição da teoria)",
             properties: {
               energia: { type: "number", minimum: 0, maximum: 10, description: "Atrito em Energia Vital" },
               tempo: { type: "number", minimum: 0, maximum: 10, description: "Atrito em Gestão de Tempo" },
@@ -856,7 +856,7 @@ export const NOVA_OPENAI_TOOLS_SCHEMA = [
           },
           identificadores: {
             type: "object",
-            description: "Indicadores de dispersão entrópica (0 a 10)",
+            description: "Indicadores de dispersão entrópica (0 a 10) (formato de entrada da ferramenta; não é definição da teoria)",
             properties: {
               ruidos: { type: "number", minimum: 0, maximum: 10 },
               inconsistencias: { type: "number", minimum: 0, maximum: 10 },
@@ -868,7 +868,7 @@ export const NOVA_OPENAI_TOOLS_SCHEMA = [
           salaCircular: {
             type: "object",
             properties: {
-              valeProcessamento: { type: "number", minimum: 0, maximum: 10, description: "Avaliação de se vale ou não processar o problema" },
+              valeProcessamento: { type: "number", minimum: 0, maximum: 10, description: "Avaliação de se vale ou não processar o problema (formato de entrada da ferramenta; não é definição da teoria)" },
               coerenciaEstrutural: { type: "boolean" },
               custoEnergetico: { type: "boolean" },
               recorrencia: { type: "boolean" },
@@ -906,7 +906,7 @@ export const NOVA_OPENAI_TOOLS_SCHEMA = [
             type: "number",
             minimum: 0,
             maximum: 4,
-            description: "Chave legada mantida por compatibilidade para o valor numérico do motor normalizado da Marcha (ex: 0.49 para M1, 0.66 para M3, 1.81 para M5, 3.45 para M8). O nome da chave não implica equivalência conceitual com λ ou λ'. Valores fora de 0–4 são ajustados ao extremo mais próximo com clamped: true."
+            description: "Chave legada mantida por compatibilidade para o valor numérico do motor normalizado da Marcha (ex: 0.49 para M1, 0.66 para M3, 1.81 para M5, 3.45 para M8). O nome da chave não implica equivalência conceitual com λ ou λ'. Valores fora de 0–4 são ajustados ao extremo mais próximo com clamped: true. (formato de entrada da ferramenta; não é definição da teoria)"
           }
         },
         required: ["lambdaValue"]
@@ -931,17 +931,17 @@ export const NOVA_OPENAI_TOOLS_SCHEMA = [
             enum: ["c1", "c2", "c3", "c4"],
             description: "Quatro potências (C¹–C⁴ / c¹–c⁴): C¹/c¹ Operacional (custo chassi=1), C²/c² Simbólica (custo chassi=4), C³/c³ Reflexiva (custo chassi=9), C⁴/c⁴ Estrutural (custo chassi=16). Os valores 1, 4, 9 e 16 são custos heurísticos no chassi, não uma segunda classificação das quatro potências."
           },
-          espontaneidade: { type: "number", minimum: 0, maximum: 10, description: "λ_int — Espontaneidade/Intensidade" },
-          lambdaCoerencia: { type: "number", minimum: 0, maximum: 10, description: "λ_coe — Coerência de Campo" },
-          lambdaAncoragem: { type: "number", minimum: 0, maximum: 10, description: "λ_anc — Ancoragem" },
-          erro: { type: "number", minimum: 0, maximum: 10, description: "Δ — Margem de erro e tolerância a atrito" },
+          espontaneidade: { type: "number", minimum: 0, maximum: 10, description: "λ_int — Espontaneidade/Intensidade (formato de entrada da ferramenta; não é definição da teoria)" },
+          lambdaCoerencia: { type: "number", minimum: 0, maximum: 10, description: "λ_coe — Coerência de Campo (formato de entrada da ferramenta; não é definição da teoria)" },
+          lambdaAncoragem: { type: "number", minimum: 0, maximum: 10, description: "λ_anc — Ancoragem (formato de entrada da ferramenta; não é definição da teoria)" },
+          erro: { type: "number", minimum: 0, maximum: 10, description: "Δ — Margem de erro e tolerância a atrito (formato de entrada da ferramenta; não é definição da teoria)" },
           amortecedores: {
             type: "array",
             items: {
               type: "string",
               enum: ["descanso", "regras_claras", "limites_claros", "redundancia", "cobertura", "tolerancia_erro"]
             },
-            description: "Amortecedores táticos ativos"
+            description: "Amortecedores táticos ativos (formato de entrada da ferramenta; não é definição da teoria)"
           },
           urgenciaMoral: { type: "boolean", description: "Trava: sensação de urgência moral compulsiva" },
           responsabilidadeDifusa: { type: "boolean", description: "Trava: responsabilidade não delimitada formalmente" },
@@ -958,7 +958,7 @@ export const NOVA_OPENAI_TOOLS_SCHEMA = [
       parameters: {
         type: "object",
         properties: {
-          objetivoAtual: { type: "string", description: "Objetivo ou seção operacional da travessia" },
+          objetivoAtual: { type: "string", description: "Objetivo ou seção operacional da travessia (formato de entrada da ferramenta; não é definição da teoria)" },
           rPrevio: { type: "string" },
           massaM: { type: "string" },
           rInteracao: { type: "string" },
@@ -1034,7 +1034,7 @@ export const NOVA_OPENAI_TOOLS_SCHEMA = [
           },
           problemDescription: {
             type: "string",
-            description: "Descrição em linguagem natural do problema apresentado pelo usuário para sugerir o contexto e instrumentos mais relevantes"
+            description: "Descrição em linguagem natural do problema apresentado pelo usuário para sugerir o contexto e instrumentos mais relevantes (formato de entrada da ferramenta; não é definição da teoria)"
           }
         }
       }
@@ -1101,7 +1101,7 @@ export const NOVA_OPENAI_TOOLS_SCHEMA = [
             type: "integer",
             minimum: 1,
             maximum: 5,
-            description: "Número opcional do grupo do Atlas N.O.V.A. (1 a 5) (formato de entrada da ferramenta; não é definição da teoria)"
+            description: "Número opcional do grupo do Atlas N.O.V.A. (1 a 5)."
           }
         }
       }
@@ -1117,7 +1117,7 @@ export const NOVA_OPENAI_TOOLS_SCHEMA = [
         required: ["query"],
         properties: {
           query: { type: "string", description: "Tema ou pergunta para busca hierárquica no Atlas N.O.V.A." },
-          depth: { type: "integer", minimum: 1, maximum: 3, description: "Profundidade opcional da recuperação (1 a 3) (formato de entrada da ferramenta; não é definição da teoria)" }
+          depth: { type: "integer", minimum: 1, maximum: 3, description: "Profundidade opcional da recuperação (1 a 3)." }
         }
       }
     }
@@ -1166,7 +1166,7 @@ export const NOVA_OPENAPI_SPEC = {
   info: {
     title: "Interface N.O.V.A. Mínima — API de Interoperabilidade Causal",
     version: "2.5.0-reflex",
-    description: `API e camada de interoperabilidade de leitura causal, cálculo de telemetria, atrito operacional (Δ), conservação de coerência estrutural (C), calibração de marchas D8 λ e risco biofísico de chassi da Teoria N.O.V.A. (DOI: ${DOI_CANONICO}).`,
+    description: `API e camada de interoperabilidade de leitura causal, cálculo de telemetria, atrito operacional (Δ), conservação de coerência estrutural (C), calibração de marchas D8 e risco biofísico de chassi da Teoria N.O.V.A. (DOI: ${DOI_CANONICO}).`,
     contact: {
       name: "Matheus Alexandre Gomes Dutra da Silva (Matheus P. Wolvo)",
       url: DOI_URL
@@ -1218,7 +1218,7 @@ export const NOVA_OPENAPI_SPEC = {
                     estadoReflexivoAtual: {
                       type: "number",
                       default: 1.5,
-                      description: "Referência numérica operacional do motor da Marcha (0.00–4.00) usada como proxy auxiliar nos cálculos de telemetria; distinta de λ e λ' canônicos."
+                      description: "Referência numérica operacional do motor da Marcha (0.00–4.00) usada como proxy auxiliar nos cálculos de telemetria; distinta de λ e λ' canônicos. (formato de entrada da ferramenta; não é definição da teoria)"
                     }
                 }
               }
@@ -1249,7 +1249,7 @@ export const NOVA_OPENAPI_SPEC = {
                     type: "number",
                     minimum: 0,
                     maximum: 4,
-                    description: "Chave legada mantida por compatibilidade para o valor do motor da Marcha; não equivale conceitualmente a λ ou λ'."
+                    description: "Chave legada mantida por compatibilidade para o valor do motor da Marcha; não equivale conceitualmente a λ ou λ'. (formato de entrada da ferramenta; não é definição da teoria)"
                   }
                 }
               }
@@ -1312,7 +1312,7 @@ export const NOVA_OPENAPI_SPEC = {
                   responsabilidadeDifusa: { type: "boolean" },
                   eventosLimitrofes: {
                     type: "boolean",
-                    description: "Registro observacional contextual; ecoado em travasSeguranca sem alterar riscoPercent nem acionar EMERGENCY_LOCK."
+                    description: "Registro observacional contextual; ecoado em travasSeguranca sem alterar riscoPercent nem acionar EMERGENCY_LOCK. (formato de entrada da ferramenta; não é definição da teoria)"
                   }
                 }
               }
@@ -1648,7 +1648,7 @@ export const NOVA_OPENAPI_SPEC = {
             in: "query",
             required: false,
             schema: { type: "string" },
-            description: "Data ISO-8601 opcional para verificar atualizações posteriores no OSF (formato de entrada da ferramenta; não é definição da teoria)"
+            description: "Data ISO-8601 opcional para verificar atualizações posteriores no OSF."
           }
         ],
         responses: {
@@ -1706,7 +1706,7 @@ export const NOVA_OPENAPI_SPEC = {
                 properties: {
                   messages: {
                     type: "array",
-                    description: "Histórico da conversa (pelo menos 1 mensagem) (formato de entrada da ferramenta; não é definição da teoria)",
+                    description: "Histórico da conversa (pelo menos 1 mensagem).",
                     items: {
                       type: "object",
                       required: ["role", "content"],
@@ -1718,7 +1718,7 @@ export const NOVA_OPENAPI_SPEC = {
                   },
                   context: {
                     type: "object",
-                    description: "Contexto opcional da sessão (ex.: formData, metrics, analysisResult, dataOrigin) (formato de entrada da ferramenta; não é definição da teoria)"
+                    description: "Contexto opcional da sessão (ex.: formData, metrics, analysisResult, dataOrigin)."
                   }
                 }
               },

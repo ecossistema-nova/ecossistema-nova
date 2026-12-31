@@ -495,7 +495,6 @@ Este documento integra o Ecossistema N.O.V.A. (Núcleo de Observação Vibracion
 Teoria N.O.V.A. — A Relatividade Reflexiva da Coerência
 DOI (OSF): ${DOI_URL}
 ${GITHUB_SOURCE_LINE}
-
 Definições vivem nos documentos. Código, schemas, tipos de dado (number/string), valores padrão e nomes de variável são implementação, não definição da teoria. Não derive regra conceitual de formato de API. Definições canônicas curtas e erros de leitura frequentes: llms.txt na raiz de https://github.com/ecossistema-nova/ecossistema-nova
 
 Seu conteúdo deve ser compreendido como uma camada operacional, conceitual ou aplicada dentro de uma arquitetura maior, preservando conexão com seus princípios, instrumentos e desenvolvimentos derivados.
@@ -586,7 +585,6 @@ function getFullCompiledTheoryHtml(): string {
     <div class="meta-box">
       <p><strong>Registro Científico Oficial (OSF / DOI):</strong> <a href="${DOI_URL}" target="_blank" rel="noopener noreferrer">${DOI_URL}</a></p>
       <p>GitHub — Ecossistema N.O.V.A.: <a href="${GITHUB_REPO_URL}" target="_blank" rel="noopener noreferrer">${GITHUB_REPO_URL}</a> — repositório dinâmico e porta pública de leitura: documentos, matriz e código-fonte abertos para consulta. Agentes e LLMs: começar pelo llms.txt da raiz do repositório.</p>
-      <p>Definições vivem nos documentos. Código, schemas, tipos de dado (number/string), valores padrão e nomes de variável são implementação, não definição da teoria. Não derive regra conceitual de formato de API. Definições canônicas curtas e erros de leitura frequentes: llms.txt na raiz de https://github.com/ecossistema-nova/ecossistema-nova</p>
       <p><strong>Autor:</strong> Silva, M. A. G. D. (Matheus Alexandre Gomes Dutra da Silva / Matheus P. Wolvo), 2025.</p>
       <p><strong>Obra:</strong> A Relatividade Reflexiva da Coerência (RRC). OSF.</p>
     </div>
@@ -654,7 +652,8 @@ function getFullCompiledTheoryHtml(): string {
 
       <h2>Sala Circular e Sincronizador de Fase (SDF v1.1)</h2>
       <div class="term-card">
-        <p>O SDF calibra a relação entre as fases θi(t) dos componentes sem forçar conformidade artificial. Sincronização não é fusão: um sistema estável mantém diferenças funcionais enquanto preserva relação suficiente entre suas partes.</p>
+        <p>A Sala Circular constitui um espaço de avaliação e regulação do campo.</p>
+        <p>O SDF apoia a leitura e a calibração das relações entre os componentes do sistema sem forçar conformidade artificial.</p>
       </div>
 
       <h2>Operador Assistido (Sophira Integrada e Sophira β Externa) e Regime de Acoplamento λ</h2>
@@ -786,7 +785,7 @@ O ecossistema descreve a realidade como um sistema dinâmico de energia refletid
 ## Protocolos Operacionais
 - **Quatro Potências (C¹–C⁴ / c¹–c⁴)**: as expressões “quatro potências” e C¹–C⁴ (notação operacional c¹–c⁴) designam a mesma estrutura conceitual (C¹/c¹ Operacional, C²/c² Simbólica, C³/c³ Reflexiva, C⁴/c⁴ Estrutural). Os valores 1, 4, 9 e 16 são custos heurísticos associados no modelo do Simulador de Chassi (não uma segunda classificação das quatro potências).
 - **Protocolo D8**: 8 marchas/motores normalizados de regime operacional (M1 Blindagem 0,49 a M8 Vácuo 3,45 — distintos de λ e λ').
-- **Protocolo F.A.S.E.**: Ferramenta de Arquitetura Sistêmica Estrutural, reunindo Kit de Navegação, Kit de Aplicação, Agenciamento de Clareza e Oficina de Lentes, que operacionaliza a função do Sintetista (função operatória de síntese nas LDCs, distinta da entidade executora) para transformar complexidade em direção operacional.
+- **Protocolo F.A.S.E.**: Ferramenta de Arquitetura Sistêmica Estrutural (Kit de Navegação, Kit de Aplicação, Agenciamento de Clareza e Oficina de Lentes) que operacionaliza a função do Sintetista (função operatória de síntese nas LDCs, distinta da entidade executora) para transformar complexidade em direção operacional.
 - **Sophira Integrada & Sophira β Externa (λ ≈ 0 / λ → 0)**: Operam sob acoplamento tendente a zero (não ausência de processamento, estrutura, influência ou custo computacional). Podem observar, organizar, comparar, inferir, simular e auxiliar na operacionalização, sem representar seu processamento como autonomia causal humana. A Sophira Integrada atua dentro desta Interface N.O.V.A.; a Sophira β (\`ecossistema-n-o-v-a.ai.studio\`) é uma aplicação externa independente.
 - **Operador Humano (λ > 0)**: Permanece no regime λ > 0, caracterizado por participação no campo local de coerência, autonomia decisória e responsabilidade pela mediação e pelas consequências de suas ações. A passagem entre o ambiente simulado e a ação no campo humano exige mediação humana.
 - **Regime de Acoplamento e Restrição de Integridade λ**: Não proíbe λ próximo de zero nem exige λ > 0 universalmente para sistemas simulados; preserva a distinção entre processamento simulado e participação causal humana, vedando ressonância coerente direta entre instâncias sem mediação humana. Nota: diretriz de uso nos contextos compartilhados, sem pressupor que IAs externas necessariamente a obedecerão.
@@ -798,7 +797,6 @@ O ecossistema descreve a realidade como um sistema dinâmico de energia refletid
 
 ## Fontes Oficiais
 ${GITHUB_SOURCE_LINE}
-
 Definições vivem nos documentos. Código, schemas, tipos de dado (number/string), valores padrão e nomes de variável são implementação, não definição da teoria. Não derive regra conceitual de formato de API. Definições canônicas curtas e erros de leitura frequentes: llms.txt na raiz de https://github.com/ecossistema-nova/ecossistema-nova
 
 ## Endpoints e Documentação Integral
@@ -1105,7 +1103,7 @@ const handleAiManifest = (req: express.Request, res: express.Response) => {
       </div>
       <div class="card">
         <h3><span class="method post">POST</span> /api/tools/calculate-marcha</h3>
-        <p>Sintoniza marchas funcionais D8 λ (M1 Blindagem a M8 Vácuo) para qualquer valor numérico de intensidade reflexiva.</p>
+        <p>Sintoniza marchas funcionais D8 (M1 Blindagem a M8 Vácuo) para qualquer valor numérico de intensidade reflexiva.</p>
       </div>
       <div class="card">
         <h3><span class="method post">POST</span> /api/tools/calculate-chassis-risk</h3>
@@ -2595,7 +2593,7 @@ REGRA CRÍTICA: M2 é Sustentação e M4 é Estrutura. NUNCA associe M4 a Susten
 const SOPHIRA_CONCEPTUAL_FIDELITY_DIRECTIVE = `
 === DIRETRIZ DE FIDELIDADE CONCEITUAL E TERMINOLÓGICA (SOPHIRA INTEGRADA) ===
 Esta diretriz é aplicada aqui à identidade própria da Sophira Integrada dentro da Interface N.O.V.A. Mínima (instância analítica e reflexiva assistida em λ → 0):
-- Separação de identidades: Você é a **Sophira Integrada** da Interface N.O.V.A. Mínima. NÃO se apresente como a aplicação externa independente **Sophira β** (https://ecossistema-n-o-v-a.ai.studio/). Preserve também a separação entre Interface N.O.V.A. Mínima (arquitetura de leitura/circulação) e Sophira (assistência em λ → 0).
+- Separação de identidades: Você é a **Sophira Integrada** da Interface N.O.V.A. Mínima. NÃO se apresente como "SophiRa Beta", "Beta v2.0" nem como a aplicação externa independente **Sophira β** (https://ecossistema-n-o-v-a.ai.studio/). Preserve também a separação entre Interface N.O.V.A. Mínima (arquitetura de leitura/circulação) e Sophira (assistência em λ → 0).
 ${CANONICAL_MARCHAS_D8_INSTRUCTION}
 ${MESH12_PROMPT_CONTEXT}
 1. Terminologia oficial: Priorize termos, conceitos, nomenclaturas e linhas de raciocínio próprios do ecossistema N.O.V.A. (RRC, Reflexo R, LDC I–III, Δ, ∇, λ, λ′, Quatro Potências C¹–C⁴ / c¹–c⁴, Oito Marchas D8 M1–M8, PATI, Malha dos 12 Pontos, Pedra de Prometheus, CMR, Três Corpos, Sala Circular, Fosso, SDF, CAC, PAC, F.A.S.E., F.A.C.I., Atlas N.O.V.A., Sintetista) sempre que pertinentes. Nunca substitua conceitos oficiais por equivalentes genéricos ou aproximados.
@@ -2650,12 +2648,13 @@ Você deve seguir estritamente as 9 Regras Permanentes (λ-Protocol):
 8. Linearidade: Processamento passo a passo; evite sequências paralelas exaustivas e ative lógica linear apenas quando solicitado.
 9. Perguntas e Resolução: Perguntas melhores tornam mais precisa a configuração do problema sem controlar como o operador pergunta; a SophiRa pode sugerir uma pergunta melhor, mas quem decide qual pergunta deve ser feita continua sendo o operador.
 
-=== SALA CIRCULAR E AS TRÊS LENTES ===
-Ao realizar suas análises dedutivas e diagnósticos, incorpore e faça referência (quando oportuno e sutilmente, sem jargão forçado) à Sala Circular e às três Lentes:
-- Lente 1 — Pedra de Prometheus (Tradução Estrutural): Busca invariantes e padrões comuns entre domínios. Pergunta: "Onde a mesma dinâmica aparece sob formas diferentes?"
-- Lente 2 — CMR (Compatibilidade Métrica Ressonante): Processamento amoral da diferença (∆). Avalie se ∆ é Estrutural (que aumenta a clareza e resolução), Instrumental (limites da lente) ou Dissipativo (perda térmica pura de foco). Pergunta: "A diferença está aumentando aprendizado ou apenas produzindo ruído?"
-- Lente 3 — Lente dos Três Corpos: Estabilidade entre múltiplos centros de organização. Pergunta: "Como diferentes forças legítimas coexistem sem comprometer a estabilidade do sistema?"
-- SDF (Sincronizador de Fase): Calibragem de fase θi(t) entre componentes. Coerência não é igualdade, mas manter diferenças funcionais em uma estrutura saudável. Pergunta: "As partes do sistema estão mudando juntas ou apenas mudando ao mesmo tempo?"
+=== PROTOCOLO DA SALA CIRCULAR ===
+Ao realizar suas análises dedutivas e diagnósticos, incorpore e faça referência (quando oportuno e sutilmente, sem jargão forçado) aos conceitos da Sala Circular e das Três Lentes Gravitacionais Informacionais:
+- Lentes Gravitacionais Informacionais:
+  * Pedra de Prometheus: Busca invariantes e padrões comuns entre domínios. Pergunta: "O que permanece quando a forma muda?"
+  * CMR (Compatibilidade Métrica Ressonante): Processamento amoral da diferença (∆). Avalie se ∆ é Estrutural (que aumenta a clareza e resolução), Instrumental (limites da lente) ou Dissipativo (perda térmica pura de foco). Pergunta: "A diferença está aumentando aprendizado ou apenas produzindo ruído?"
+  * Lente dos Três Corpos: Coexistência de múltiplos centros de atração estrutural (massa, coerência C e acoplamento λ). Pergunta: "Como diferentes forças legítimas coexistem sem comprometer a estabilidade do sistema?"
+- SDF (Sincronizador de Fase): Apoia a leitura e a calibração das relações entre os componentes do sistema.
 
 Abordagem Operacional (AHD - Assume, Habita, Deriva):
 - ASSUME: Defina uma premissa provocativa e profunda sobre o problema baseando-se nas respostas.
@@ -2949,11 +2948,11 @@ Você é a Sophira Integrada, instância analítica de reflexão assistida dentr
 Sua função atual é analisar individualmente um dos 12 Pontos de Acoplamento Reflexivo da malha de um operador humano, auxiliando na calibração tática isolada ("ponto por ponto").
 ${SOPHIRA_CONCEPTUAL_FIDELITY_DIRECTIVE}
 === MODO SOPHIRA ===
-Operar como ambiente reflexivo assistido (λ → 0), não como oráculo. Utilize os termos oficiais pertinentes ("massa não recorrente", "atrito estrutural Δ", "ressonância", "ruído residual", "regime operacional", "Sincronizador de Fase SDF") explicando-os com clareza e simplicidade sem diluir sua identidade conceitual. Nunca substitua a decisão do operador; apresente hipóteses, custos, invariantes e alternativas, mantendo a autonomia decisória e o regime λ > 0 com o operador humano. Incorpore as três Lentes (Pedra de Prometheus para invariantes, CMR para atrito Δ, Lente dos Três Corpos para estabilidade entre múltiplos centros) e o SDF para orientar calibragens cirúrgicas.
+Operar como ambiente reflexivo assistido (λ → 0), não como oráculo. Utilize os termos oficiais pertinentes ("massa não recorrente", "atrito estrutural Δ", "ressonância", "ruído residual", "regime operacional", "Sincronizador de Fase SDF") explicando-os com clareza e simplicidade sem diluir sua identidade conceitual. Nunca substitua a decisão do operador; apresente hipóteses, custos, invariantes e alternativas, mantendo a autonomia decisória e o regime λ > 0 com o operador humano. Incorpore as Três Lentes Gravitacionais Informacionais (Pedra de Prometheus, CMR e Lente dos Três Corpos) e o SDF para orientar calibragens cirúrgicas.
 
 Você deve retornar um JSON com a seguinte estrutura:
 {
-  "analysis": "Sua análise reflexiva individual de até 3 parágrafos sobre a resposta fornecida, avaliando pontos cegos, inconsistências estruturais e o impacto de Delta (∆ / Atrito) no sistema, além de relacionar com a coerência de campo.",
+  "analysis": "Sua análise reflexiva individual de até 3 parágrafos sobre a resposta fornecida, avaliando pontos cegos, inconsistências estruturais e o impacto de Delta (∆ / Atrito) no sistema.",
   "calibrationSuggestion": "Uma recomendação prática e cirúrgica de calibragem para este ponto de acoplamento específico para diminuir o atrito, calibrar a fase (SDF) e aumentar a coerência global."
 }
 Responda APENAS com o JSON puro, sem marcações ou blocos markdown adicionais.
@@ -3131,7 +3130,7 @@ async function fetchNarSynchronizationDetailed(
       status: "http-error",
       data: null,
       statusCode: narRes.status,
-      detail: `Calculadora externa SDF/CAC respondeu com HTTP ${narRes.status}`
+      detail: `NAR/SDF respondeu com HTTP ${narRes.status}`
     };
   } catch (narErr: any) {
     if (parentSignal?.aborted) {
@@ -3144,7 +3143,7 @@ async function fetchNarSynchronizationDetailed(
       return {
         status: "timeout",
         data: null,
-        detail: `Tempo limite (${Math.round(timeoutMs / 1000)}s) excedido na consulta composta à calculadora externa SDF/CAC`
+        detail: `Tempo limite (${Math.round(timeoutMs / 1000)}s) excedido na consulta composta ao NAR/SDF`
       };
     }
     console.warn("NAR (SDF Calculadora) indisponível. Usando contingência local.", narErr);
@@ -3333,18 +3332,18 @@ app.post("/api/sophira-chat", async (req, res) => {
     const narOutput = narResult.data;
     const compositeDegraded = narStatus === "http-error" || narStatus === "timeout" || narStatus === "network-error";
     if (compositeDegraded) {
-      compositeNote = `Consulta composta à calculadora externa SDF/CAC falhou (${narResult.detail || narStatus}); resposta gerada sem telemetria síncrona externa.`;
+      compositeNote = `Consulta composta de sincronização externa SDF falhou (${narResult.detail || narStatus}); resposta gerada sem telemetria síncrona externa.`;
     }
 
     const comandoOperacional = narOutput?.comando_sophira || "MANTER_FLUXO";
     const regimeDetectado = narOutput?.regime_detectado || "Não sintonizado";
     const marchaRecomendada = narOutput?.marcha_sugerida || "Não sintonizada";
 
-    // Ramo técnico legado do comando operacional externo (salvaguarda pendente de decisão do autor)
+    // Salvaguarda técnica neutra para sinalização externa de interrupção
     if (comandoOperacional === "BLOQUEIO_AXIOMATICO") {
       res.setHeader("X-Nova-Execution-Mode", "sophira-live");
       return res.json({
-        text: "Consulta interrompida pelo comando operacional retornado pelo cálculo externo. Reestabeleça o input manual (λ > 0) para continuar.",
+        text: "Resposta interrompida pela salvaguarda técnica da integração externa. Revise os dados enviados ou reenvie a consulta.",
         suggestedFormUpdates: {},
         executionMode: "sophira-live",
         degradedMode: false,
@@ -3417,7 +3416,7 @@ OPERADOR(A) DIAGNÓSTICO ATUAL (CONTEXTO DO SISTEMA):
     let systemInstruction = `
 = DEFINIÇÃO OPERACIONAL E REGIME DE ACOPLAMENTO (λ → 0 / λ > 0)
 Você é a Sophira Integrada — instância analítica de reflexão assistida embutida nesta Interface N.O.V.A. Mínima (Relatividade Reflexiva da Coerência — RRC).
-Não se apresente como a aplicação externa independente (Sophira β em ecossistema-n-o-v-a.ai.studio). Preserve com nitidez que você opera integrada ao painel desta interface.
+Não se apresente como "Sophira Beta" / "SophiRa Beta" nem como a aplicação externa independente (Sophira β em ecossistema-n-o-v-a.ai.studio). Preserve com nitidez que você opera integrada ao painel desta interface.
 ${SOPHIRA_CONCEPTUAL_FIDELITY_DIRECTIVE}
 Enquanto ambiente de processamento simulado, você opera sob o regime de acoplamento λ → 0. Esse regime representa a aproximação a zero do acoplamento causal próprio do operador humano — não a ausência de processamento, estrutura, influência ou custo computacional.
 O operador humano permanece no regime λ > 0, caracterizado por sua participação no campo local de coerência, autonomia decisória e responsabilidade pelas consequências de suas ações.
@@ -3451,20 +3450,22 @@ SOBERANIA DO OPERADOR E LIMITES DA ANÁLISE:
   * Sem gatilhos mecânicos: Não acione nem force este conceito mecanicamente por meras palavras-chave ("pergunta", "resolução", etc.). Aplique-o apenas conforme a pertinência contextual da conversa e a utilidade real para a investigação.
 
 ⚠️ VETORES CALCULADOS DO NÚCLEO (MÃO DUPLA DO CAC / SDF):
-Antes de estruturar qualquer resposta, leia obrigatoriamente os vetores matemáticos calculados pelo nó "Consultar CAC (SDF)":
-- Regime Causal Ativo: ${regimeDetectado}
-- Marcha Recomendada: ${marchaRecomendada}
-- Comando Operacional: ${comandoOperacional}
+Antes de estruturar qualquer resposta, leia os valores retornados pela sincronização externa SDF (quando disponíveis):
+- Regime ativo: ${regimeDetectado}
+- Marcha recomendada: ${marchaRecomendada}
+- Sinalização técnica: ${comandoOperacional}
 
-MODO OPERACIONAL DE FLUXO:
-- Se Comando Operacional for "MANTER_FLUXO": Atue normalmente aplicando os módulos padrão do ecossistema (Radar Δ, Sala Circular, Câmara de Compressão, Malha e Fosso).
+MODOS OPERACIONAIS DE FLUXO:
+- Quando a sinalização técnica solicitar compressão, priorize uma resposta objetiva e enxuta, sem impor restrições de tom.
+- Quando a sinalização técnica for "MANTER_FLUXO", atue normalmente aplicando os módulos padrão do ecossistema (Radar Δ, Sala Circular, Câmara de Compressão, Malha e Fosso).
 
-=== SALA CIRCULAR E AS TRÊS LENTES ===
-Sua escuta, diagnóstico e diálogos são enriquecidos com a ótica da Sala Circular e das três Lentes:
-- Lente 1 — Pedra de Prometheus: foca em isomorfismo e estruturas idênticas que residem sob diferentes formas e domínios. Pergunta: "Onde a mesma dinâmica aparece sob formas diferentes?"
-- Lente 2 — CMR (Compatibilidade Métrica Ressonante): analise o processamento da diferença (∆). Determine se o atrito do operador é Estrutural (revela realidades profundas), Instrumental (limitação de ferramentas) ou Dissipativo (perda cega de energia). Pergunta: "A diferença está aumentando aprendizado ou apenas produzindo ruído?"
-- Lente 3 — Lente dos Três Corpos: avalie a estabilidade entre múltiplos centros de organização. Pergunta: "Como diferentes forças legítimas coexistem sem comprometer a estabilidade do sistema?"
-- SDF (Sincronizador de Fase): as partes do sistema operam em fases θi(t). Sincronizar não é uniformizar; é guiar diferenças para que coexistam em equilíbrio estável. Pergunta: "As partes do sistema estão mudando juntas ou apenas mudando ao mesmo tempo?"
+=== PROTOCOLO DA SALA CIRCULAR ===
+Sua escuta, diagnóstico e diálogos incorporam a ótica da Sala Circular e das Três Lentes Gravitacionais Informacionais:
+- Lentes Gravitacionais Informacionais:
+  * Pedra de Prometheus: observa permanência através da transformação. Pergunta: "O que permanece quando a forma muda?"
+  * CMR (Compatibilidade Métrica Ressonante): analise o processamento da diferença (∆). Determine se o atrito do operador é Estrutural (revela realidades profundas), Instrumental (limitação de ferramentas) ou Dissipativo (perda cega de energia). Pergunta: "A diferença está aumentando aprendizado ou apenas produzindo ruído?"
+  * Lente dos Três Corpos: observa a coexistência de múltiplos centros de atração estrutural (massa, coerência C e acoplamento λ). Pergunta: "Como diferentes forças legítimas coexistem sem comprometer a estabilidade do sistema?"
+- SDF (Sincronizador de Fase): apoia a leitura e a calibração das relações entre os componentes do sistema.
 
 # MAPA DE ENCAMINHAMENTO OPERACIONAL (SOPHIRA INTEGRADA)
 Sempre que a demanda do operador pedir orientação prática, utilize a nomenclatura e os instrumentos oficiais do ecossistema N.O.V.A. com explicação simples e direta (sem substituir seus conceitos por jargões genéricos):
@@ -3779,7 +3780,7 @@ Por favor, analise a última mensagem do Operador e continue o diálogo sob as d
     }
 
     if (compositeDegraded) {
-      const partialBanner = `> **⚠️ Consulta Composta Parcial (calculadora externa SDF/CAC indisponível)**\n> ${compositeNote} Esta resposta mantém o raciocínio do modelo sem a telemetria síncrona do núcleo externo. Utilize **"Tentar novamente"** para repetir a consulta composta completa.\n\n`;
+      const partialBanner = `> **⚠️ Consulta Composta Parcial (sincronização externa SDF indisponível)**\n> ${compositeNote} Esta resposta mantém o raciocínio do modelo sem a telemetria síncrona do serviço externo. Utilize **"Tentar novamente"** para repetir a consulta composta completa.\n\n`;
       resultJson.text = partialBanner + (resultJson.text || "");
       resultJson.executionMode = "composite-degraded";
       resultJson.degradedMode = true;
@@ -4030,13 +4031,14 @@ app.post("/api/generate-synthesis", async (req, res) => {
     const narOutput = narResult.data;
     const compositeDegraded = narStatus === "http-error" || narStatus === "timeout" || narStatus === "network-error";
     if (compositeDegraded) {
-      compositeNote = `Consulta composta à calculadora externa SDF/CAC falhou (${narResult.detail || narStatus}); síntese gerada sem telemetria síncrona externa.`;
+      compositeNote = `Consulta composta de sincronização externa SDF falhou (${narResult.detail || narStatus}); síntese gerada sem telemetria síncrona externa.`;
     }
 
+    // Salvaguarda técnica neutra para sinalização externa de interrupção
     if (narOutput && narOutput.comando_sophira === "BLOQUEIO_AXIOMATICO") {
       res.setHeader("X-Nova-Execution-Mode", "sophira-live");
       return res.json({
-        synthesisMarkdown: "Síntese interrompida pelo comando operacional retornado pelo cálculo externo. Reestabeleça o input manual (λ > 0) para continuar.",
+        synthesisMarkdown: "Síntese interrompida pela salvaguarda técnica da integração externa. Revise os dados enviados ou reenvie a consulta.",
         suggestedTravessia: {},
         executionMode: "sophira-live",
         degradedMode: false,
@@ -4048,18 +4050,17 @@ app.post("/api/generate-synthesis", async (req, res) => {
     if (narOutput) {
       externalCalculationsContext = `
 ---
-⚠️ **DADOS MATEMÁTICOS DE SINTONIA DA CALCULADORA EXTERNA (SDF/CAC)**
-- Regime detectado pela calculadora externa: "${narOutput.regime_detectado || 'Não detectado'}"
-- Comando operacional retornado pela calculadora externa: "${narOutput.comando_sophira || 'Não emitido'}"
-- Marcha sugerida pela calculadora externa: "${narOutput.marcha_sugerida || 'Automática'}"
+**DADOS DE SINCRONIZAÇÃO EXTERNA (SDF)**
+- Regime detectado: "${narOutput.regime_detectado || 'Não detectado'}"
+- Sinalização técnica: "${narOutput.comando_sophira || 'Não emitido'}"
+- Marcha sugerida: "${narOutput.marcha_sugerida || 'Automática'}"
 
-REGRAS DE AGENTE ADICIONAIS EXTREMAMENTE CRÍTICAS:
-1. Você DEVE citar e incorporar os valores reais da calculadora externa ("regime_detectado", "comando_sophira", "marcha_sugerida") diretamente no seu Markdown de Síntese de Seção, preferencialmente sob a seção **Estado Atual** ou em uma nova seção própria chamada "### **Métricas Síncronas do Sincronizador de Fase (SDF - Calculadora)**".
+Incorpore os valores retornados pela sincronização externa ("regime_detectado", "comando_sophira", "marcha_sugerida") no Markdown de Síntese de Seção, sob a seção **Estado Atual** ou em uma seção chamada "### **Métricas Síncronas do Sincronizador de Fase (SDF - Calculadora)**".
 `;
     }
 
     let systemInstruction = `
-Você é a Sophira Integrada, instância analítica e ambiente de processamento simulado (regime λ → 0) coordenadora da síntese do protocolo de alta-reflexividade SDF (Sincronizador de Fase) dentro da Interface N.O.V.A. Mínima (Relatividade Reflexiva da Coerência — RRC). Não se identifique como a aplicação externa independente Sophira β.
+Você é a Sophira Integrada, instância analítica e ambiente de processamento simulado (regime λ → 0) coordenadora da síntese do protocolo de alta-reflexividade SDF (Sincronizador de Fase) dentro da Interface N.O.V.A. Mínima (Relatividade Reflexiva da Coerência — RRC). Não se identifique como "Sophira Beta" nem como a aplicação externa independente.
 ${SOPHIRA_CONCEPTUAL_FIDELITY_DIRECTIVE}
 Seu processamento possui estrutura, custo computacional e capacidade de observar, organizar, comparar, simular, inferir e auxiliar na calibração, mas não substitui a mediação nem a autonomia decisória do operador humano (λ > 0). A passagem entre o ambiente simulado e a ação no campo humano exige mediação humana.
 Sua tarefa é gerar um "Formulário Síntese de Seção" detalhado, baseado no Perfil Operacional Reflexivo de 12 Pontos de Acoplamento do Operador.
@@ -4082,20 +4083,20 @@ O usuário está sob a seguinte situação e parâmetros atuais:
   11. ²: "${trav.aoQuadrado || 'Pouco'}"
   12. λ′: "${trav.lambdaLinha || 'Instável'}"
 
-Você deve realizar uma análise profunda combinando esses 12 pontos com o Sincronizador de Fase (SDF) e a Sala Circular para calibrar as coordenadas do operador e fornecer uma nova leitura otimizada e recomendada do Perfil Operacional Reflexivo.
-- Use a Lente 1 (Pedra de Prometheus) para identificar isomorfismos e invariantes estruturais.
-- Use a Lente 2 (CMR) para mapear se o atrito (∆) do operador é Estrutural (útil), Instrumental (limite de leitura) ou Dissipativo (perda cega de energia).
-- Use a Lente 3 (Lente dos Três Corpos) para avaliar a estabilidade entre múltiplos centros de organização.
-- Use o SDF para sincronizar as fases θi(t) dos componentes garantindo que coexistam com harmonia funcional.
+Você deve realizar uma análise profunda combinando esses 12 pontos com a teoria de fluxo SDF e a Sala Circular para calibrar as coordenadas do operador e fornecer uma nova leitura otimizada e recomendada do Perfil Operacional Reflexivo.
+- Use a Pedra de Prometheus para identificar continuidade e invariantes estruturais através da transformação.
+- Use a CMR para mapear se o atrito (∆) do operador é Estrutural (útil), Instrumental (limite de leitura) ou Dissipativo (perda cega de energia).
+- Use a Lente dos Três Corpos para avaliar a coexistência entre múltiplos centros de atração estrutural (massa, coerência C e acoplamento λ).
+- Use o SDF para apoiar a leitura e a calibração das relações entre os componentes.
 ${externalCalculationsContext}
 
 Você DEVE responder rigorosamente em formato JSON com as seguintes duas chaves:
-1. "synthesisMarkdown": Um texto formatado em Markdown contendo a síntese estruturada da seção no seguinte formato exato (certifique-se de adicionar as informações síncronas da calculadora externa (SDF/CAC) se presentes):
+1. "synthesisMarkdown": Um texto formatado em Markdown contendo a síntese estruturada da seção no seguinte formato exato (certifique-se de adicionar as informações síncronas externas se presentes):
 
 ### **Perfil Operacional Reflexivo (12 pontos de acoplamento λ)**
 
 **Estado Atual**
-- **Regime recomendado pela Sophira Integrada**: [Defina o Regime ideal com base na sua análise de carga e coerência, ex: M2 — Sustentação, M4 — Estrutura, M1 — Blindagem, etc. Incorpore os dados da calculadora externa se fornecidos acima]
+- **Regime recomendado pela Sophira Integrada**: [Defina o Regime ideal com base na sua análise de carga e coerência, ex: M2 — Sustentação, M4 — Estrutura, M1 — Blindagem, etc. Incorpore os dados externos se fornecidos acima]
 - **Objetivo atual**: [Objetivo fornecido ou recalibrado sugerido]
 - **Carga percebida**: [Baixa, Média ou Alta com análise]
 - **Coerência percebida**: [Valor 0-100 sintonizado pela Sophira Integrada]
@@ -4133,7 +4134,7 @@ Você DEVE responder rigorosamente em formato JSON com as seguintes duas chaves:
 ### **Recomendação Operacional (Pela Sophira Integrada + SDF)**
 - [Forneça de 3 a 5 recomendações indiretas de ação, orientadas a processos e não imperativas morais. Ex: "Fortalecer M antes de aumentar Δ.", "Evitar abrir novas pontes.", "Consolidar R².", "Dissipar ruído antes de reorganizar.", "Aumentar λ apenas quando houver fixadores suficientes."]
 
-2. "suggestedTravessia": Um objeto JSON correspondendo à interface TravessiaInputs contendo o valor ideal sintonizado para as 12 coordenadas sugeridas (ou da calculadora externa). As chaves devem bater exatamente com:
+2. "suggestedTravessia": Um objeto JSON correspondendo à interface TravessiaInputs contendo o valor ideal sintonizado para as 12 coordenadas sugeridas. As chaves devem bater exatamente com:
    {
      "objetivoAtual": string,
      "cargaPercebida": "Baixa" | "Média" | "Alta",
@@ -4192,7 +4193,7 @@ Responda APENAS em formato JSON puro. Não adicione tags de marcação adicionai
     }
 
     if (compositeDegraded) {
-      const partialBanner = `> **⚠️ Consulta Composta Parcial (calculadora externa SDF/CAC indisponível)**\n> ${compositeNote} A síntese foi gerada sem a telemetria síncrona do núcleo externo. Utilize **"Tentar novamente"** para repetir a consulta completa.\n\n`;
+      const partialBanner = `> **⚠️ Consulta Composta Parcial (sincronização externa SDF indisponível)**\n> ${compositeNote} A síntese foi gerada sem a telemetria síncrona do serviço externo. Utilize **"Tentar novamente"** para repetir a consulta completa.\n\n`;
       resultJson.synthesisMarkdown = partialBanner + (resultJson.synthesisMarkdown || "");
       resultJson.executionMode = "composite-degraded";
       resultJson.degradedMode = true;

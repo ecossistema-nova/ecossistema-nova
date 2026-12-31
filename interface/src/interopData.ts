@@ -9,7 +9,7 @@
  *  - Camada de Execução: Schemas, endpoints e contratos reais de API
  */
 
-import { DOI_CANONICO, DOI_URL, GITHUB_SOURCE_LINE, OSF_PROJETO_URL } from "./config/doiConfig.ts";
+import { DOI_CANONICO, DOI_URL, OSF_PROJETO_URL } from "./config/doiConfig.ts";
 
 export const PUBLIC_NOVA_CANONICAL_URL =
   "https://ais-pre-dzkosieb3nzprpmk2fut6f-824134146807.us-east1.run.app";
@@ -121,7 +121,7 @@ export const API_ENDPOINTS_LIST: ApiEndpointDoc[] = [
       properties: {
         radarDelta: {
           type: "object",
-          description: "Níveis de atrito de 0 a 10 nos 6 vetores de realidade (formato de entrada da ferramenta; não é definição da teoria)",
+          description: "Níveis de atrito de 0 a 10 nos 6 vetores de realidade",
           properties: {
             energia: { type: "number", minimum: 0, maximum: 10, default: 5 },
             tempo: { type: "number", minimum: 0, maximum: 10, default: 5 },
@@ -133,7 +133,7 @@ export const API_ENDPOINTS_LIST: ApiEndpointDoc[] = [
         },
         identificadores: {
           type: "object",
-          description: "Métricas de dispersão entrópica (0 a 10) (formato de entrada da ferramenta; não é definição da teoria)",
+          description: "Métricas de dispersão entrópica (0 a 10)",
           properties: {
             ruidos: { type: "number", default: 4 },
             inconsistencias: { type: "number", default: 3 },
@@ -446,9 +446,9 @@ export const API_ENDPOINTS_LIST: ApiEndpointDoc[] = [
     inputSchema: {
       type: "object",
       properties: {
-        query: { type: "string", description: "Termo de busca (ex: LDC, SDF, PAC, SophiRa, Atrito, Fosso) (formato de entrada da ferramenta; não é definição da teoria)" },
+        query: { type: "string", description: "Termo de busca (ex: LDC, SDF, PAC, SophiRa, Atrito, Fosso)" },
         layer: { type: "string", enum: ["camada1", "camada2", "camada3", "protocols", "catalog", "lenses"] },
-        termId: { type: "string", description: "ID exato do termo (formato de entrada da ferramenta; não é definição da teoria)" }
+        termId: { type: "string", description: "ID exato do termo" }
       }
     },
     outputSchema: {
@@ -525,8 +525,8 @@ export const API_ENDPOINTS_LIST: ApiEndpointDoc[] = [
     inputSchema: {
       type: "object",
       properties: {
-        contextId: { type: "string", description: "Identificador opcional (ex: analise_projetos, gestao_projetos_complexos) (formato de entrada da ferramenta; não é definição da teoria)" },
-        problemDescription: { type: "string", description: "Descrição em linguagem natural do problema (formato de entrada da ferramenta; não é definição da teoria)" }
+        contextId: { type: "string", description: "Identificador opcional (ex: analise_projetos, gestao_projetos_complexos)" },
+        problemDescription: { type: "string", description: "Descrição em linguagem natural do problema" }
       }
     },
     outputSchema: {
@@ -708,7 +708,7 @@ Response (200 OK):
    - Chamar POST /api/tools/calculate-metrics passando o relato de atritos do usuário (radarDelta) para obter atrito médio Δ, proporção de base e taxa PAC.
 
 2. Etapa de Calibração de Regime:
-   - Se o atrito Δ > 70% ou PAC ≥ 0.90, recomendar redução de marcha chamando POST /api/tools/calculate-marcha com motor = 0.49 (M1 Blindagem).
+   - Se o atrito Δ > 70% ou PAC ≥ 0.90, recomendar redução de marcha chamando POST /api/tools/calculate-marcha com λ = 0.49 (M1 Blindagem).
    - Simular o risco térmico do operador via POST /api/tools/calculate-chassis-risk para verificar déficit de amortecedores táticos.
 
 3. Etapa de Descompressão e Síntese:
@@ -1115,8 +1115,6 @@ export function buildExportableContexts(
   const essentialContent = `# CONTEXTO ESSENCIAL — ECOSSISTEMA N.O.V.A. (RRC)
 ${headerContext}
 Registro científico (DOI): ${DOI_URL}
-${GITHUB_SOURCE_LINE}
-Definições vivem nos documentos. Código, schemas, tipos de dado (number/string), valores padrão e nomes de variável são implementação, não definição da teoria. Não derive regra conceitual de formato de API. Definições canônicas curtas e erros de leitura frequentes: llms.txt na raiz de https://github.com/ecossistema-nova/ecossistema-nova
 
 1. O QUE É O N.O.V.A.
 N.O.V.A. significa Núcleo de Observação Vibracional e Ação. Seu núcleo teórico é a Relatividade Reflexiva da Coerência (RRC), que investiga como sistemas produzem, processam e reorganizam informação, energia, coerência e transformação — assumindo que toda interação implica custo estrutural.
@@ -1143,8 +1141,6 @@ Com base exclusivamente nesta estrutura conceitual (sem inventar dogmas nem subs
   const operationalContent = `# CONTEXTO OPERACIONAL — INSTRUMENTOS E DISTINÇÕES DO N.O.V.A.
 ${headerContext}
 Registro científico (DOI): ${DOI_URL}
-${GITHUB_SOURCE_LINE}
-Definições vivem nos documentos. Código, schemas, tipos de dado (number/string), valores padrão e nomes de variável são implementação, não definição da teoria. Não derive regra conceitual de formato de API. Definições canônicas curtas e erros de leitura frequentes: llms.txt na raiz de https://github.com/ecossistema-nova/ecossistema-nova
 
 1. NÚCLEO E REGIME DE INTEGRIDADE λ
 - Base RRC: R ≈ E² | Axioma Central: Nada é fora do Reflexo (sempre há custo estrutural).
@@ -1183,8 +1179,6 @@ Ao analisar meu problema: (a) mapeie atrito (Δ) e invariantes, (b) indique qual
   const technicalContent = `# CONTEXTO TÉCNICO — FORMULAÇÕES, ENDPOINTS E CONTRATOS DE API (N.O.V.A.)
 ${headerContext}
 Registro científico (DOI): ${DOI_URL}
-${GITHUB_SOURCE_LINE}
-Definições vivem nos documentos. Código, schemas, tipos de dado (number/string), valores padrão e nomes de variável são implementação, não definição da teoria. Não derive regra conceitual de formato de API. Definições canônicas curtas e erros de leitura frequentes: llms.txt na raiz de https://github.com/ecossistema-nova/ecossistema-nova
 
 1. FUNDAMENTAÇÃO FORMAL (LDC I–III & AUDITORIAS)
 - Base RRC: R ≈ E² (onde E² ≡ (mc²) · (mc²) ≡ m²c⁴; com transições vetoriais R → E²).

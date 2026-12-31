@@ -275,7 +275,7 @@ export const MESH12_CATALOG: readonly Mesh12PointRecord[] = [
     sealVisualRef: "/assets/seals/pontos/08-p.png",
     sealVisualVersion: "matriz-31c97da4-p17",
     parentStructureSealId: "malha_12_pontos",
-    contexts: ["Módulo 4 (Malha dos 12 Pontos)", "Leitura de pressão e processamento na Sala Circular"],
+    contexts: ["Módulo 4 (Malha dos 12 Pontos)", "Leitura de projeção na Sala Circular"],
     sourceRef: SOURCE_PP17_19,
   },
   {

@@ -142,7 +142,7 @@ export const PainelVivo: React.FC<PainelVivoProps> = ({
     : lastChatOrigin === "sophira-live"
       ? { glyph: "●", label: "Última resposta: Sophira integrada (IA)", tone: "text-emerald-400" }
       : lastChatOrigin === "composite-degraded"
-        ? { glyph: "▲", label: "Consulta Composta Parcial (SDF indisponível)", tone: "text-amber-300" }
+        ? { glyph: "▲", label: "Consulta Composta Parcial (sincronização externa SDF indisponível)", tone: "text-amber-300" }
         : lastChatOrigin === "local-fallback"
           ? { glyph: "▲", label: "Modo Local / Degradado (Servidor sem IA)", tone: "text-amber-300" }
           : lastChatOrigin === "client-contingency"

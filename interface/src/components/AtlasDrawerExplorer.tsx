@@ -7,7 +7,7 @@
  * Interface tática, ágil e focada na exploração operacional dos 5 Grupos,
  * 50 Pontos, 4 Transições Causais, 11 Formas Geométricas e Operadores,
  * permitindo ao operador consultar, relacionar e injetar análises diretamente
- * no canal de diálogo da Sophira β.
+ * no canal de diálogo da Sophira Beta.
  */
 
 import React, { useState, useMemo } from "react";
