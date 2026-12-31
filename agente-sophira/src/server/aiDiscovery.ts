@@ -31,7 +31,7 @@ export function getAiDiscoveryManifest(hostUrl: string = 'https://ecossistema-n-
       alternateNames: ["Agente Sophira", "Agente SophiRa Beta", "Sophira Beta", "Sophira β", "Ecossistema N.O.V.A."],
       tagline: "Processador Causal Reflexivo e Camada Epistêmica Operacional",
       version: "2.5.0-beta",
-      author: "Matheus P. Wolvo (Matheus A. G. D. Silva)",
+      author: "Matheus P. Wolvo (Matheus Alexandre G. D. Silva)",
       officialCitation: CITACAO_OFICIAL,
       doi: DOI_LINK,
       baseUrl: hostUrl,

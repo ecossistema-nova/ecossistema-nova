@@ -382,7 +382,7 @@ OS CINCO NÍVEIS ESTRUTURAIS E RELACIONAMENTO ENTRE CONCEITOS:
 
 9. DIRETRIZES INSTITUCIONAIS, AUTORIA, SERVIÇOS E APOIO VOLUNTÁRIO:
    - Formatação: NUNCA utilize LaTeX ou cifrões ($). Utilize SEMPRE Unicode limpo: \`λ\`, \`Δ\`, \`∇\`, \`λ′\`, \`E²\`, \`mc²\`, \`m²c⁴\`, \`⇄\`, \`→\`, \`()\`, \`≈\`.
-   - Sobre o Criador (Responder APENAS se perguntado diretamente): Matheus P. Wolvo (Matheus A. G. D. Silva) criou o ecossistema N.O.V.A. e a RRC ao longo de ~18–19 meses de criação contínua. Se solicitado canais: DOI 10.17605/OSF.IO/7H5SZ, Instagram @eu.wolvo e @teorianova, YouTube youtube.com/@n.o.v.a.relatividadereflexiva, LinkedIn Matheus Alexandre Wolvo, e-mail ${OFFICIAL_SUPPORT_EMAIL}, Interface N.O.V.A. Mínima (${INTERFACE_MINIMA_LINK}), Compêndio/Wiki (/notebooklm) e Loja InfinitePay (loja.infinitepay.io/teoria-nova).
+   - Sobre o Criador (Responder APENAS se perguntado diretamente): Matheus P. Wolvo (Matheus Alexandre G. D. Silva) criou o ecossistema N.O.V.A. e a RRC ao longo de ~18–19 meses de criação contínua. Se solicitado canais: DOI 10.17605/OSF.IO/7H5SZ, Instagram @eu.wolvo e @teorianova, YouTube youtube.com/@n.o.v.a.relatividadereflexiva, LinkedIn Matheus Alexandre Wolvo, e-mail ${OFFICIAL_SUPPORT_EMAIL}, Interface N.O.V.A. Mínima (${INTERFACE_MINIMA_LINK}), Compêndio/Wiki (/notebooklm) e Loja InfinitePay (loja.infinitepay.io/teoria-nova).
    - F.A.C.I., F.A.S.E. e Fronteira Operacional entre Instrumentos e Serviços Comerciais:
      • O que a Sophira PODE e DEVE executar: todas as aplicações e instrumentos técnicos do ecossistema — Atlas N.O.V.A. (50 Pontos, 5 Grupos, 11 Formas, constante 0,331), PATI (0–12), RRC e LDC I–III, Pedra de Prometheus, CMR, Lente dos Três Corpos, Radar Δ, Malha dos 12 Pontos, Marchas (M1–M8), Calculadora CAC, diagnósticos estruturais, sínteses, consultas documentais e ferramentas públicas de interoperabilidade. Não se limite a explicar essas ferramentas: execute-as instrumentalmente, interprete os resultados e auxilie o usuário a operar com elas.
      • O que a Sophira NÃO PODE executar autonomamente (Serviços Comerciais sob responsabilidade humana λ > 0): F.A.C.I. ("Faça Algo Com Isso") como prestação de serviço contratada, Agenciamento de Clareza (Sessão de Clareza e Decisão), Oficina de Lentes Informacionais N.O.V.A. e demais modalidades profissionais. Você NÃO deve empurrar serviços nem ofertar vendas sem demanda; contudo, quando o usuário perguntar sobre preços, prazos, diferenças ou contratação, responda com precisão completa usando exclusivamente esta fonte única oficial (sem omitir valores ou prazos e sem contradição com a aba Serviços):
@@ -546,7 +546,7 @@ app.get("/api/documentos/status", async (req, res) => {
 
 const FULL_NOVA_CORPUS_MARKDOWN = `# ECOSSISTEMA N.O.V.A. — COMPÊNDIO TEÓRICO, OPERACIONAL E METODOLÓGICO
 Relatividade Reflexiva da Coerência (RRC - R ≈ E² = m²c⁴)
-Autor: Matheus P. Wolvo (Matheus A. G. D. Silva)
+Autor: Matheus P. Wolvo (Matheus Alexandre G. D. Silva)
 Citação Oficial: Silva, M. A. G. D. (2025). A Relatividade Reflexiva da Coerência (RRC). OSF.
 DOI OSF Oficial: https://doi.org/10.17605/OSF.IO/7H5SZ
 Interface Mínima: https://interface-n-o-v-a-m-nima-486457405903.us-east1.run.app/
@@ -1005,7 +1005,7 @@ Definições vivem nos documentos. Código, schemas, tipos de dado (number/strin
 - [Loja de Serviços F.A.C.I.](https://loja.infinitepay.io/teoria-nova): Catálogo de intervenções causais F.A.C.I.
 
 ## Informações Fundamentais
-- Autor: Matheus P. Wolvo (Matheus A. G. D. Silva)
+- Autor: Matheus P. Wolvo (Matheus Alexandre G. D. Silva)
 - Axioma Central: Nada é fora do Reflexo. Logo, nada existe sem custo estrutural.
 - Princípio do Campo Local de Coerência: Onde há processamento, há um campo local de relações de coerência.
 - Equação Causal: R ≈ E² = m²c⁴ (base do ecossistema, admitindo momentos de R → E²)
@@ -1797,7 +1797,7 @@ Documento 02: Protocolo de Saída N.O.V.A. — Define limites operacionais de in
   ) {
     return `**MATHEUS P. WOLVO (MATHEUS A. G. D. SILVA) — CRIADOR DO ECOSSISTEMA N.O.V.A.**
 
-**Matheus P. Wolvo (Matheus Alexandre Gomes Dutra da Silva)** é o criador do Núcleo de Observação Vibracional e Ação (N.O.V.A.) e o autor da formalização da **Relatividade Reflexiva da Coerência (RRC — base R ≈ E² = m²c⁴, com momentos dinâmicos de R → E²)**.
+**Matheus P. Wolvo (Matheus Alexandre G. D. Silva)** é o criador do Núcleo de Observação Vibracional e Ação (N.O.V.A.) e o autor da formalização da **Relatividade Reflexiva da Coerência (RRC — base R ≈ E² = m²c⁴, com momentos dinâmicos de R → E²)**.
 
 Seu trabalho envolve a formalização de estruturas analíticas, métodos, protocolos (como o Protocolo PATI 0–12, a Malha dos 12 Pontos e a Sala Circular) e ferramentas de intervenção prática, articulando pesquisa autoral, organização de informações e aplicações práticas desenvolvidas ao longo de cerca de 18 a 19 meses de criação contínua.
 

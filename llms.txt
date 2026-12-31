@@ -1,6 +1,6 @@
 # Ecossistema N.O.V.A. — orientação para agentes e LLMs
 
-Autor: Matheus Prometheus Wolvo (MPW). Registro oficial: DOI
+Autor: Matheus P. Wolvo (MPW). Registro oficial: DOI
 10.17605/OSF.IO/7H5SZ. Este repositório é a porta dinâmica de acesso
 (documentos + código). Comece pela matriz em documentos/, depois pelo mapa em
 documentos/README.md. Definições vivem nos documentos; código, schemas, tipos

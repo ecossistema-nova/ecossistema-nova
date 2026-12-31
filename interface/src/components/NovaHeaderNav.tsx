@@ -647,7 +647,7 @@ export const NovaHeaderNav: React.FC<NovaHeaderNavProps> = ({
         {
           id: "nav-btn-criador",
           label: "Criador (Matheus P. Wolvo)",
-          description: "Quem é Matheus A. G. D. Silva e autoria da teoria",
+          description: "Quem é Matheus Alexandre G. D. Silva e autoria da teoria",
           icon: User,
           onClick: () => {
             onSelectTab("criador");

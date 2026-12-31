@@ -115,7 +115,7 @@ export function PermanentRules() {
       </div>
       <div className="text-[9.5px] font-mono text-slate-400 text-center mt-3.5 flex flex-col gap-0.5">
         <span>Clique nos axiomas para ler diretrizes operativas</span>
-        <span className="text-nova-cyan/75 uppercase tracking-wider font-bold">Autor e Criador: Matheus Alexandre Gomes Dutra da Silva (Ou Matheus P. Wolvo)</span>
+        <span className="text-nova-cyan/75 uppercase tracking-wider font-bold">Autor e Criador: Matheus Alexandre G. D. Silva (Ou Matheus P. Wolvo)</span>
       </div>
     </div>
   );

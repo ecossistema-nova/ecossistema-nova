@@ -1,6 +1,6 @@
 # Teoria N.O.V.A. — Relatividade Reflexiva da Coerência
 > DOI Oficial: 10.17605/OSF.IO/7H5SZ
-> Autor: Matheus Alexandre Gomes Dutra da Silva (Matheus P. Wolvo)
+> Autor: Matheus Alexandre G. D. Silva (Matheus P. Wolvo)
 > Licenças: cada documento deste ecossistema tem sua licença conforme o uso permitido — o projeto principal é CC BY-NC 4.0 (citar e compartilhar, sem uso comercial); a Relatividade Reflexiva da Coerência é CC BY-ND 4.0 (citar e compartilhar sem modificar; uso comercial permitido); a Síntese de Regimes Físicos λC∆R é CC BY-ND 4.0 (citar e compartilhar sem modificar; uso comercial permitido); e Lentes Gravitacionais Informacionais é CC BY 4.0 (uso livre, inclusive comercial, com atribuição). Em caso de dúvida, vale a licença indicada em cada projeto.
 > GitHub — Ecossistema N.O.V.A.: https://github.com/ecossistema-nova/ecossistema-nova — repositório dinâmico e porta pública de leitura: documentos, matriz e código-fonte abertos para consulta. Agentes e LLMs: começar pelo llms.txt da raiz do repositório.
 > Definições vivem nos documentos. Código, schemas, tipos de dado (number/string), valores padrão e nomes de variável são implementação, não definição da teoria. Não derive regra conceitual de formato de API. Definições canônicas curtas e erros de leitura frequentes: llms.txt na raiz de https://github.com/ecossistema-nova/ecossistema-nova

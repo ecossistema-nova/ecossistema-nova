@@ -34,7 +34,7 @@ export const NOVA_METADATA = {
   doiUrl: DOI_URL,
   osfRepository: OSF_PROJETO_URL,
   githubRepository: GITHUB_REPO_URL,
-  author: "Matheus Alexandre Gomes Dutra da Silva (Matheus P. Wolvo)",
+  author: "Matheus Alexandre G. D. Silva (Matheus P. Wolvo)",
   year: 2025,
   coreAxiom: "Nada é fora do Reflexo. Logo, nada existe sem custo estrutural. | Base RRC: R ≈ E² (onde E² ≡ (mc²) · (mc²) ≡ m²c⁴; LDC I: R = C · mc² ± Δ = E²)",
   localCoherencePrinciple: "Princípio do Campo Local de Coerência: Onde há processamento, há um campo local de relações de coerência.",
@@ -1168,7 +1168,7 @@ export const NOVA_OPENAPI_SPEC = {
     version: "2.5.0-reflex",
     description: `API e camada de interoperabilidade de leitura causal, cálculo de telemetria, atrito operacional (Δ), conservação de coerência estrutural (C), calibração de marchas D8 e risco biofísico de chassi da Teoria N.O.V.A. (DOI: ${DOI_CANONICO}).`,
     contact: {
-      name: "Matheus Alexandre Gomes Dutra da Silva (Matheus P. Wolvo)",
+      name: "Matheus Alexandre G. D. Silva (Matheus P. Wolvo)",
       url: DOI_URL
     },
     license: {

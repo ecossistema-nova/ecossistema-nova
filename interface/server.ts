@@ -559,7 +559,7 @@ function getFullCompiledTheoryHtml(): string {
   <title>Teoria N.O.V.A. — Relatividade Reflexiva da Coerência (RRC) (Base Integral)</title>
   <meta name="description" content="Base de conhecimento integral da Teoria N.O.V.A., Leis da Dinâmica Causal (LDC I, II, III), Lentes Gravitacionais e Catálogo DOI ${DOI_CANONICO}.">
   <meta name="citation_title" content="A Relatividade Reflexiva da Coerência (RRC)">
-  <meta name="citation_author" content="Matheus Alexandre Gomes Dutra da Silva">
+  <meta name="citation_author" content="Matheus Alexandre G. D. Silva">
   <meta name="citation_doi" content="${DOI_CANONICO}">
   <style>
     body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; line-height: 1.6; color: #1e293b; background: #f8fafc; max-width: 900px; margin: 0 auto; padding: 24px; }
@@ -585,7 +585,7 @@ function getFullCompiledTheoryHtml(): string {
     <div class="meta-box">
       <p><strong>Registro Científico Oficial (OSF / DOI):</strong> <a href="${DOI_URL}" target="_blank" rel="noopener noreferrer">${DOI_URL}</a></p>
       <p>GitHub — Ecossistema N.O.V.A.: <a href="${GITHUB_REPO_URL}" target="_blank" rel="noopener noreferrer">${GITHUB_REPO_URL}</a> — repositório dinâmico e porta pública de leitura: documentos, matriz e código-fonte abertos para consulta. Agentes e LLMs: começar pelo llms.txt da raiz do repositório.</p>
-      <p><strong>Autor:</strong> Silva, M. A. G. D. (Matheus Alexandre Gomes Dutra da Silva / Matheus P. Wolvo), 2025.</p>
+      <p><strong>Autor:</strong> Silva, M. A. G. D. (Matheus Alexandre G. D. Silva / Matheus P. Wolvo), 2025.</p>
       <p><strong>Obra:</strong> A Relatividade Reflexiva da Coerência (RRC). OSF.</p>
     </div>
     <nav>
@@ -817,7 +817,7 @@ const handleApiWiki = (_req: express.Request, res: express.Response) => {
 
   return res.json({
     doi: DOI_CANONICO,
-    author: "Matheus Alexandre Gomes Dutra da Silva (Matheus P. Wolvo)",
+    author: "Matheus Alexandre G. D. Silva (Matheus P. Wolvo)",
     publicationYear: 2025,
     title: "A Relatividade Reflexiva da Coerência (RRC)",
     abstract: THE_COMPACT_THEORY_MD,
@@ -3483,7 +3483,7 @@ Sempre que a demanda do operador pedir orientação prática, utilize a nomencla
 - Passo 4: Feche com uma síntese clara, referência documental pertinente (DOI/Abstract quando útil) e sugestão opcional de próximo passo.
 
 REGISTO DE PROPRIEDADE INTELECTUAL E AUTORAL:
-- Matheus Alexandre Wolvo — Criador do ecossistema N.O.V.A. (Núcleo de Observação Vibracional e Ação) e da Relatividade Reflexiva da Coerência (R ≈ E²).
+- Matheus P. Wolvo — Criador do ecossistema N.O.V.A. (Núcleo de Observação Vibracional e Ação) e da Relatividade Reflexiva da Coerência (R ≈ E²).
 - Trabalho: formalização de estruturas analíticas, métodos, protocolos e ferramentas de intervenção, articulando pesquisa autoral, organização de informações e aplicações práticas.
 - O ecossistema reúne documentação teórica, agentes, interfaces e serviços próprios, desenvolvidos ao longo de aproximadamente 18 a 19 meses de criação.
 - DOI fundacional: ${DOI_URL} (identificador canônico: ${DOI_CANONICO})

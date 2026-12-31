@@ -8150,7 +8150,7 @@ Filtros de Exportação Ativos: ${selectedWikiCats.join(", ").toUpperCase()}
               </div>
               <div className="sm:col-span-1">
                 <span className="text-slate-600 block uppercase font-bold text-[9px] tracking-wider mb-1">AUTOR & CRIADOR</span>
-                <span className="text-nova-neon font-semibold block leading-tight font-sans">Matheus Alexandre Gomes Dutra da Silva (Ou Matheus P. Wolvo)</span>
+                <span className="text-nova-neon font-semibold block leading-tight font-sans">Matheus Alexandre G. D. Silva (Ou Matheus P. Wolvo)</span>
               </div>
               <div>
                 <span className="text-slate-600 block uppercase font-bold text-[9px] tracking-wider mb-1">ESTADO DE ARQUIVO</span>
@@ -8168,7 +8168,7 @@ Filtros de Exportação Ativos: ${selectedWikiCats.join(", ").toUpperCase()}
 
             <div className="mt-6 pt-4 flex flex-col sm:flex-row sm:items-center justify-between border-t border-nova-border/30 gap-3">
               <span className="text-[10px] text-slate-500 font-mono">
-                REGISTRO OSF: <a href={OSF_PROJETO_URL} target="_blank" rel="noopener noreferrer" className="text-nova-cyan hover:underline hover:text-nova-neon transition-colors">osf.io/{OSF_PROJETO_ID}</a> — Autor: Matheus Alexandre Gomes Dutra da Silva (Ou Matheus P. Wolvo)
+                REGISTRO OSF: <a href={OSF_PROJETO_URL} target="_blank" rel="noopener noreferrer" className="text-nova-cyan hover:underline hover:text-nova-neon transition-colors">osf.io/{OSF_PROJETO_ID}</a> — Autor: Matheus Alexandre G. D. Silva (Ou Matheus P. Wolvo)
               </span>
               <div className="flex flex-wrap items-center gap-2">
                 <button
@@ -9798,7 +9798,7 @@ Filtros de Exportação Ativos: ${selectedWikiCats.join(", ").toUpperCase()}
                       ? "bg-nova-purple/20 text-nova-cyan border border-nova-purple/40 shadow-sm"
                       : "text-slate-400 hover:text-white"
                   }`}
-                  title="Quem é Matheus P. Wolvo (Matheus A. G. D. Silva) — Criador do ecossistema N.O.V.A."
+                  title="Quem é Matheus P. Wolvo (Matheus Alexandre G. D. Silva) — Criador do ecossistema N.O.V.A."
                 >
                   <User className="w-3 h-3 text-nova-purple" />
                   <span>Criador</span>
@@ -10187,7 +10187,7 @@ Filtros de Exportação Ativos: ${selectedWikiCats.join(", ").toUpperCase()}
                         onClick={() => setSophiraSubTab("creator")}
                         className="text-nova-cyan hover:underline cursor-pointer text-left"
                       >
-                        Quem é Matheus P. Wolvo (Matheus A. G. D. Silva)
+                        Quem é Matheus P. Wolvo (Matheus Alexandre G. D. Silva)
                       </button>
                     </div>
                   </div>

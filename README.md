@@ -1,6 +1,6 @@
 # Ecossistema N.O.V.A.
 
-Repositório dinâmico do Ecossistema N.O.V.A., de Matheus Prometheus Wolvo (MPW).
+Repositório dinâmico do Ecossistema N.O.V.A., de Matheus P. Wolvo (MPW).
 É a porta pública e viva de acesso aos documentos e ao código; o registro oficial
 é o DOI no OSF: https://doi.org/10.17605/OSF.IO/7H5SZ
 

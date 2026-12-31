@@ -6,7 +6,7 @@
  * Base de Dados Canônica Oficial extraída do documento:
  * "08 - ATLAS N.O.V.A. — RELATIVIDADE REFLEXIVA (R'²).pdf"
  * Registro DOI (OSF): https://doi.org/10.17605/OSF.IO/7H5SZ
- * Autor: Matheus Alexandre Gomes Dutra da Silva (Matheus P. Wolvo)
+ * Autor: Matheus Alexandre G. D. Silva (Matheus P. Wolvo)
  */
 
 export interface AtlasPoint {

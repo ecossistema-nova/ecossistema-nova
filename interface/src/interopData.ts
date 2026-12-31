@@ -561,7 +561,7 @@ export const TECHNICAL_DOC_12_SECTIONS = [
   {
     number: 1,
     title: "1. Finalidade e Escopo da Interface N.O.V.A. mínima",
-    content: `A Interface N.O.V.A. mínima constitui a porta de entrada operacional e computacional do ecossistema N.O.V.A. (Núcleo de Observação Vibracional e Ação), indexado no registro científico DOI ${DOI_CANONICO} sob a autoria de Matheus Alexandre Gomes Dutra da Silva (Matheus P. Wolvo).
+    content: `A Interface N.O.V.A. mínima constitui a porta de entrada operacional e computacional do ecossistema N.O.V.A. (Núcleo de Observação Vibracional e Ação), indexado no registro científico DOI ${DOI_CANONICO} sob a autoria de Matheus Alexandre G. D. Silva (Matheus P. Wolvo).
 
 Sua finalidade primária é tornar o N.O.V.A. encontrável, compreensível e atravessável, fornecendo:
 - Um ambiente visual e algorítmico de triagem de atrito operacional (Δ);

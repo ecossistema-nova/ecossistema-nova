@@ -54,7 +54,7 @@ export const LICENCAS_OFICIAIS_LISTA = [
 export const AUTOR_NOME = "Matheus P. Wolvo (M. A. G. D. Silva)";
 
 export const CRIADOR_INFO = {
-  nome: "Matheus P. Wolvo (Matheus A. G. D. Silva)",
+  nome: "Matheus P. Wolvo (Matheus Alexandre G. D. Silva)",
   titulo: "Criador do ecossistema N.O.V.A.",
   apresentacao: "Criador do Núcleo de Observação Vibracional e Ação (N.O.V.A.) e da Relatividade Reflexiva da Coerência (R ≈ E²). Seu trabalho envolve a formalização de estruturas analíticas, métodos, protocolos e ferramentas de intervenção, articulando pesquisa autoral, organização de informações e aplicações práticas.",
   tempoCriacao: "Aproximadamente 18 a 19 meses",

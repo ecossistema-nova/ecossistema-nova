@@ -62,7 +62,7 @@ export const SobreCriador: React.FC<SobreCriadorProps> = ({ onBackToChat }) => {
           </div>
           <div>
             <h4 className="font-display font-semibold text-sm text-white tracking-wide">
-              Quem é Matheus P. Wolvo (Matheus A. G. D. Silva)
+              Quem é Matheus P. Wolvo (Matheus Alexandre G. D. Silva)
             </h4>
             <p className="text-[10px] font-mono text-slate-400">
               Criador do ecossistema N.O.V.A., documentação autoral e canais oficiais
@@ -73,7 +73,7 @@ export const SobreCriador: React.FC<SobreCriadorProps> = ({ onBackToChat }) => {
         {/* Presentation Text */}
         <div className="pt-2 border-t border-nova-border/40 space-y-2 text-slate-300 leading-relaxed text-[11.5px]">
           <p className="font-semibold text-white">
-            Matheus Alexandre Wolvo — Criador do ecossistema N.O.V.A.
+            Matheus P. Wolvo — Criador do ecossistema N.O.V.A.
           </p>
           <p>
             Criador do Núcleo de Observação Vibracional e Ação (N.O.V.A.) e da Relatividade Reflexiva da Coerência (R ≈ E²).
@@ -249,7 +249,7 @@ export const SobreCriador: React.FC<SobreCriadorProps> = ({ onBackToChat }) => {
                     LinkedIn profissional
                   </span>
                   <span className="font-mono text-[9px] text-slate-400 block">
-                    Matheus Alexandre Wolvo
+                    Matheus P. Wolvo
                   </span>
                 </div>
               </div>

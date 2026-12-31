@@ -34,7 +34,7 @@ export function NovaLogo() {
             Teoria N.O.V.A. (DOI: <a href={OSF_PROJETO_URL} target="_blank" rel="noopener noreferrer" className="hover:underline">osf.io/{OSF_PROJETO_ID}</a>)
           </p>
           <p id="theory-creator" className="text-[9px] text-gray-500 font-mono mt-0.5">
-            Criador: Matheus Alexandre Gomes Dutra da Silva (Ou Matheus P. Wolvo)
+            Criador: Matheus Alexandre G. D. Silva (Ou Matheus P. Wolvo)
           </p>
         </div>
       </div>
