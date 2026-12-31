@@ -290,7 +290,7 @@ export const MarchasEntryDoorsSection: React.FC<MarchasEntryDoorsSectionProps> =
       },
       instruments: [
         {
-          label: "PATI — Protocolo de Triagem em 5 Módulos",
+          label: "PATI — Protocolo de Análise Topológica Informacional (5 módulos)",
           kindLabel: "Módulos 1–5",
           description: "Conduz do mapeamento de atrito Δ até a definição objetiva de cortes e execução.",
           onClick: () => {
