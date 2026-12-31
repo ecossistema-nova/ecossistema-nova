@@ -132,7 +132,7 @@ export const CapabilitiesView: React.FC<CapabilitiesViewProps> = ({ onSelectProm
     },
     {
       label: 'O que a SophiRa faz por padrão',
-      prompt: 'Explique como você atua no modo padrão do Agente Sophira (Sophira β) e como me ajuda no processamento causal.'
+      prompt: 'Explique como você atua no modo padrão da Sophira β e como me ajuda no processamento causal.'
     },
     {
       label: 'Protocolo PATI (0–12)',
@@ -198,7 +198,7 @@ export const CapabilitiesView: React.FC<CapabilitiesViewProps> = ({ onSelectProm
                   </span>
                 </div>
                 <p className="text-xs text-slate-300 font-mono mt-0.5">
-                  Relatividade Reflexiva da Coerência • Agente Sophira (Sophira β) • Teoria N.O.V.A.
+                  Relatividade Reflexiva da Coerência • Sophira β • Teoria N.O.V.A.
                 </p>
               </div>
             </div>
@@ -271,7 +271,7 @@ export const CapabilitiesView: React.FC<CapabilitiesViewProps> = ({ onSelectProm
           <div className="flex flex-col sm:flex-row sm:items-center gap-4">
             <SophiraRrcSignature size="md" />
             <p className="text-xs sm:text-sm text-slate-300 leading-relaxed font-normal flex-1">
-              A <strong>Sophira (Agente Sophira / Sophira β)</strong> atua como um <strong>espelho de reflexividade</strong>: reflete suas ideias com coerência, aponta pontos de atrito e estrutura raciocínios sem impor decisões. Baseia-se na <strong>Teoria N.O.V.A.</strong> e no princípio da <strong>Relatividade Reflexiva da Coerência (RRC - R ≈ E² = m²c⁴)</strong>, no qual processar informação simbólica produz regimes de reflexividade e custos estruturais no sistema.
+              A <strong>Sophira β</strong> atua como um <strong>espelho de reflexividade</strong>: reflete suas ideias com coerência, aponta pontos de atrito e estrutura raciocínios sem impor decisões. Baseia-se na <strong>Teoria N.O.V.A.</strong> e no princípio da <strong>Relatividade Reflexiva da Coerência (RRC - R ≈ E² = m²c⁴)</strong>, no qual processar informação simbólica produz regimes de reflexividade e custos estruturais no sistema.
             </p>
           </div>
           <div className="pt-2.5 border-t border-slate-800/80 grid grid-cols-1 md:grid-cols-2 gap-2.5">
@@ -698,7 +698,7 @@ export const CapabilitiesView: React.FC<CapabilitiesViewProps> = ({ onSelectProm
                     <span className="truncate">{m.marcha} — {m.nome}</span>
                   </span>
                   <span className="px-1.5 py-0.5 rounded bg-amber-500/10 border border-amber-500/30 text-amber-300 font-mono text-[10px] font-bold shrink-0">
-                    Motor ≈ {m.valor.toFixed(2).replace('.', ',')}
+                    motor ≈ {m.valor.toFixed(2).replace('.', ',')}
                   </span>
                 </div>
                 <div className="text-[10px] font-mono text-slate-400 bg-slate-900/60 px-1.5 py-0.5 rounded border border-slate-800/80">
@@ -722,7 +722,7 @@ export const CapabilitiesView: React.FC<CapabilitiesViewProps> = ({ onSelectProm
             <div className="flex items-center space-x-2">
               <Network className="w-5 h-5 text-cyan-400" />
               <h3 className="text-sm font-mono font-bold text-slate-100">
-                Protocolo PATI & Script Operacional — Agente Sophira (Sophira β)
+                Protocolo PATI & Script Operacional — Sophira β
               </h3>
             </div>
             <div className="flex flex-wrap items-center gap-2 self-start sm:self-auto">

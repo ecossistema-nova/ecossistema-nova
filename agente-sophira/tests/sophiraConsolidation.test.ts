@@ -702,9 +702,9 @@ describe("Sophira Beta — Resiliencia, Telemetria Limpa e Coerencia Externa vs 
     const chatSrc = fs.readFileSync(path.join(root, "src/components/SophiraOperatorChat.tsx"), "utf-8");
     const navbarSrc = fs.readFileSync(path.join(root, "src/components/Navbar.tsx"), "utf-8");
 
-    assert.match(appSrc, /Agente Sophira \(SophiRa Beta\)/);
-    assert.match(navbarSrc, /Agente Sophira \(SophiRa Beta\)/);
-    assert.match(chatSrc, /Agente Sophira \(SophiRa Beta\)/);
+    assert.match(appSrc, /Sophira β/);
+    assert.match(navbarSrc, /Sophira β/);
+    assert.match(chatSrc, /Sophira β/);
     assert.doesNotMatch(chatSrc, /distinto da Sophira externa|distinto da API e documentação externa/i);
 
     assert.doesNotMatch(serverSrc, /sophirabeta\.ai\.studio|sophira-beta\.ai\.studio/i);

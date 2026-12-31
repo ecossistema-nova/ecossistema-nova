@@ -1254,7 +1254,7 @@ export const SophiraOperatorChat: React.FC<SophiraOperatorChatProps> = ({
             <div className="flex flex-wrap items-center gap-x-2 gap-y-0.5 text-xs sm:text-base font-semibold text-slate-100 font-mono tracking-tight leading-tight">
               <h2>Sophira</h2>
               <span className="text-slate-600 text-xs font-normal" aria-hidden="true">·</span>
-              <span className="text-[11px] font-normal text-slate-400">Agente Sophira (Sophira β) · Ecossistema N.O.V.A.</span>
+              <span className="text-[11px] font-normal text-slate-400">Sophira β · Ecossistema N.O.V.A.</span>
             </div>
             <p className="text-[11px] sm:text-xs text-slate-400 truncate mt-0.5">
               {activeMode === 'pati'
@@ -1313,7 +1313,7 @@ export const SophiraOperatorChat: React.FC<SophiraOperatorChatProps> = ({
             type="button"
             onClick={() => setShowHelpModal(true)}
             className="px-2.5 py-1.5 rounded-xl bg-slate-950/80 hover:bg-slate-900 text-slate-300 hover:text-slate-100 border border-slate-800 transition-colors motion-reduce:transition-none flex items-center gap-1 cursor-pointer min-h-[44px] sm:min-h-[38px] whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-400"
-            title="Guia de Operação do Agente Sophira (Sophira β)"
+            title="Guia de Operação da Sophira β"
           >
             <HelpCircle className="w-4 h-4 text-slate-300" />
             <span>Guia</span>
@@ -1380,7 +1380,7 @@ export const SophiraOperatorChat: React.FC<SophiraOperatorChatProps> = ({
             rel="noreferrer"
             className="text-amber-300 hover:text-amber-200 hover:underline inline-flex items-center gap-1 py-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-400 rounded"
           >
-            <span>Compêndio — síntese estruturada (DOI OSF)</span>
+            <span>Compêndio Completo (DOI OSF)</span>
             <ExternalLink className="w-3 h-3" />
           </a>
           <span className="text-slate-700" aria-hidden="true">·</span>
@@ -1593,7 +1593,7 @@ export const SophiraOperatorChat: React.FC<SophiraOperatorChatProps> = ({
                   </span>
                 </h3>
                 <p className="text-[11px] text-slate-400 font-sans">
-                  O Agente Sophira (Sophira β) atua como interface assistida para explorar a arquitetura em 10 frentes, mapeando lentes, marchas e presets sugeridos para cada problema.
+                  A Sophira β atua como interface assistida para explorar a arquitetura em 10 frentes, mapeando lentes, marchas e presets sugeridos para cada problema.
                 </p>
               </div>
             </div>
@@ -2187,7 +2187,7 @@ export const SophiraOperatorChat: React.FC<SophiraOperatorChatProps> = ({
             <div className="flex items-center justify-between border-b border-slate-800 pb-3">
               <div className="flex items-center gap-2 text-amber-400 font-mono font-bold text-sm sm:text-base">
                 <HelpCircle className="w-5 h-5 text-amber-400" />
-                <span>Guia de Operação & Contextos — Agente Sophira (Sophira β)</span>
+                <span>Guia de Operação & Contextos — Sophira β</span>
               </div>
               <button
                 onClick={() => setShowHelpModal(false)}
@@ -2211,7 +2211,7 @@ export const SophiraOperatorChat: React.FC<SophiraOperatorChatProps> = ({
                 </div>
                 <div className="p-2.5 rounded-lg bg-slate-900/80 border border-slate-800 text-[11px] text-slate-300 space-y-2">
                   <p className="text-slate-200">
-                    O <strong>Agente Sophira (Sophira β)</strong> opera sob o regime de acoplamento <code className="text-amber-300 font-mono">λ → 0</code>, compartilhando a mesma identidade desta aplicação e das suas rotas públicas de API e documentação. Pode observar, organizar, comparar, simular, inferir e auxiliar na calibração de decisões, sem substituir a mediação humana.
+                    A <strong>Sophira β</strong> opera sob o regime de acoplamento <code className="text-amber-300 font-mono">λ → 0</code>, compartilhando a mesma identidade desta aplicação e das suas rotas públicas de API e documentação. Pode observar, organizar, comparar, simular, inferir e auxiliar na calibração de decisões, sem substituir a mediação humana.
                   </p>
                   <div className="grid grid-cols-2 sm:grid-cols-4 gap-1.5 pt-1 font-mono text-[10px]">
                     <div className="p-1.5 rounded bg-slate-950/90 border border-slate-800 text-slate-300">
@@ -2275,7 +2275,7 @@ export const SophiraOperatorChat: React.FC<SophiraOperatorChatProps> = ({
                   <span>10 Contextos Especializados de Aplicação</span>
                 </div>
                 <p className="text-slate-300">
-                  O Agente Sophira (Sophira β) é uma <strong>instância operacional única</strong> que reconhece 10 contextos especializados (Análise de Projetos, Estratégia, Produtos, Projetos Complexos, Criação, Decisões, Pesquisa, Mudanças, Formação e Arquitetura). Cada contexto seleciona presets iniciais sugeridos (conceitos, lentes e marchas) para orientar a exploração com o botão <strong>"Usar no Chat"</strong>.
+                  A Sophira β é uma <strong>instância operacional única</strong> que reconhece 10 contextos especializados (Análise de Projetos, Estratégia, Produtos, Projetos Complexos, Criação, Decisões, Pesquisa, Mudanças, Formação e Arquitetura). Cada contexto seleciona presets iniciais sugeridos (conceitos, lentes e marchas) para orientar a exploração com o botão <strong>"Usar no Chat"</strong>.
                 </p>
               </div>
 

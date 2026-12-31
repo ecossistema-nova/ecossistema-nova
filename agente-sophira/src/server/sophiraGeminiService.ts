@@ -12,16 +12,16 @@ export const SOPHIRA_GEMINI_TOOL_DECLARATIONS: FunctionDeclaration[] = [
   {
     name: 'calculate_nar_cac',
     description:
-      'CAC — Calculadora de Alta-Reflexividade Causal: calcula R_calculado por regime LDC (regime LDC I-III detectado, Marcha sugerida e salvaguardas) apenas quando o operador fornecer parametros numericos reais.',
+      'Executa cálculo paramétrico interno da Calculadora CAC (regime LDC I-III detectado, Marcha sugerida e salvaguardas) apenas quando o operador fornecer parametros numericos reais.',
     parameters: {
       type: Type.OBJECT,
       properties: {
-        coerencia: { type: Type.NUMBER, description: 'Coerencia sistemica C (ex: 0.1 a 1.0) (formato de entrada da ferramenta; não é definição da teoria)' },
-        massa_causal: { type: Type.NUMBER, description: 'Massa causal M (ex: 0.1 a 1.0) (formato de entrada da ferramenta; não é definição da teoria)' },
-        delta: { type: Type.NUMBER, description: 'Atrito/variacao Delta (ex: >= 0) (formato de entrada da ferramenta; não é definição da teoria)' },
-        nabla: { type: Type.NUMBER, description: 'Gradiente de estabilizacao Nabla (formato de entrada da ferramenta; não é definição da teoria)' },
-        lambda_acoplamento: { type: Type.NUMBER, description: 'Acoplamento lambda (formato de entrada da ferramenta; não é definição da teoria)' },
-        lambda_prime: { type: Type.NUMBER, description: 'Fechamento reflexivo lambda linha (formato de entrada da ferramenta; não é definição da teoria)' },
+        coerencia: { type: Type.NUMBER, description: 'Coerencia sistemica C (ex: 0.1 a 1.0)' },
+        massa_causal: { type: Type.NUMBER, description: 'Massa causal M (ex: 0.1 a 1.0)' },
+        delta: { type: Type.NUMBER, description: 'Atrito/variacao Delta (ex: >= 0)' },
+        nabla: { type: Type.NUMBER, description: 'Gradiente de estabilizacao Nabla' },
+        lambda_acoplamento: { type: Type.NUMBER, description: 'Acoplamento lambda' },
+        lambda_prime: { type: Type.NUMBER, description: 'Fechamento reflexivo lambda linha' },
       },
     },
   },
@@ -33,7 +33,7 @@ export const SOPHIRA_GEMINI_TOOL_DECLARATIONS: FunctionDeclaration[] = [
       type: Type.OBJECT,
       properties: {
         text: { type: Type.STRING, description: 'Tema, pergunta ou conceito a localizar no Atlas N.O.V.A.' },
-        maxPoints: { type: Type.NUMBER, description: 'Quantidade maxima de pontos (1 a 5) (formato de entrada da ferramenta; não é definição da teoria)' },
+        maxPoints: { type: Type.NUMBER, description: 'Quantidade maxima de pontos (1 a 5)' },
       },
       required: ['text'],
     },

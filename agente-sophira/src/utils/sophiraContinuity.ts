@@ -109,7 +109,7 @@ export function buildContinuityPackage(params: {
   return {
     schemaVersion: 'sophira-continuity-v1',
     exportedAt: new Date().toISOString(),
-    ecossistema: 'N.O.V.A. · Agente Sophira (Sophira β)',
+    ecossistema: 'N.O.V.A. · Sophira β',
     avisoVolatilidade:
       'Pacote voluntário gerado localmente a partir da aba aberta. A conversa desaparece ao fechar a aba; o texto enviado para obter respostas é processado por um provedor de IA (Google Gemini). Não inclua dados sensíveis que você não enviaria a um serviço de IA.',
     modoAtivo: mode,
@@ -182,7 +182,7 @@ export function serializeContinuityToMarkdown(pkg: SophiraContinuityPackage): st
           .join('\n')
       : '- (Nenhum documento anexado — reanexe arquivos localmente ao retomar se precisar reler trechos completos)';
 
-  return `# Pacote de Continuidade Voluntária — Agente Sophira (Sophira β)
+  return `# Pacote de Continuidade Voluntária — Sophira β
 - **Schema:** ${pkg.schemaVersion}
 - **Exportado em:** ${pkg.exportedAt}
 - **Modo / Marcha / Regime:** ${pkg.modoAtivo} / ${pkg.marchaReferencia} / ${pkg.regimeReferencia}
@@ -269,7 +269,7 @@ export function parseContinuityFileText(rawText: string): SophiraContinuityPacka
       ecossistema:
         typeof parsed.ecossistema === 'string' && parsed.ecossistema.trim()
           ? parsed.ecossistema.trim()
-          : 'N.O.V.A. · Agente Sophira (Sophira β)',
+          : 'N.O.V.A. · Sophira β',
       avisoVolatilidade:
         typeof parsed.avisoVolatilidade === 'string'
           ? parsed.avisoVolatilidade
@@ -355,7 +355,7 @@ export function parseContinuityFileText(rawText: string): SophiraContinuityPacka
   return {
     schemaVersion: 'sophira-continuity-v1',
     exportedAt: new Date().toISOString(),
-    ecossistema: 'N.O.V.A. · Agente Sophira (Sophira β)',
+    ecossistema: 'N.O.V.A. · Sophira β',
     avisoVolatilidade: 'Sessão retomada voluntariamente pelo usuário na aba aberta; mensagens enviadas para resposta são processadas por provedor de IA (Google Gemini).',
     modoAtivo: 'standard',
     marchaReferencia: 'M2',

@@ -92,7 +92,7 @@ export const INTEROP_DEPTH_PRESETS: InteropDepthPreset[] = [
   {
     id: 'tecnico',
     label: 'Técnico',
-    resumo: 'Inclui formulações em Unicode, CAC e todos os endpoints públicos reais.',
+    resumo: 'Inclui formulações em Unicode e todos os endpoints públicos reais.',
     indicadoPara: 'Conectar agentes com acesso web, APIs REST, OpenAPI, Tools ou MCP'
   }
 ];
@@ -183,14 +183,13 @@ export function buildExportableContext(
 ## 9. Recursos Públicos de Consulta
 - Guia Público (PDF): ${cleanOrigin}${GUIA_PUBLICO_PDF_PATH}
 - Contexto Markdown Integral: ${cleanOrigin}/ai/context
-- Síntese Estruturada (Markdown): ${cleanOrigin}/llms-full.txt`;
+- Corpus Completo (Markdown): ${cleanOrigin}/llms-full.txt`;
   }
 
   return `${operacionalBlock}
 
-## 9. Camada Computacional e CAC (Doc 11 & Doc 12)
-- CAC — Calculadora de Alta-Reflexividade Causal (Doc 11): calcula R_calculado por regime LDC.
-- Regra de cálculo: Quando houver parâmetros numéricos fornecidos pelo operador, calcule explicitamente; quando ausentes, declare a análise como conceitual/estimativa e liste as lacunas sem inventar números.
+## 9. Camada Computacional (Doc 11 & Doc 12)
+- Regra de cálculo: Quando houver parâmetros numéricos fornecidos pelo operador, calcule explicitamente apenas o que a implementação suporta; quando ausentes, declare a análise como conceitual/estimativa e liste as lacunas sem inventar números.
 - Salvaguarda CAC: C = 0 ou acoplamento nulo sem variação sinaliza estagnação reflexiva (BLOQUEIO_ESTATICIDADE).
 
 ## 10. Endpoints Reais de Interoperabilidade (Host: ${cleanOrigin})
@@ -212,7 +211,7 @@ export function buildExportableContext(
 - Etapas PATI (0–12): ${cleanOrigin}/api/public/pati
 
 ### Execução e Processamento (POST JSON — requer cliente HTTP/Tools)
-- Calculadora CAC (cálculo interno de regime): POST ${cleanOrigin}/api/nar/sincronizar
+- Cálculo interno de regime (compatibilidade): POST ${cleanOrigin}/api/nar/sincronizar
   Body JSON: { "coerencia": 0..1, "massa_causal": 0..1, "delta": 0..1, "nabla": 0..1, "lambda_acoplamento": 0..1, "lambda_prime": 0..1 }
 - Chat Reflexivo Sophira β: POST ${cleanOrigin}/api/sophira/chat
   Body JSON: { "message": "string", "marcha": "M1..M8", "regime": "LDC-I|LDC-II|LDC-III", "mode": "standard|pati|mpw" }
@@ -288,10 +287,10 @@ export const INTEROP_RESOURCE_GROUPS: InteropResourceGroup[] = [
         descricao: 'Mapa compacto de descoberta para indexadores e modelos de linguagem.'
       },
       {
-        label: 'Síntese Estruturada (/llms-full.txt)',
+        label: 'Corpus Completo (/llms-full.txt)',
         path: '/llms-full.txt',
         method: 'GET',
-        descricao: 'Síntese estruturada, sem texto integral dos documentos, da RRC, LDC I–III, Marchas, PATI e 12 Pontos.'
+        descricao: 'Texto integral estruturado da RRC, LDC I–III, Marchas, PATI e 12 Pontos.'
       },
       {
         label: 'Guia Técnico de Contexto (/ai/context)',
@@ -323,7 +322,7 @@ export const INTEROP_RESOURCE_GROUPS: InteropResourceGroup[] = [
         label: 'Corpus JSON (/api/public/corpus)',
         path: '/api/public/corpus',
         method: 'GET',
-        descricao: 'Retorna metadados oficiais, regime λ e a síntese estruturada em Markdown em JSON.'
+        descricao: 'Retorna metadados oficiais, regime λ e Markdown completo em JSON.'
       },
       {
         label: 'Marchas / 12 Pontos / PATI (/api/public/marchas)',
@@ -332,10 +331,10 @@ export const INTEROP_RESOURCE_GROUPS: InteropResourceGroup[] = [
         descricao: 'Consulte também /api/public/12-pontos e /api/public/pati em JSON.'
       },
       {
-        label: 'Calculadora CAC (POST /api/nar/sincronizar)',
+        label: 'Cálculo interno de regime (POST /api/nar/sincronizar)',
         path: '/api/nar/sincronizar',
         method: 'POST',
-        descricao: 'Cálculo interno de regime da CAC: detecta regime LDC, sugere Marcha e verifica salvaguardas.'
+        descricao: 'Cálculo interno de regime e verificação técnica de salvaguardas (rota mantida por compatibilidade).'
       },
       {
         label: 'Chat Reflexivo (POST /api/sophira/chat)',

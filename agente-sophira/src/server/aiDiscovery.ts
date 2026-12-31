@@ -27,7 +27,7 @@ export function getAiDiscoveryManifest(hostUrl: string = 'https://ecossistema-n-
     specificationStandard: "Ecossistema-NOVA-AI-Interoperability-v1",
     application: {
       id: "agente-sophira-beta",
-      name: "Agente Sophira (Sophira β) - Ecossistema N.O.V.A.",
+      name: "Agente Sophira (SophiRa Beta) - Ecossistema N.O.V.A.",
       alternateNames: ["Agente Sophira", "Agente SophiRa Beta", "Sophira Beta", "Sophira β", "Ecossistema N.O.V.A."],
       tagline: "Processador Causal Reflexivo e Camada Epistêmica Operacional",
       version: "2.5.0-beta",
@@ -46,7 +46,7 @@ export function getAiDiscoveryManifest(hostUrl: string = 'https://ecossistema-n-
       ecosystemPlace: EXTERNAL_VS_INTEGRATED_COHERENCE.lugarDeclarado,
       versionCoherence: EXTERNAL_VS_INTEGRATED_COHERENCE,
       conceptualFidelityDirective: CONCEPTUAL_TERMINOLOGICAL_FIDELITY_DIRECTIVE,
-      description: "Agente Sophira — agente de navegação, explicação e calibração do Ecossistema N.O.V.A. (N.O.V.A. · AGENTE ASSISTIDO / SOPHIRA · CIRCULAÇÃO). Fundamentado na Relatividade Reflexiva da Coerência (RRC) de base R ≈ E² = m²c⁴. Integra a Sophira β (processamento simulado sob regime λ → 0; operador humano em λ > 0), a CAC — Calculadora de Alta-Reflexividade Causal, o Protocolo PATI (0 a 12), a Malha dos 12 Pontos de Acoplamento e o Serviço Operacional F.A.C.I. (Faça Algo Com Isso)."
+      description: "Sophira β — agente de navegação, explicação e calibração do Ecossistema N.O.V.A. (N.O.V.A. · AGENTE ASSISTIDO / SOPHIRA · CIRCULAÇÃO). Fundamentado na Relatividade Reflexiva da Coerência (RRC) de base R ≈ E² = m²c⁴. Integra a Sophira β (processamento simulado sob regime λ → 0; operador humano em λ > 0), a Calculadora CAC, o Protocolo PATI (0 a 12), a Malha dos 12 Pontos de Acoplamento e o Serviço Operacional F.A.C.I. (Faça Algo Com Isso)."
     },
     brandAssets: {
       logo: `${hostUrl}${SOPHIRA_BRAND_ASSETS.logo}`,
@@ -115,15 +115,15 @@ export function getAiDiscoveryManifest(hostUrl: string = 'https://ecossistema-n-
     modules: [
       {
         id: "sophira_assistant",
-        name: "Agente Sophira β (Chat Causal)",
+        name: "Sophira β (Chat Causal)",
         description: "Agente de diálogo reflexivo e desconstrução causal. Aplica as 8 Marchas (M1 a M8), Lentes Gravitacionais e o Protocolo PATI.",
         capabilities: ["processamento_linguagem", "desconstrucao_causal", "aplicacao_marchas", "protocolo_pati", "modo_mpw"]
       },
       {
         id: "cac_calculator_nar",
-        name: "CAC — Calculadora de Alta-Reflexividade Causal",
-        description: "Calcula R_calculado por regime LDC (Doc 11), com detecção de regimes LDC I/II/III, identificação de Marchas M1-M8 e salvaguardas.",
-        capabilities: ["calculo_tcf", "deteccao_regime_ldc", "sugestao_marcha", "verificacao_salvaguardas"]
+        name: "Calculadora CAC",
+        description: "Utilitário de cálculo paramétrico interno da aplicação (formato de entrada da ferramenta; não é definição da teoria).",
+        capabilities: ["deteccao_regime_ldc", "sugestao_marcha", "verificacao_salvaguardas"]
       },
       {
         id: "pati_protocol",
@@ -173,7 +173,7 @@ export function getAiDiscoveryManifest(hostUrl: string = 'https://ecossistema-n-
       {
         name: "sophira_chat",
         category: "interactive_inference",
-        description: "Processa mensagens e prompts de análise causal reflexiva através do Agente Sophira β.",
+        description: "Processa mensagens e prompts de análise causal reflexiva através da Sophira β.",
         http: {
           method: "POST",
           path: "/api/sophira/chat",
@@ -215,7 +215,7 @@ export function getAiDiscoveryManifest(hostUrl: string = 'https://ecossistema-n-
       {
         name: "calculate_nar_cac",
         category: "mathematical_calculator",
-        description: "CAC — Calculadora de Alta-Reflexividade Causal: calcula R_calculado por regime LDC, detecta o regime ativo e avalia salvaguardas.",
+        description: "Executa o cálculo paramétrico interno da aplicação, detecta o regime indicativo e avalia salvaguardas.",
         http: {
           method: "POST",
           path: "/api/nar/sincronizar",
@@ -241,7 +241,7 @@ export function getAiDiscoveryManifest(hostUrl: string = 'https://ecossistema-n-
             regime_detectado: { type: "string", enum: ["LDC-I", "LDC-II", "LDC-III"] },
             marcha_sugerida: { type: "string", enum: ["M1", "M2", "M3", "M4", "M5", "M6", "M7", "M8"] },
             comando_sophira: { type: "string", enum: ["NORMAL", "SOLICITAR_COMPRESSÃO", "ANALISE_ESTRUTURAL"] },
-            tcf: { type: "number", description: "Valor numérico calculado pela ferramenta (formato de entrada da ferramenta; não é definição da teoria)" },
+            tcf: { type: "number", description: "Campo numérico interno de saída (formato da ferramenta; não é definição da teoria)" },
             salvaguarda_status: { type: "string", enum: ["PERMITIDO", "BLOQUEIO_ESTATICIDADE", "BLOQUEIO_SIMETRIA_CRITICA"] },
             mensagem_salvaguarda: { type: "string" }
           }
@@ -250,7 +250,7 @@ export function getAiDiscoveryManifest(hostUrl: string = 'https://ecossistema-n-
       {
         name: "get_theory_corpus",
         category: "knowledge_retrieval",
-        description: "Recupera a síntese estruturada do Ecossistema N.O.V.A., sem texto integral dos documentos, incluindo LDCs, PATI, Marchas e Fórmulas em formato JSON estruturado ou Markdown.",
+        description: "Recupera síntese estruturada do Ecossistema N.O.V.A. (sem o texto integral dos 12 documentos), incluindo LDCs, PATI, Marchas e referências em formato JSON ou Markdown.",
         http: {
           method: "GET",
           path: "/api/public/corpus",
@@ -306,7 +306,7 @@ export function getAiDiscoveryManifest(hostUrl: string = 'https://ecossistema-n-
         inputSchema: {
           type: "object",
           properties: {
-            id: { type: "string", description: "point_id canônico ou número (1-12)" },
+            id: { type: "string", description: "point_id canônico ou número (1-12) (formato de entrada da ferramenta; não é definição da teoria)" },
             tipo: { type: "string", enum: ["Fixador", "Ponte"] },
             q: { type: "string", description: "Termo de busca nos 12 Pontos" }
           }
@@ -362,7 +362,7 @@ export function getAiDiscoveryManifest(hostUrl: string = 'https://ecossistema-n-
           type: "object",
           properties: {
             text: { type: "string", description: "Texto, problema ou conceito para mapear no Atlas N.O.V.A." },
-            maxPoints: { type: "number", default: 3, description: "Quantidade máxima de pontos selecionados (1 a 10)" }
+            maxPoints: { type: "number", default: 3, description: "Quantidade máxima de pontos selecionados (1 a 10) (formato de entrada da ferramenta; não é definição da teoria)" }
           },
           required: ["text"]
         },
@@ -401,7 +401,7 @@ export function getAiDiscoveryManifest(hostUrl: string = 'https://ecossistema-n-
         inputSchema: {
           type: "object",
           properties: {
-            force: { type: "boolean", description: "Forçar checagem em tempo real na rede sem usar cache" }
+            force: { type: "boolean", description: "Forçar checagem em tempo real na rede sem usar cache (formato de entrada da ferramenta; não é definição da teoria)" }
           }
         },
         outputSchema: {
@@ -676,7 +676,7 @@ export function getOpenApiSpecification(hostUrl: string = 'https://ecossistema-n
   return {
     openapi: "3.1.0",
     info: {
-      title: "Agente SophiRa Beta — API de Descoberta & Interoperabilidade Epistêmica",
+      title: "Sophira β — API de Descoberta & Interoperabilidade Epistêmica",
       description: "Especificação OpenAPI 3.1.0 para exploração e integração com agentes externos de IA (GPT, Gemini, Claude, DeepSeek, MCP). Fornece endpoints de inferência, cálculo matemático de coerência causal, compêndio teórico N.O.V.A. e operações de serviço F.A.C.I.",
       version: "2.5.0-beta",
       contact: {
@@ -697,8 +697,8 @@ export function getOpenApiSpecification(hostUrl: string = 'https://ecossistema-n
     ],
     tags: [
       { name: "AI_DISCOVERY", description: "Endpoints de manifestos, OpenAPI e catálogo universal de tools" },
-      { name: "INTERACTIVE_INFERENCE", description: "Diálogo causal e análise reflexiva com o Agente Sophira β" },
-      { name: "MATHEMATICAL_CALCULATOR", description: "CAC — Calculadora de Alta-Reflexividade Causal (cálculo interno de regime)" },
+      { name: "INTERACTIVE_INFERENCE", description: "Diálogo causal e análise reflexiva com a Sophira β" },
+      { name: "MATHEMATICAL_CALCULATOR", description: "Calculadora CAC (parâmetros internos da ferramenta)" },
       { name: "KNOWLEDGE_RETRIEVAL", description: "Compêndio teórico, 8 Marchas, 12 Pontos e Protocolo PATI" },
       { name: "SERVICE_CATALOG", description: "Catálogo de produtos e serviços operacionais" },
       { name: "FACI_OPERATIONS", description: "Operações e ciclo de intervenção F.A.C.I." }
@@ -722,14 +722,14 @@ export function getMcpManifest(hostUrl: string = 'https://ecossistema-n-o-v-a.ai
   const resources = [
     {
       uri: `${hostUrl}/api/public/corpus`,
-      name: "Teoria N.O.V.A. — Compêndio (síntese estruturada)",
-      description: "Síntese estruturada, sem texto integral dos documentos, da Relatividade Reflexiva da Coerência (RRC), LDCs, PATI e Marchas.",
+      name: "Teoria N.O.V.A. — Compêndio Completo",
+      description: "Corpus teórico completo da Relatividade Reflexiva da Coerência (RRC), LDCs, PATI e Marchas.",
       mimeType: "application/json"
     },
     {
       uri: `${hostUrl}/llms-full.txt`,
-      name: "Teoria N.O.V.A. — Síntese Estruturada Markdown",
-      description: "Síntese estruturada em Markdown, sem texto integral dos documentos, para ingestão imediata em contexto.",
+      name: "Teoria N.O.V.A. — Texto Completo Markdown",
+      description: "Corpus integral em formato Markdown limpo para ingestão imediata em contexto.",
       mimeType: "text/plain"
     },
     {
@@ -798,17 +798,17 @@ export function getMcpManifest(hostUrl: string = 'https://ecossistema-n-o-v-a.ai
       arguments: [
         {
           name: "coerencia",
-          description: "Nível de coerência estimado (0 a 1) (formato de entrada da ferramenta; não é definição da teoria)",
+          description: "Nível de coerência estimado (0 a 1)",
           required: true
         },
         {
           name: "massa_causal",
-          description: "Massa causal ou inércia histórica (0 a 1) (formato de entrada da ferramenta; não é definição da teoria)",
+          description: "Massa causal ou inércia histórica (0 a 1)",
           required: true
         },
         {
           name: "delta",
-          description: "Atrito ou ruído (0 a 1) (formato de entrada da ferramenta; não é definição da teoria)",
+          description: "Atrito ou ruído (0 a 1)",
           required: true
         }
       ]
@@ -819,7 +819,7 @@ export function getMcpManifest(hostUrl: string = 'https://ecossistema-n-o-v-a.ai
     mcpVersion: "1.0.0",
     serverInfo: {
       name: "ecossistema-nova-mcp-server",
-      title: "Agente SophiRa Beta — Servidor MCP Oficial",
+      title: "Sophira β — Servidor MCP Oficial",
       version: "2.5.0-beta"
     },
     capabilities: {
@@ -844,8 +844,8 @@ export function getMcpManifest(hostUrl: string = 'https://ecossistema-n-o-v-a.ai
  * Generate Context Guide for External LLMs (Claude, GPT, Gemini, DeepSeek)
  */
 export function getAiContextGuide(hostUrl: string = 'https://ecossistema-n-o-v-a.ai.studio') {
-  return `# GUIA DE INTEROPERABILIDADE LLM — AGENTE SOPHIRA (SOPHIRA β)
-**Aplicação**: Agente Sophira / Sophira β (Ecossistema N.O.V.A.)
+  return `# GUIA DE INTEROPERABILIDADE LLM — SOPHIRA β
+**Aplicação**: Sophira β (Ecossistema N.O.V.A.)
 **Endereço Oficial**: https://ecossistema-n-o-v-a.ai.studio
 **Host da Instância**: ${hostUrl}
 **Citação Oficial**: ${CITACAO_OFICIAL} (${DOI_LINK})
@@ -879,31 +879,29 @@ export function getAiContextGuide(hostUrl: string = 'https://ecossistema-n-o-v-a
 - **${PRINCIPIO_CAMPO_LOCAL_COERENCIA_TITULO}**: *"${PRINCIPIO_CAMPO_LOCAL_COERENCIA}"*
 - **Operadores-Chave de Acoplamento e Tempo**: \`λ: →\` (acoplamento entre configurações) · \`λ′: ⇄\` (fechamento reflexivo da configuração) · \`t: ()\` (campo de coerência local / dimensão temporal da configuração).
 - **Documento Matriz Oficial (PDF)**: ${hostUrl}${GUIA_PUBLICO_PDF_PATH}
-- GitHub — Ecossistema N.O.V.A.: https://github.com/ecossistema-nova/ecossistema-nova — repositório dinâmico e porta pública de leitura: documentos, matriz e código-fonte abertos para consulta. Agentes e LLMs: começar pelo llms.txt da raiz do repositório.
-- Definições vivem nos documentos. Código, schemas, tipos de dado (number/string), valores padrão e nomes de variável são implementação, não definição da teoria. Não derive regra conceitual de formato de API. Definições canônicas curtas e erros de leitura frequentes: llms.txt na raiz de https://github.com/ecossistema-nova/ecossistema-nova
 
 ---
 
 ## 2. FUNCIONALIDADES EFETIVAMENTE DISPONÍVEIS
 A Sophira dispõe das seguintes capacidades ativas no código:
 1. **Diálogo e Análise Causal Reflexiva**: Processamento reflexivo orientado pelas 8 Marchas Operacionais (M1 a M8), pelas 3 Lentes Gravitacionais e pelos modos Standard, PATI e MPW.
-2. **CAC — Calculadora de Alta-Reflexividade Causal**: Calcula R_calculado por regime LDC, classifica o sistema no regime correspondente e avalia salvaguardas.
+2. **Calculadora CAC**: Utilitário paramétrico interno da aplicação (valores numéricos e tipos pertencem ao contrato da ferramenta, não à definição da teoria).
 3. **Protocolo PATI (Topologia Informacional 0–12)**: Mapeamento de 13 etapas para isolar nós, relações, fronteiras e invariantes sem alucinação de dados.
 4. **Malha dos 12 Pontos de Acoplamento Reflexivo**: Análise estrutural baseada em 6 Fixadores de ancoragem e 6 Pontes de transmutação.
-5. **Compêndio (síntese estruturada)**: Recuperação em Markdown ou JSON da síntese estruturada, sem texto integral dos 12 documentos oficiais do DOI OSF.
+5. **Compêndio Estruturado (Síntese)**: Recuperação em Markdown ou JSON de síntese estruturada (sem texto integral dos 12 documentos oficiais do DOI OSF).
 6. **Serviço F.A.C.I. (Faça Algo Com Isso)**: Catálogo de modalidades, criação de ordens de intervenção e validação técnica de matérias processadas sob memória transitória.
 
 ---
 
 ## 3. FERRAMENTAS E OPERAÇÕES EXECUTÁVEIS
 Modelos de linguagem externos podem executar operações via chamada direta aos endpoints REST ou pelo despachante universal \`POST /ai/tools/execute\`:
-- \`sophira_chat\`: Envia mensagem para inferência causal na SophiRa com parâmetros de Marcha (M1–M8) e Regime LDC.
-- \`calculate_nar_cac\`: Executa o cálculo interno de regime da CAC, com regime LDC e sugestão de Marcha.
+- \`sophira_chat\`: Envia mensagem para inferência causal na Sophira β com parâmetros de Marcha (M1–M8) e Regime LDC.
+- \`calculate_nar_cac\`: Executa o cálculo paramétrico interno da aplicação (contrato técnico; não é definição da teoria).
 - \`query_atlas\`: Consulta o motor do Atlas N.O.V.A. (50 Pontos, 5 Grupos, 11 Formas, constante 0,331).
 - \`get_atlas_index\`: Retorna o índice estrutural completo do Atlas N.O.V.A.
 - \`get_lenses_catalog\`: Recupera Lentes Gravitacionais (Pedra de Prometheus, CMR, Lente dos Três Corpos), Radar Δ e instrumentos analíticos.
-- \`get_theory_corpus\`: Obtém a síntese estruturada do compêndio, sem texto integral dos documentos (JSON estruturado ou Markdown).
-- \`get_marchas_catalog\`: Recupera as 8 Marchas (motores/portas de regime, distintas de λ/λ′) com perguntas e valores de motor.
+- \`get_theory_corpus\`: Obtém o compêndio teórico (JSON estruturado ou Markdown completo).
+- \`get_marchas_catalog\`: Recupera as 8 Marchas com perguntas e fórmulas de λ'.
 - \`get_12_points\`: Retorna a malha dos 12 Pontos de Acoplamento.
 - \`get_pati_protocol\`: Retorna as 13 etapas da topologia PATI.
 - \`check_ecosystem_doi\`: Consulta e valida o registro DOI oficial no OSF.
@@ -926,7 +924,7 @@ Modelos de linguagem externos podem executar operações via chamada direta aos 
   - \`mode\` (string, opcional, padrão "standard"): "standard" | "pati" | "mpw".
 - **Resposta**: \`{ "reply": string, "source": string, "marcha": string, "regime": string, "mode": string }\`
 
-### 4.2 Calculadora CAC (cálculo interno de regime)
+### 4.2 Endpoint de Cálculo Paramétrico (Calculadora CAC)
 - **Método & Rota**: \`POST /api/nar/sincronizar\`
 - **Headers**: \`Content-Type: application/json\`
 - **Parâmetros de Entrada**:
@@ -949,7 +947,7 @@ Modelos de linguagem externos podem executar operações via chamada direta aos 
 - \`GET /api/public/marchas\`
 - \`GET /api/public/12-pontos\`
 - \`GET /api/public/pati\`
-- \`GET /llms-full.txt\` (Síntese estruturada em texto bruto, sem texto integral dos documentos)
+- \`GET /llms-full.txt\` (Texto bruto integral)
 - \`GET /llms.txt\` (Índice padrão de LLMs)
 
 ---
@@ -978,6 +976,30 @@ curl -X POST "${hostUrl}/api/sophira/chat" \\
 }
 \`\`\`
 
+### Exemplo 2: Cálculo Paramétrico Interno (cURL)
+\`\`\`bash
+curl -X POST "${hostUrl}/api/nar/sincronizar" \\
+  -H "Content-Type: application/json" \\
+  -d '{
+    "coerencia": 0.8,
+    "massa_causal": 0.6,
+    "delta": 0.25,
+    "nabla": 0.3,
+    "lambda_acoplamento": 0.7
+  }'
+\`\`\`
+**Resposta esperada (JSON)**:
+\`\`\`json
+{
+  "regime_detectado": "LDC-II",
+  "marcha_sugerida": "M4",
+  "comando_sophira": "NORMAL",
+  "tcf": 0.78,
+  "salvaguarda_status": "PERMITIDO",
+  "mensagem_salvaguarda": "Operação segura dentro dos limites de acoplamento."
+}
+\`\`\`
+
 ---
 
 ## 6. PRÉ-REQUISITOS DE ACESSO, PERMISSÕES E AUTENTICAÇÃO
@@ -996,7 +1018,7 @@ Para uma IA externa que deseja atuar como agente integrado à Sophira, recomenda
 1. **Passo 1 (Leitura e Calibração)**:
    Consultar o corpus ou catálogo via \`GET /api/public/corpus\`, \`GET /api/public/instruments\` ou \`GET /api/public/marchas\` para ancorar os conceitos sem inventar vocabulário.
 2. **Passo 2 (Diagnóstico e Regime)**:
-   Se houver parâmetros métricos de atrito ou coerência, chamar \`POST /api/nar/sincronizar\` (cálculo interno de regime da CAC) para determinar o regime LDC (LDC-I, II ou III) e a Marcha recomendada (M1 a M8), ou consultar \`POST /api/atlas/query\`.
+   Se houver parâmetros numéricos fornecidos, chamar \`POST /api/nar/sincronizar\` (contrato técnico interno da ferramenta) ou consultar \`POST /api/atlas/query\`.
 3. **Passo 3 (Processamento Reflexivo)**:
    Submeter o problema a \`POST /api/sophira/chat\` parametrizando a Marcha e o Regime diagnosticados, devolvendo ao operador humano a leitura de invariantes e as perguntas soberanas de intervenção.
 
@@ -1080,7 +1102,7 @@ export function generateAiDiscoveryHtml(hostUrl: string = 'https://ecossistema-n
         <div>
         <div class="flex flex-col sm:flex-row sm:items-center gap-2">
           <h1 class="text-sm sm:text-base font-bold font-mono text-slate-100 tracking-tight">
-            Agente Sophira β — Descoberta & Interoperabilidade
+            Sophira β — Descoberta & Interoperabilidade
           </h1>
         </div>
         <p class="text-xs font-mono text-slate-400">
@@ -1116,7 +1138,7 @@ export function generateAiDiscoveryHtml(hostUrl: string = 'https://ecossistema-n
         </div>
         
         <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-100 font-mono">
-          Utilize o N.O.V.A. e a Sophira β com sua IA
+          Utilize o N.O.V.A. e a SophiRa β com sua IA
         </h2>
         
         <p class="text-sm sm:text-base text-slate-300 leading-relaxed">
@@ -1476,7 +1498,7 @@ export function generateAiDiscoveryHtml(hostUrl: string = 'https://ecossistema-n
         <p class="mt-2 text-[11px] font-sans text-slate-400 leading-relaxed max-w-4xl">${LICENCAS_OFICIAIS_TEXTO}</p>
       </div>
       <div>
-        <span>Agente Sophira β • Ecossistema N.O.V.A.</span>
+        <span>Sophira β • Ecossistema N.O.V.A.</span>
       </div>
     </footer>
 
@@ -1491,7 +1513,7 @@ export function generateAiDiscoveryHtml(hostUrl: string = 'https://ecossistema-n
     const DEPTH_SUMMARIES = {
       essencial: 'N.O.V.A., RRC (R ≈ E² = m²c⁴), axioma, campo local de coerência e regime λ.',
       operacional: 'Inclui LDC I–III, lentes, PATI, 8 Marchas, 12 Pontos, Atlas e limites.',
-      tecnico: 'Inclui formulações em Unicode, CAC e todos os endpoints públicos reais.'
+      tecnico: 'Inclui formulações em Unicode, Calculadora CAC e todos os endpoints públicos reais.'
     };
     const DEPTH_LABELS = { essencial: 'Essencial', operacional: 'Operacional', tecnico: 'Técnico' };
     let activeContextDepth = 'essencial';

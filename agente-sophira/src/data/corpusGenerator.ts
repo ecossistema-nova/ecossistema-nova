@@ -23,6 +23,7 @@ DOI OSF Oficial: ${DOI_LINK}
 Interface Mínima: ${INTERFACE_MINIMA_LINK}
 Canais Oficiais: Instagram: @eu.wolvo | @teorianova | E-mail: treorianova@gmail.com
 GitHub — Ecossistema N.O.V.A.: https://github.com/ecossistema-nova/ecossistema-nova — repositório dinâmico e porta pública de leitura: documentos, matriz e código-fonte abertos para consulta. Agentes e LLMs: começar pelo llms.txt da raiz do repositório.
+
 Definições vivem nos documentos. Código, schemas, tipos de dado (number/string), valores padrão e nomes de variável são implementação, não definição da teoria. Não derive regra conceitual de formato de API. Definições canônicas curtas e erros de leitura frequentes: llms.txt na raiz de https://github.com/ecossistema-nova/ecossistema-nova
 
 ---
@@ -149,7 +150,7 @@ ${ENSINAMENTO_PERGUNTAS_E_RESOLUCAO.possibilidadesAtuacao.map((pos) => `  - ${po
 
 ---
 
-## 10. SCRIPT OPERACIONAL DO AGENTE SOPHIRA β
+## 10. SCRIPT OPERACIONAL DA SOPHIRA β
 - **Definição Operacional**: ${SCRIPT_OPERACIONAL_SOPHIRA_BETA.definicao}
 - **Princípio**: ${SCRIPT_OPERACIONAL_SOPHIRA_BETA.principio}
 - **Fluxo Causal**: \`${SCRIPT_OPERACIONAL_SOPHIRA_BETA.fluxo}\`
@@ -266,7 +267,9 @@ ${ENSINAMENTO_PERGUNTAS_E_RESOLUCAO.paragrafos.join('\n\n')}
 `;
 
     case 'topologia':
-      return header;
+      return `${header}
+## RECURSO DE APOIO À INVESTIGAÇÃO (NÃO É INSTRUMENTO FORMAL DA TEORIA)
+`;
 
     case 'ldc':
       return `${header}
