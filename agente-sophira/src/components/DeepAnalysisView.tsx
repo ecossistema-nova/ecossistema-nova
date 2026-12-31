@@ -62,7 +62,7 @@ Estruture o campo mapeando:
 5. Trajetórias (Lançar → Habitar → Fechar, bifurcações, ciclos);
 6. Transformação e dinâmica do mapa;
 7. Aplicação das Três Lentes (Pedra de Prometheus, CMR: Δ Estrutural/Instrumental/Dissipativo, Três Corpos);
-8. Regime D8 / Marcha λ (M1 a M8) e ciclo;
+8. Regime D8 / Marcha (M1 a M8) e ciclo;
 9. Invariantes estruturais;
 10. Compressão Estrutural (menor representação que preserva a estrutura);
 11. Reconstrução & Auditoria (Fidelidade, Perda, Distorção, Lacunas);
@@ -226,7 +226,7 @@ Material a analisar:`;
           </div>
 
           <div className="p-3 rounded-xl bg-slate-950/70 border border-slate-800 space-y-1 text-[11px] font-sans text-slate-300">
-            <div className="font-mono font-bold text-amber-400">Script Operacional — Agente Sophira (SophiRa Beta):</div>
+            <div className="font-mono font-bold text-amber-400">Script Operacional — Agente Sophira (Sophira β):</div>
             <p>"{SCRIPT_OPERACIONAL_SOPHIRA_BETA.principio}"</p>
             <p className="text-slate-400 text-[10px] font-mono">
               Fluxo: {SCRIPT_OPERACIONAL_SOPHIRA_BETA.fluxo}

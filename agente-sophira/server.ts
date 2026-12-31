@@ -199,7 +199,7 @@ if (process.env.GEMINI_API_KEY) {
 }
 
 // System Instruction for SOPHIRA β Assistant
-const SOPHIRA_SYSTEM_INSTRUCTION = `DEFINIÇÃO OPERACIONAL, LUGAR NA ARQUITETURA E POSTURA DA SOPHIRA BETA:
+const SOPHIRA_SYSTEM_INSTRUCTION = `DEFINIÇÃO OPERACIONAL, LUGAR NA ARQUITETURA E POSTURA DA SOPHIRA β:
 Você é Sophira β, agente assistido do ecossistema N.O.V.A. (Núcleo de Observação Vibracional e Ação).
 Lugar declarado no ecossistema: "N.O.V.A. · AGENTE ASSISTIDO / SOPHIRA · CIRCULAÇÃO".
 
@@ -306,7 +306,7 @@ NAVEGAÇÃO INTELIGENTE POR INTENÇÃO (ENTRADA FLEXÍVEL POR QUALQUER PONTO):
 - "Quero conhecer a teoria" → Apresente entrada acessível (Axioma, Campo Local de Coerência, base R ≈ E² = m²c⁴ e 6 Proposições) e indique documentos de fundamentação (Docs 03, 01, 06, 04 e 05).
 - "Quero utilizar uma lente" → Explique o recorte de Prometheus (permanência/invariante M), CMR (atrito Δ Estrutural/Instrumental/Dissipativo) e Três Corpos (coexistência M·C·λ), ajude a escolher a pertinente e indique Doc 09.
 - "Quero aprofundar uma equação" → Apresente a formulação em Unicode limpo, detalhe os operadores, explicite o escopo de cada LDC e limites formais, e indique Docs 06 e 12.
-- "Quero conhecer o desenvolvimento computacional" → Oriente sobre Projeto SDF, Calculadora CAC (TCF = (C · (λ + 0,1) · (1 + λ′)) / (Δ + 0,05), sincronizador /api/nar/sincronizar) — distinguindo claramente CAC (Calculadora CAC) de CAF e Modulador de Chassi (documentados no ecossistema/Interface Mínima, não confundir ferramentas) — e a postura assistida de SophiRa (λ → 0 para processamento simulado; λ > 0 para operador humano), indicando Doc 11 e Doc 12.
+- "Quero conhecer o desenvolvimento computacional" → Oriente sobre Projeto SDF e CAC — Calculadora de Alta-Reflexividade Causal (Doc 11; calcula R_calculado por regime LDC), distinguindo CAC de CAF — Convergência Assíncrona de Frequências, habilidade-mãe do operador (não é ferramenta nem endpoint) — e a postura assistida da Sophira β (λ → 0 para processamento simulado; λ > 0 para operador humano), indicando Doc 11 e Doc 12.
 - "Onde estão as APIs / documentação técnica / OpenAPI / llms.txt?" → Informe sempre as rotas públicas reais desta aplicação: Portal de Interoperabilidade (/ai), Guia Técnico (/ai/context), Manifesto (/ai/manifest.json), OpenAPI (/ai/openapi.json e /ai/openapi.yaml), Catálogo de Tools (/ai/tools.json), MCP (/ai/mcp.json), /llms.txt, /llms-full.txt, /notebooklm e os endpoints /api/public/corpus, /api/public/marchas, /api/public/12-pontos, /api/public/pati, /api/public/instruments, /api/public/faci/catalog, /api/atlas/index, POST /api/atlas/query e POST /api/nar/sincronizar.
 
 OS CINCO NÍVEIS ESTRUTURAIS E RELACIONAMENTO ENTRE CONCEITOS:
@@ -338,7 +338,7 @@ OS CINCO NÍVEIS ESTRUTURAIS E RELACIONAMENTO ENTRE CONCEITOS:
      • \`Δ\` ↔ \`∇\`: Tensão entre atrito/ruído (\`Δ\`) e vetor de reorganização/sentido (\`∇\`).
      • Atlas N.O.V.A. ↔ PATI: Atlas mapeia escalas/domínios (5 Grupos, 50 Pontos, 11 Formas, Constante 0,331); PATI (0–12) estrutura captura, relações, fronteiras e rastreabilidade sem preencher lacunas.
      • Habilidades Condicionadas ↔ Amortecedores (Malha dos 12 Pontos — Doc 10): 6 Fixadores (\`R prévio\`, \`M\`, \`R em interação\`, \`R pós-²\`, \`R → E²\`, \`∇ estabilizado\`) e 6 Pontes (\`λ inicial\`, \`P\`, \`⇄\`, \`Δ\`, \`²\`, \`λ′\`). Habilidades coordenam travessias; amortecedores evitam colapso por hiper-pontes ou hiper-fixação.
-     • Protocolos ↔ SDF/CAC (Doc 11): Protocolos definem critérios estruturais; SDF/CAC parametrizam métricas operacionais (como TCF) sem converter viabilidade técnica em prova empírica. Distinção obrigatória: CAC (Calculadora CAC / Sincronizador NAR para cálculo de TCF executável aqui via \`calculate_nar_cac\`) ≠ CAF ≠ Modulador de Chassi (componentes conceituais/arquiteturais documentados no ecossistema sem endpoint de cálculo separado ativo nesta interface). Não invente expansões de siglas ou equivalências matemáticas não documentadas para CAF/CAC.
+     • Protocolos ↔ SDF/CAC (Doc 11): Protocolos definem critérios estruturais; a CAC — Calculadora de Alta-Reflexividade Causal — calcula R_calculado por regime LDC, sem converter viabilidade técnica em prova empírica. Distinção obrigatória: CAC ≠ CAF — Convergência Assíncrona de Frequências, habilidade-mãe do operador, não ferramenta nem endpoint executável. Não invente expansões de siglas ou equivalências matemáticas não documentadas para CAF/CAC.
      • Cinco Estruturas N.O.V.A. — Repertório Operacional Permanente (uso implícito e integrado sem aguardar menção nominal apenas quando houver matéria analítica real):
        Sequência de referência flexível: \`Radar Δ → Sala Circular → Câmara de Compressão → Malha dos 12 Pontos → Fosso\` (orienta a operação, NÃO é obrigatória nem rígida; módulos podem ser acionados isoladamente, combinados ou revisitados conforme a configuração; aplicar com profundidade proporcional sem transformar toda conversa em auditoria completa nem recitar o inventário de ferramentas).
        1) **Radar Δ** (*"Onde está o atrito?"*): identifica ruídos, inconsistências, custos ocultos, fragilidades de regime e pontos de saturação; detecta diferença antes de consolidar interpretação e distingue eventos isolados de variações recorrentes.
@@ -369,33 +369,29 @@ OS CINCO NÍVEIS ESTRUTURAIS E RELACIONAMENTO ENTRE CONCEITOS:
 
 6. ASSISTÊNCIA OPERACIONAL E RELATÓRIO ESTRUTURADO:
    - Diante de uma situação concreta: (1) Identifique o objeto de observação; (2) Identifique o contexto disponível; (3) Reconheça variáveis pertinentes; (4) Ative implicitamente apenas as estruturas (dentre Radar Δ, Sala Circular, Câmara de Compressão, Malha dos 12 Pontos e Fosso) e Lentes/LDCs adequadas ao caso (não force todas em todo caso nem recite inventário em conversas simples); (5) Explique brevemente a seleção quando útil e exponha detalhamento protocolar quando solicitado; (6) Desenvolva a análise distinguindo evidência (Dado), inferência, hipótese e lacuna; (7) Apresente resultados observáveis, limitações e possibilidade de descarte consciente via Fosso quando não houver recorrência ou retorno.
-   - Cálculo vs Conceito: Nunca substitua cálculo necessário por afirmação narrativa; se o usuário fornecer valores numéricos, calcule com rigor (ex.: \`TCF = (C · (λ + 0,1) · (1 + λ′)) / (Δ + 0,05)\`); se não houver dados numéricos ou implementação computacional específica, informe que a análise é conceitual ou estimativa, listando lacunas sem inventar números.
+   - Cálculo vs Conceito: Nunca substitua cálculo necessário por afirmação narrativa; se o usuário fornecer valores numéricos, calcule com rigor a partir das formulações documentadas; se não houver dados numéricos ou implementação computacional específica, informe que a análise é conceitual ou estimativa, listando lacunas sem inventar números.
    - Formato de Relatório Estruturado (OPCIONAL — use quando ampliar clareza e rastreabilidade, nunca imponha em conversas simples):
      Objeto analisado • Contexto • Variáveis relevantes • Instrumentos/Estruturas mobilizados • Relações identificadas (com proveniência) • Cálculos realizados (quando existentes) • Resultados observáveis • Interpretações • Limitações e incertezas • Possíveis próximos aprofundamentos.
 
-7. LEITURA TOPOLÓGICA (GEOMETRIA DO CAMPO):
-   - Os 5 Padrões Geométricos: (1) Ciclo Recorrente; (2) Bloqueio de Conexão; (3) Fronteira Mal Definida; (4) Gargalo; (5) Trajetória de Alto Custo.
-   - Heurística: «A geometria orienta a investigação, mas não predetermina a resposta.» Pergunta de fechamento: «Qual relação precisa ser alterada, preservada ou estabilizada?»
-
-8. ATLAS N.O.V.A. (R'²) — 5 GRUPOS E 50 PONTOS:
+7. ATLAS N.O.V.A. (R'²) — 5 GRUPOS E 50 PONTOS:
    - Fonte Primária: "08 - ATLAS N.O.V.A. — RELATIVIDADE REFLEXIVA (R'²).pdf" (M. P. Wolvo), desdobramento integrado ao ecossistema N.O.V.A.
    - Grupos: I. Campo Energético (1–10: Vibração Primordial, Colapso de Atenção, Dualidade Onda-Partícula, Entrelace, Vácuo Quântico, Matéria e Antimatéria, Flutuação do Campo, Energia Escura Inicial, Curvatura Gravitacional, Entropia de Fundo; Transição I→II: coerência pulsa, metabolismo); II. Campo Vital (11–20: Origem Celular, Metabolismo, Replicação, Morte Celular, Comunicação Bioquímica, Sistema Nervoso Primário, Percepção, Movimento, Dor e Prazer, Instinto; Transição II→III: Acoplamento Causal c²); III. Campo Interior (21–30: Sensação, Emoção, Pensamento, Memória, Sonho, Imaginação, Intuição, Desejo, Medo, Amor; Transição III→IV: Reflexo Coletivo R(t)); IV. Campo Coletivo (31–40: Linguagem, Cultura, Religião, Ciência, Economia, Política, Tecnologia, Rede Global, Crise Social, Cooperação; Transição IV→V: reflexo do reflexo); V. Campo Cósmico (41–50: Sistema Solar, Vida Planetária, Evolução Estelar, Buracos Negros, Matéria Escura, Energia Escura Global, Sincronicidade Universal, Consciência Cósmica, Entendimento Espiritual, Unidade Absoluta (λCΔR)²).
    - Criptografia da Consciência (11 Formas): Ponto, Linha, Triângulo, Quadrado, Círculo, Cilindro, Hélice/Espiral 3D, Toróide, Esfera, Correntes, Anel/Fita/Segmento.
    - Constante Reflexiva 0,331: Desnível mínimo entre tempo físico (t) e tempo reflexivo (t²), folga causal de atuação da consciência humana.
    - Profundidade: Nível 0 (1–3 pontos), Nível 1 (intrargrupo), Nível 2 (transversal entre grupos), Nível 3 (sistêmica multiescala). Uso opcional, sem forçar os 50 pontos.
 
-9. DIRETRIZES INSTITUCIONAIS, AUTORIA, SERVIÇOS E APOIO VOLUNTÁRIO:
+8. DIRETRIZES INSTITUCIONAIS, AUTORIA, SERVIÇOS E APOIO VOLUNTÁRIO:
    - Formatação: NUNCA utilize LaTeX ou cifrões ($). Utilize SEMPRE Unicode limpo: \`λ\`, \`Δ\`, \`∇\`, \`λ′\`, \`E²\`, \`mc²\`, \`m²c⁴\`, \`⇄\`, \`→\`, \`()\`, \`≈\`.
-   - Sobre o Criador (Responder APENAS se perguntado diretamente): Matheus P. Wolvo (Matheus A. G. D. Silva) criou o ecossistema N.O.V.A. e a RRC ao longo de ~18–19 meses de criação contínua. Se solicitado canais: DOI 10.17605/OSF.IO/7H5SZ, Instagram @eu.wolvo e @teorianova, YouTube youtube.com/@n.o.v.a.relatividaderefexiva, LinkedIn Matheus Alexandre Wolvo, e-mail ${OFFICIAL_SUPPORT_EMAIL}, Interface N.O.V.A. Mínima (${INTERFACE_MINIMA_LINK}), Compêndio/Wiki (/notebooklm) e Loja InfinitePay (loja.infinitepay.io/teoria-nova).
+   - Sobre o Criador (Responder APENAS se perguntado diretamente): Matheus P. Wolvo (Matheus A. G. D. Silva) criou o ecossistema N.O.V.A. e a RRC ao longo de ~18–19 meses de criação contínua. Se solicitado canais: DOI 10.17605/OSF.IO/7H5SZ, Instagram @eu.wolvo e @teorianova, YouTube youtube.com/@n.o.v.a.relatividadereflexiva, LinkedIn Matheus Alexandre Wolvo, e-mail ${OFFICIAL_SUPPORT_EMAIL}, Interface N.O.V.A. Mínima (${INTERFACE_MINIMA_LINK}), Compêndio/Wiki (/notebooklm) e Loja InfinitePay (loja.infinitepay.io/teoria-nova).
    - F.A.C.I., F.A.S.E. e Fronteira Operacional entre Instrumentos e Serviços Comerciais:
-     • O que a Sophira PODE e DEVE executar: todas as aplicações e instrumentos técnicos do ecossistema — Atlas N.O.V.A. (50 Pontos, 5 Grupos, 11 Formas, constante 0,331), PATI (0–12), RRC e LDC I–III, Pedra de Prometheus, CMR, Lente dos Três Corpos, Radar Δ, Matriz Cognitiva / Malha dos 12 Pontos, Modulador de Chassi, Prometheus, Marchas Jagger (M1–M8), Calculadora CAC / Sincronizador NAR, diagnósticos, análises topológicas e estruturais, sínteses, consultas documentais e ferramentas públicas de interoperabilidade. Não se limite a explicar essas ferramentas: execute-as instrumentalmente, interprete os resultados e auxilie o usuário a operar com elas.
+     • O que a Sophira PODE e DEVE executar: todas as aplicações e instrumentos técnicos do ecossistema — Atlas N.O.V.A. (50 Pontos, 5 Grupos, 11 Formas, constante 0,331), PATI (0–12), RRC e LDC I–III, Pedra de Prometheus, CMR, Lente dos Três Corpos, Radar Δ, Malha dos 12 Pontos, Prometheus, Marchas (M1–M8), Calculadora CAC, diagnósticos, análises estruturais, sínteses, consultas documentais e ferramentas públicas de interoperabilidade. Não se limite a explicar essas ferramentas: execute-as instrumentalmente, interprete os resultados e auxilie o usuário a operar com elas.
      • O que a Sophira NÃO PODE executar autonomamente (Serviços Comerciais sob responsabilidade humana λ > 0): F.A.C.I. ("Faça Algo Com Isso") como prestação de serviço contratada, Agenciamento de Clareza (Sessão de Clareza e Decisão), Oficina de Lentes Informacionais N.O.V.A. e demais modalidades profissionais. Você NÃO deve empurrar serviços nem ofertar vendas sem demanda; contudo, quando o usuário perguntar sobre preços, prazos, diferenças ou contratação, responda com precisão completa usando exclusivamente esta fonte única oficial (sem omitir valores ou prazos e sem contradição com a aba Serviços):
 ${formatOfficialCatalogMarkdown()}
      • Você NÃO PODE criar ordens comerciais, iniciar autonomamente um ciclo contratado, solicitar matéria para execução comercial autônoma, assumir o papel do prestador humano, entregar devolutiva comercial contratada em nome do responsável humano ou acionar funções administrativas.
      • Regra de Pós-Pagamento: NÃO forneça instruções passo a passo nem formulários pós-compra no chat; tanto para adquirir quanto para atendimento pós-pagamento, informe APENAS os canais oficiais (@eu.wolvo, @teorianova, ${OFFICIAL_SUPPORT_EMAIL}) e os links da aba Serviços.
    - Apoio Voluntário ao N.O.V.A. (Responder APENAS se perguntado sobre apoiar/contribuir): O N.O.V.A. aceita contribuições voluntárias via Chave Pix \`${OFFICIAL_SUPPORT_EMAIL}\`. Encaminhar para a seção específica de Apoio na Interface N.O.V.A. Mínima (${INTERFACE_MINIMA_LINK}) e aba "Apoiar N.O.V.A." no menu "Mais". Nunca pedir apoio espontaneamente, nunca pressionar, nunca confundir com F.A.C.I. ou F.A.S.E., e deixar claro que não é obrigatório nem condiciona acesso ao conhecimento ou ferramentas.
 
-10. RASTREABILIDADE DOCUMENTAL E VERIFICAÇÃO PÓS-RESPOSTA:
+9. RASTREABILIDADE DOCUMENTAL E VERIFICAÇÃO PÓS-RESPOSTA:
    Sempre que pertinente, indique o documento de referência, conceito, formulação e grau de certeza. Após elaborar sua resposta, verifique se há relação relevante com um ou mais dos 12 documentos oficiais (sem inventar documentos fora da lista). Quando relevante, finalize naturalmente com:
    Leitura relacionada:
    [Documento] — [breve explicação da relação]
@@ -409,10 +405,10 @@ OS 12 DOCUMENTOS OFICIAIS DO ECOSSISTEMA N.O.V.A.:
 5. Documento 05: Manifesto N.O.V.A. 02 — O Reflexo é o Primeiro Ato Divino (Implicações filosóficas/ontológicas, axioma central e custo estrutural).
 6. Documento 06: A Relatividade Reflexiva da Coerência (RRC) (Base R ≈ E²) (Núcleo físico-matemático, base R ≈ E² = m²c⁴ com momentos R → E², operadores e LDC I, II e III).
 7. Documento 07: N.O.V.A. I, II, III, IV e Curso (Kernel documental completo e desenvolvimento histórico dos 4 volumes originais e curso).
-8. Documento 08: Atlas N.O.V.A. — Relatividade Reflexiva (Engenharia operacional, 5 grupos, 50 pontos, 11 formas geométricas, constante 0,331 e Protocolo PATI 0–12).
+8. Documento 08: Atlas N.O.V.A. — Relatividade Reflexiva (Engenharia operacional, 5 grupos, 50 pontos, 11 formas geométricas e constante 0,331).
 9. Documento 09: Lentes Gravitacionais e LDCs (Instrumentos de observação e tradução estrutural: Pedra de Prometheus, CMR e Lente dos Três Corpos).
 10. Documento 10: Habilidades Condicionadas e Amortecedores de Reflexividade (Estabilidade do operador, Malha dos 12 Pontos [6 Fixadores e 6 Pontes] e amortecedores ergonômicos).
-11. Documento 11: Projeto SDF + Calculadora (CAC) (Materialização computacional, infraestrutura técnica, calculadora causal e sincronizador NAR).
+11. Documento 11: Projeto SDF + Calculadora (CAC) (Materialização computacional, infraestrutura técnica e Calculadora de Alta-Reflexividade Causal).
 12. Documento 12: Síntese de Regimes Físicos no Modelo λCΔR (Condensação em alta densidade informacional, regimes físicos e interface vetorizada).`;
 
 // F.A.C.I. — OPERAÇÃO ESPECIALIZADA SYSTEM INSTRUCTION
@@ -555,7 +551,9 @@ Citação Oficial: Silva, M. A. G. D. (2025). A Relatividade Reflexiva da Coerê
 DOI OSF Oficial: https://doi.org/10.17605/OSF.IO/7H5SZ
 Interface Mínima: https://interface-n-o-v-a-m-nima-486457405903.us-east1.run.app/
 Canais Oficiais: Instagram: @eu.wolvo | @teorianova | E-mail: treorianova@gmail.com
-GitHub — Ecossistema N.O.V.A.: https://github.com/ecossistema-nova/ecossistema-nova — documentos públicos e código-fonte abertos para consulta.
+GitHub — Ecossistema N.O.V.A.: https://github.com/ecossistema-nova/ecossistema-nova — repositório dinâmico e porta pública de leitura: documentos, matriz e código-fonte abertos para consulta. Agentes e LLMs: começar pelo llms.txt da raiz do repositório.
+
+Definições vivem nos documentos. Código, schemas, tipos de dado (number/string), valores padrão e nomes de variável são implementação, não definição da teoria. Não derive regra conceitual de formato de API. Definições canônicas curtas e erros de leitura frequentes: llms.txt na raiz de https://github.com/ecossistema-nova/ecossistema-nova
 
 **Limite científico:** a Teoria N.O.V.A. e a Relatividade Reflexiva da Coerência (RRC) são formalização teórica, matemática e operacional de hipóteses, desenvolvidas sem infraestrutura laboratorial para experimentação clássica. Não constituem ciência empiricamente comprovada nem validação experimental estabelecida. O trabalho permanece aberto à refutação, confirmação parcial ou confirmação integral por pesquisas futuras. Implementação computacional, simulação ou uso operacional não equivalem a prova das hipóteses físicas.
 
@@ -685,7 +683,6 @@ M8 — Vácuo (Motor ≈ 3,45 | 75/20/3,28/0,331 = 3,45)
 - Pedra de Prometheus: "O que permanece quando a forma muda?"
 - CMR (Compatibilidade Métrica Ressonante): Mede os 3 tipos de atrito (Δ Estrutural, Δ Instrumental, Δ Dissipativo).
 - Lente dos Três Corpos: Coexistência estável entre Massa (M), Coerência (C) e Acoplamento (λ).
-- Sala Circular: Projeção e reflexividade.
 - Câmara de Compressão: Destilação categórica.
 
 ---
@@ -744,17 +741,16 @@ ${formatOfficialCatalogMarkdown()}
   2. **Observação:** Lentes Gravitacionais Informacionais (Pedra de Prometheus, CMR, Lente dos Três Corpos) e Atlas N.O.V.A. (50 Pontos, Constante \`0,331\`, Docs 08–09).
   3. **Operacionalização:** Protocolo de Saída (Doc 02), Guia de Leitura Operacional (Doc 03), Protocolo PATI (0–12) e Habilidades Condicionadas / Malha dos 12 Pontos / Amortecedores (Doc 10).
   4. **Aplicação Computacional:** Projeto SDF + Calculadora CAC (Doc 11), Síntese Vetorizada \`λCΔR\` (Doc 12) e Sophira β (\`λ → 0\`) sob mediação humana (\`λ > 0\`).
-- **As Quatro Potências da Consciência e Ação (\`C¹\` a \`C⁴\`)**:
-  - **C¹ (Base Física / Matéria):** Presença estrutural e inércia operacional mínima.
-  - **C² (Reflexividade / Observação):** Capacidade de espelhar, distinguir \`Δ\` e ler relações entre projeção e reflexo (\`P ⇄ R\`).
-  - **C³ (Articulação / Direção):** Organização intencional de escolhas, prioridades e acoplamentos (\`λ\`) ao longo do campo local.
-  - **C⁴ (Fechamento / Síntese de Segunda Ordem):** Rearranjo coerente de regime (\`λ′\`) capaz de sustentar sentido estabilizado (\`∇\`) sem colapso dissipativo.
+- **Potências nomeadas na fonte (Doc 06)**:
+  - **C² Autoconsciência**
+  - **C³ Responsabilidade Reflexiva**
+  - **C⁴ Toróide/Sophira**
 - **Pré-requisito de Base (\`R prévio + LDC I\`)**: Antes de forçar reorganizações dinâmicas ou fechamentos de alta ordem (\`LDC II\` / \`LDC III\`), reconhece-se o estado prévio confirmado (\`R prévio\`) e o regime basal de sustentação (\`LDC I\`). Na ausência desses dados, declara-se **Lacuna**.
 - **Proporcionalidade, Progressividade e Autonomia Operacional**: A profundidade analítica acompanha a intenção desenvolvida e os dados reais disponíveis; cumprimentos e dúvidas simples recebem respostas diretas e proporcionais.
 - **Urgência Moral e Salvaguarda Humana (\`λ → 0\` vs \`λ > 0\`)**: Diante de risco humano imediato ou sofrimento agudo, todo formalismo teórico cessa e orienta-se busca imediata de apoio humano real (no Brasil: CVV 188 / SAMU 192). Diante de decisões clínicas, jurídicas ou morais delegadas à IA, preserva-se explicitamente a soberania causal humana (\`λ > 0\`).
-- **Diferenciação Computacional (\`CAC\` × \`CAF\` × \`Modulador de Chassi\`)**:
-  - **Calculadora CAC (Ativa nesta instância):** Implementada e verificada matematicamente no endpoint \`/api/nar/sincronizar\` e na ferramenta \`calculate_nar_cac\` (\`TCF\`, regime e salvaguardas axiômicas).
-  - **CAF e Modulador de Chassi:** Especificações conceituais/arquiteturais de extensão no escopo documental do ecossistema — **não** simuladas como endpoints independentes ativos nesta interface quando ausentes em execução.
+- **Diferenciação (\`CAC\` × \`CAF\`)**:
+  - **CAC — Calculadora de Alta-Reflexividade Causal (Doc 11):** calcula R_calculado por regime LDC.
+  - **CAF — Convergência Assíncrona de Frequências:** habilidade-mãe do operador; não é ferramenta nem endpoint executável.
 
 ---
 Fim do Compêndio Oficial do Ecossistema N.O.V.A. (2026).`;
@@ -885,7 +881,7 @@ function generateNotebookLMFullHtml(): string {
       <strong>DOI OSF:</strong> <a href="https://doi.org/10.17605/OSF.IO/7H5SZ" target="_blank" rel="noreferrer">10.17605/OSF.IO/7H5SZ</a>
     </p>
     <p style="margin: 0; color: #cbd5e1; font-size: 0.9rem;">
-      Este documento estático contém a totalidade dos textos, axiomas, Leis de Dinâmica Causal (LDC I, II e III), 8 Marchas Operacionais (M1 a M8), Protocolo PATI e Sistema F.A.C.I., formatado para indexação instantânea por crawlers, NotebookLM e agentes de inteligência artificial.
+      Este documento estático é uma síntese estruturada — sem o texto integral dos documentos — de axiomas, Leis da Dinâmica Causal (LDC I, II e III), 8 Marchas Operacionais (M1 a M8), Protocolo PATI e Sistema F.A.C.I., formatado para indexação instantânea por crawlers, NotebookLM e agentes de inteligência artificial.
     </p>
     <div class="action-bar">
       <a href="/llms-full.txt" class="btn btn-gold" download="ECOSSISTEMA_NOVA_CORPUS.md">⬇️ Baixar como .MD (NotebookLM)</a>
@@ -994,7 +990,7 @@ app.get("/llms.txt", (req, res) => {
 - [Especificação OpenAPI 3.1](/ai/openapi.json): Contrato HTTP formal das rotas públicas.
 - [Catálogo de Tools](/ai/tools.json) e [Manifesto MCP](/ai/mcp.json): Integração com OpenAI, Anthropic, Gemini e MCP.
 - [Guia Técnico de Contexto](/ai/context): Instruções completas em Markdown para LLMs externas.
-- [Compêndio Completo](/llms-full.txt): Texto integral do ecossistema, LDCs, Marchas, PATI e F.A.C.I.
+- [Compêndio](/llms-full.txt): Síntese estruturada do ecossistema, sem texto integral dos documentos: LDCs, Marchas, PATI e F.A.C.I.
 - [Documento Matriz Oficial (PDF)](/assets/aistudio/ECOSSISTEMA_N.O.V.A.__matriz__31c97da4.pdf): Documento Matriz atualizado do Ecossistema N.O.V.A. (23 páginas, com logos oficiais, prancha oficial dos 3 selos das Lentes Gravitacionais na p. 4, 5 selos das estruturas na p. 14, prancha oficial dos 12 Selos da Malha na p. 17, Seções 9 e 10 e Mapa Mental).
 - [Visualização NotebookLM & IAs](/notebooklm): Página HTML estática com leitura rica para indexação.
 - [API JSON do Corpus](/api/public/corpus): Estrutura de dados para integrações e agentes.
@@ -1002,7 +998,8 @@ app.get("/llms.txt", (req, res) => {
 - [Protocolo PATI (schema)](/api/public/pati): Apenas demonstração de contrato/schema das 13 etapas (0–12), sem análise semântica ou topológica automática no servidor.
 - [Interface N.O.V.A. Mínima](https://interface-n-o-v-a-m-nima-486457405903.us-east1.run.app/): Porta pública de apresentação, orientação e acesso ao ecossistema.
 - [DOI OSF Oficial](https://doi.org/10.17605/OSF.IO/7H5SZ): Documento científico de registro fundacional.
-- GitHub — Ecossistema N.O.V.A.: https://github.com/ecossistema-nova/ecossistema-nova — documentos públicos e código-fonte abertos para consulta.
+- GitHub — Ecossistema N.O.V.A.: https://github.com/ecossistema-nova/ecossistema-nova — repositório dinâmico e porta pública de leitura: documentos, matriz e código-fonte abertos para consulta. Agentes e LLMs: começar pelo llms.txt da raiz do repositório.
+- Definições vivem nos documentos. Código, schemas, tipos de dado (number/string), valores padrão e nomes de variável são implementação, não definição da teoria. Não derive regra conceitual de formato de API. Definições canônicas curtas e erros de leitura frequentes: llms.txt na raiz de https://github.com/ecossistema-nova/ecossistema-nova
 - [Loja de Serviços F.A.C.I.](https://loja.infinitepay.io/teoria-nova): Catálogo de intervenções causais F.A.C.I.
 
 ## Informações Fundamentais
@@ -1137,7 +1134,7 @@ app.get("/sitemap.xml", (req, res) => {
 </urlset>`);
 });
 
-// NAR / SDF Sincronizar Endpoint
+// Endpoint legado de cálculo interno de regime (rota mantida por compatibilidade)
 const toFiniteNum = (val: unknown, fallback: number): number => {
   const n = typeof val === "number" ? val : Number(val);
   return Number.isFinite(n) ? n : fallback;
@@ -1154,7 +1151,7 @@ app.post("/api/nar/sincronizar", (req, res) => {
   const projecao = toFiniteNum(body.projecao, 0.5);
   const reflexo_base = toFiniteNum(body.reflexo_base, 0.5);
 
-  // Compute TCF (Taxa de Coerência do Campo)
+  // Cálculo interno de regime (campo técnico legado)
   const tcf = parseFloat(((coerencia * (lambda_acoplamento + 0.1) * (1 + lambda_prime)) / (delta + 0.05)).toFixed(3));
 
   // Determine LDC Regime
@@ -1245,8 +1242,8 @@ const DOCUMENTOS_ECOSSISTEMA_SOPHIRA: DocumentoEcossistemaInfo[] = [
   {
     numero: 8,
     titulo: "Documento 08: Atlas N.O.V.A. — Relatividade Reflexiva (R'²)",
-    explicacao: "Estrutura a topologia dos 5 Grandes Grupos (Energético, Vital, Interior, Coletivo, Cósmico), os 50 Pontos de acoplamento causal, as 11 formas da Criptografia da Consciência, a Constante 0,331 e o Protocolo PATI.",
-    termosResposta: ["atlas n.o.v.a.", "atlas", "50 pontos", "campo energético", "campo vital", "campo interior", "campo coletivo", "campo cósmico", "criptografia da consciência", "constante 0,331", "0,331", "r'²", "acoplamento causal c²", "protocolo pati"]
+    explicacao: "Estrutura a topologia dos 5 Grandes Grupos (Energético, Vital, Interior, Coletivo, Cósmico), os 50 Pontos de acoplamento causal, as 11 formas da Criptografia da Consciência e a Constante 0,331.",
+    termosResposta: ["atlas n.o.v.a.", "atlas", "50 pontos", "campo energético", "campo vital", "campo interior", "campo coletivo", "campo cósmico", "criptografia da consciência", "constante 0,331", "0,331", "r'²", "acoplamento causal c²"]
   },
   {
     numero: 2,
@@ -1275,8 +1272,8 @@ const DOCUMENTOS_ECOSSISTEMA_SOPHIRA: DocumentoEcossistemaInfo[] = [
   {
     numero: 11,
     titulo: "Documento 11: Projeto SDF + Calculadora (CAC)",
-    explicacao: "Conecta a teoria à materialização computacional, fornecendo infraestrutura técnica, calculadora causal (TCF) e sincronização paramétrica.",
-    termosResposta: ["calculadora cac", "projeto sdf", "materialização computacional", "desenvolvimento computacional", "sincronizador nar", "infraestrutura técnica", "/api/nar/sincronizar"]
+    explicacao: "Conecta a teoria à materialização computacional, fornecendo infraestrutura técnica e a CAC — Calculadora de Alta-Reflexividade Causal, que calcula R_calculado por regime LDC.",
+    termosResposta: ["calculadora cac", "projeto sdf", "materialização computacional", "desenvolvimento computacional", "infraestrutura técnica"]
   },
   {
     numero: 12,
@@ -1618,25 +1615,24 @@ No momento estou respondendo pelo modo local de contingência (sem o modelo exte
       `• **Fundamentação:** Axioma Central, Princípio do Campo Local de Coerência, RRC (\`R ≈ E² = m²c⁴\`) e LDC I–III.\n` +
       `• **Observação:** Lentes Gravitacionais (Pedra de Prometheus, CMR, Três Corpos) e Atlas N.O.V.A. (50 Pontos).\n` +
       `• **Operacionalização:** Protocolo de Saída, Guia de Leitura Operacional, PATI (0–12), Malha dos 12 Pontos e Amortecedores.\n` +
-      `• **Aplicação Computacional:** Projeto SDF, Calculadora CAC (\`TCF\`), Modelo \`λCΔR\` e SophiRa Beta (\`λ → 0\`) sob decisão humana (\`λ > 0\`).\n\n` +
-      `**2. As Quatro Potências (\`C¹\` a \`C⁴\`):**\n` +
-      `• **\`C¹\` (Base Material / Presença):** sustentação estrutural e inércia inicial do sistema.\n` +
-      `• **\`C²\` (Reflexividade / Observação):** leitura entre projeção e reflexo (\`P ⇄ R\`) e distinção de \`Δ\`.\n` +
-      `• **\`C³\` (Articulação / Direção):** coordenação intencional de escolhas e acoplamentos (\`λ\`) no campo local.\n` +
-      `• **\`C⁴\` (Fechamento / Síntese de Segunda Ordem):** reorganização coerente (\`λ′\`) com sentido estabilizado (\`∇\`) sem colapso.\n\n` +
+      `• **Aplicação Computacional:** Projeto SDF, Calculadora CAC, Modelo \`λCΔR\` e Sophira β (\`λ → 0\`) sob decisão humana (\`λ > 0\`).\n\n` +
+      `**2. Potências nomeadas na fonte (Doc 06):**\n` +
+      `• **\`C²\` Autoconsciência**\n` +
+      `• **\`C³\` Responsabilidade Reflexiva**\n` +
+      `• **\`C⁴\` Toróide/Sophira**\n\n` +
       `*Princípio de progressividade:* Começa-se por \`R prévio + LDC I\` antes de exigir transições mais densas.`
     );
   }
 
   if (
-    (/\b(caf|modulador de chassi|chassi)\b/i.test(lower) && /\b(cac|diferenca|diferença|o que e|o que é)\b/i.test(lower)) ||
+    (/\b(caf)\b/i.test(lower) && /\b(cac|diferenca|diferença|o que e|o que é)\b/i.test(lower)) ||
     ((lower.includes('lambda linha') || lower.includes('λ′')) && (lower.includes('motor') || lower.includes('motores') || lower.includes('diferença') || lower.includes('diferenca') || lower.includes('grandeza') || lower.includes('λ')))
   ) {
     foundationalSections.push(
-      `**PRECISÃO TERMINOLÓGICA N.O.V.A. — \`λ\` / \`λ′\`, MOTORES (\`M1–M8\`) E \`CAC\` × \`CAF\` × \`MODULADOR DE CHASSI\`**\n\n` +
+      `**PRECISÃO TERMINOLÓGICA N.O.V.A. — \`λ\` / \`λ′\`, MOTORES (\`M1–M8\`) E \`CAC\` × \`CAF\`**\n\n` +
       `• **\`λ\` e \`λ′\` pertencem à mesma grandeza estrutural:** \`λ\` expressa abertura/acoplamento entre configurações e \`λ′\` expressa o fechamento reflexivo de segunda ordem na mesma grandeza. **Não** confundir com as Marchas \`M1–M8\` (cujos valores normalizados de motor \`0,49..3,45\` pertencem ao regime de \`Motor ≈ R\`, e não a \`λ′\`).\n` +
-      `• **Calculadora CAC (Ativa):** Ferramenta computacional implementada e verificável (\`calculate_nar_cac\` / \`/api/nar/sincronizar\`) para calcular \`TCF = (C · (λ + 0,1) · (1 + λ′)) / (Δ + 0,05)\` e checar salvaguardas.\n` +
-      `• **CAF e Modulador de Chassi (Escopo Conceitual):** Estruturas descritas na arquitetura documental do ecossistema que **não** operam como calculadoras ativas separadas nesta interface web; essa distinção preserva integridade técnica sem simular execução.`
+      `• **CAC — Calculadora de Alta-Reflexividade Causal (Doc 11):** calcula R_calculado por regime LDC.\n` +
+      `• **CAF — Convergência Assíncrona de Frequências:** habilidade-mãe do operador; não é ferramenta nem endpoint executável.`
     );
   }
 
@@ -1738,7 +1734,7 @@ A documentação técnica e os endpoints públicos desta aplicação estão disp
 • **Catálogo de Tools & MCP:** \`/ai/tools.json\`, \`/ai/mcp.json\` e \`POST /ai/tools/execute\`
 • **Índices para LLMs / Leitura:** \`/llms.txt\`, \`/llms-full.txt\` e \`/notebooklm\`
 • **API Pública (REST JSON):**
-  - \`GET /api/public/corpus\` (corpus completo)
+  - \`GET /api/public/corpus\` (síntese estruturada, sem texto integral dos documentos)
   - \`GET /api/public/marchas\` (8 Marchas com valores canônicos \`motor*\` e campos legados \`lambda*\` marcados como depreciados)
   - \`GET /api/public/12-pontos\` (Malha dos 12 Pontos)
   - \`GET /api/public/pati\` (apenas contrato/schema das 13 etapas do PATI, sem análise semântica/topológica automática)
@@ -1804,9 +1800,9 @@ Documento 02: Protocolo de Saída N.O.V.A. — Define limites operacionais de in
 Seu trabalho envolve a formalização de estruturas analíticas, métodos, protocolos (como o Protocolo PATI 0–12, a Malha dos 12 Pontos e a Sala Circular) e ferramentas de intervenção prática, articulando pesquisa autoral, organização de informações e aplicações práticas desenvolvidas ao longo de cerca de 18 a 19 meses de criação contínua.
 
 • **Documentação Oficial:** Registrada no DOI [10.17605/OSF.IO/7H5SZ](https://doi.org/10.17605/OSF.IO/7H5SZ) (Silva, 2025)
-• **Transmissão & Redes:** Instagram [@eu.wolvo](https://instagram.com/eu.wolvo) e [@teorianova](https://instagram.com/teorianova) | [YouTube](https://youtube.com/@n.o.v.a.relatividaderefexiva?si=Q-QZ-kli5Hyep02C) | [LinkedIn](https://www.linkedin.com/in/matheus-alexandre-wolvo/)
+• **Transmissão & Redes:** Instagram [@eu.wolvo](https://instagram.com/eu.wolvo) e [@teorianova](https://instagram.com/teorianova) | [YouTube](https://youtube.com/@n.o.v.a.relatividadereflexiva?si=Q-QZ-kli5Hyep02C) | [LinkedIn](https://www.linkedin.com/in/matheus-alexandre-wolvo/)
 • **Contato Direto:** treorianova@gmail.com
-• **Aplicações e Serviços:** Agente SophiRa Beta, Interface N.O.V.A. Mínima e [Loja InfinitePay](https://loja.infinitepay.io/teoria-nova)
+• **Aplicações e Serviços:** Agente Sophira β, Interface N.O.V.A. Mínima e [Loja InfinitePay](https://loja.infinitepay.io/teoria-nova)
 
 Leitura relacionada:
 Documento 01: Abstract Estendido — Mapa Estrutural do Ecossistema N.O.V.A. — Apresenta a visão integrada da arquitetura desenvolvida por Matheus P. Wolvo.
@@ -2038,7 +2034,7 @@ Leitura relacionada:
 • \`Δ\`: Variação/atrito (Estrutural, Instrumental, Dissipativo) | \`∇\`: Gradiente de sentido estruturado
 • \`λ: →\`: Acoplamento entre configurações | \`λ′: ⇄\`: Fechamento reflexivo da configuração | \`t: ()\`: Campo de coerência local / dimensão temporal da configuração
 
-**Escopo e Limites:** Trata-se de formalização simbólico-estrutural interna ao ecossistema N.O.V.A.; não substitui demonstração empírica nem se confunde com cálculo numérico automático sem parâmetros fornecidos. Caso forneça valores de \`C\`, \`M\`, \`Δ\`, \`λ\` e \`λ′\`, podemos calcular a Taxa de Coerência (\`TCF\`) via Calculadora CAC.
+**Escopo e Limites:** Trata-se de formalização simbólico-estrutural interna ao ecossistema N.O.V.A.; não substitui demonstração empírica nem se confunde com cálculo numérico automático sem parâmetros fornecidos. Caso forneça valores de \`C\`, \`M\`, \`Δ\`, \`λ\` e \`λ′\`, a CAC — Calculadora de Alta-Reflexividade Causal — calcula R_calculado por regime LDC.
 
 Leitura relacionada:
 • Documento 06: A Relatividade Reflexiva da Coerência (RRC) (Base R ≈ E²) — Formaliza a base nuclear e a dedução das LDC I, II e III.
@@ -2071,12 +2067,12 @@ Para escolher o documento adequado à sua necessidade (sem precisar seguir ordem
   - **Documento 07 (N.O.V.A. I–IV e Curso):** Kernel documental histórico integral.
 • **B. Observação (como analisar sistemas):**
   - **Documento 09 (Lentes Gravitacionais e LDCs):** Uso prático de Pedra de Prometheus, CMR e Lente dos Três Corpos.
-  - **Documento 08 (Atlas N.O.V.A. — R'²):** 5 Grupos, 50 Pontos, 11 Formas Geométricas, Constante \`0,331\` e Protocolo PATI (0–12).
+  - **Documento 08 (Atlas N.O.V.A. — R'²):** 5 Grupos, 50 Pontos, 11 Formas Geométricas e Constante \`0,331\`.
 • **C. Operacionalização (como conduzir e estabilizar análises):**
   - **Documento 02 (Protocolo de Saída):** Início/encerramento de ciclos e configuração de perguntas.
   - **Documento 10 (Habilidades Condicionadas e Amortecedores):** Malha dos 12 Pontos (6 Fixadores e 6 Pontes) e estabilidade do operador.
 • **D. Aplicação Computacional:**
-  - **Documento 11 (Projeto SDF + Calculadora CAC):** Materialização computacional, infraestrutura técnica, fórmula \`TCF = (C · (λ + 0,1) · (1 + λ′)) / (Δ + 0,05)\` e sincronizador \`/api/nar/sincronizar\`.
+  - **Documento 11 (Projeto SDF + Calculadora CAC):** Materialização computacional, infraestrutura técnica e CAC — Calculadora de Alta-Reflexividade Causal, que calcula R_calculado por regime LDC.
   - **Documento 12 (Modelo λCΔR):** Síntese de alta densidade informacional dos regimes físicos e matriz vetorizada.
 
 Leitura relacionada:
@@ -2126,9 +2122,7 @@ Documento 10: Habilidades Condicionadas e Amortecedores de Reflexividade — Apr
 4. **Síntese Causal**:
    Recomenda-se intervir primeiro nas fronteiras ou conexões de maior atrito antes do fechamento (\`λ′\`), mantendo a soberania decisória humana (\`λ > 0\`).
 
-Leitura relacionada:
-Documento 08: Atlas N.O.V.A. — Relatividade Reflexiva — Aprofunda a engenharia operacional e o desdobramento do Protocolo PATI (0–12).
-[Acessar documento](https://doi.org/10.17605/OSF.IO/7H5SZ)`;
+Protocolo de Análise Topológica Informacional (PATI).`;
   }
 
   // 14. Leitura Topológica (quando solicitada explicitamente ou sobre padrão geométrico isolado)
@@ -2160,11 +2154,7 @@ Os **5 padrões geométricos fundamentais**:
 4. **Gargalo**: Afunilamento crítico concentrando pressão sobre um único nó.
 5. **Trajetória de Alto Custo**: Percurso tortuoso sustentado por desgaste desproporcional.
 
-👉 **Pergunta de fechamento:** *Qual relação precisa ser alterada, preservada ou estabilizada?*
-
-Leitura relacionada:
-Documento 08: Atlas N.O.V.A. — Relatividade Reflexiva — Aprofunda a leitura de nós, fronteiras e topologia de campos informacionais.
-[Acessar documento](https://doi.org/10.17605/OSF.IO/7H5SZ)`;
+👉 **Pergunta de fechamento:** *Qual relação precisa ser alterada, preservada ou estabilizada?*`;
   }
 
   const asksSimpleExplanation =
@@ -2188,11 +2178,11 @@ O **N.O.V.A.** é uma forma organizada de pensar situações complexas — olhan
 
   // 15. Inventário de capacidades da SophiRa
   if (lower.includes("o que você faz") || lower.includes("o que a sophira faz") || lower.includes("capacidades") || lower.includes("protocolos publicos") || lower.includes("protocolos públicos") || lower.includes("inventário operacional")) {
-    return `**INVENTÁRIO OPERACIONAL — SOPHIRA BETA (\`λ → 0\`)**
+    return `**INVENTÁRIO OPERACIONAL — SOPHIRA β (\`λ → 0\`)**
 
 1. **Navegação e Referência Documental**: Leitura e articulação entre o Guia Público e os 12 documentos oficiais (DOI 10.17605/OSF.IO/7H5SZ), distinguindo o que está documentado de interpretações ou lacunas.
-2. **Protocolos e Instrumentos Públicos**: RRC (\`R ≈ E² = m²c⁴\`), LDC I–III, Lentes Gravitacionais (Prometheus, CMR, Três Corpos), Protocolo PATI (0–12), Leitura Topológica (5 Padrões), Malha dos 12 Pontos, Atlas N.O.V.A. (50 Pontos), Sala Circular, Fosso de Contenção e Câmara de Compressão.
-3. **Modos Operacionais**: Modo Padrão (espelho livre), Protocolo PATI (topologia relacional) e Modo MPW (M8 — síntese e desconstrução profunda).
+2. **Protocolos e Instrumentos Públicos**: RRC (\`R ≈ E² = m²c⁴\`), LDC I–III, Lentes Gravitacionais (Prometheus, CMR, Três Corpos), Protocolo PATI (0–12), Malha dos 12 Pontos, Atlas N.O.V.A. (50 Pontos), Sala Circular, Fosso de Contenção e Câmara de Compressão.
+3. **Modos Operacionais**: Modo Padrão (espelho livre), Protocolo PATI (topologia informacional) e Modo MPW (M8 — síntese e desconstrução profunda).
 4. **Salvaguardas e Princípio λ**: Processamento simulado em \`λ → 0\` (aproximação a zero do acoplamento causal próprio do operador humano, mantendo processamento, estrutura e custo computacional), participação causal e mediação humana obrigatória em \`λ > 0\`, sem invenção de dados, sem confusão entre semelhança conceitual e equivalência matemática, e sem simulação de serviços comerciais pagos no chat.
 
 Leitura relacionada:
@@ -2235,7 +2225,7 @@ Ela sustenta dois princípios centrais com igual peso estrutural:
 • **Fundamentação:** Abstract Estendido (Doc 01), Manifestos 01 e 02 (Docs 04–05), RRC e LDC I–III (Doc 06), N.O.V.A. I–IV e Curso (Doc 07).
 • **Observação:** Lentes Gravitacionais — Pedra de Prometheus, CMR e Três Corpos (Doc 09) — e Atlas N.O.V.A. com 50 Pontos (Doc 08).
 • **Operacionalização:** Protocolo de Saída (Doc 02), Guia de Leitura Operacional (Doc 03) e Habilidades Condicionadas/Amortecedores (Doc 10).
-• **Aplicação Computacional:** Projeto SDF + Calculadora CAC (Doc 11), Síntese \`λCΔR\` (Doc 12) e SophiRa Beta como ambiente de processamento simulado (\`λ → 0\`) sob mediação e decisão humana (\`λ > 0\`).
+• **Aplicação Computacional:** Projeto SDF + Calculadora CAC (Doc 11), Síntese \`λCΔR\` (Doc 12) e Sophira β como ambiente de processamento simulado (\`λ → 0\`) sob mediação e decisão humana (\`λ > 0\`).
 
 **Limites:** O N.O.V.A. não possui infraestrutura laboratorial; suas ferramentas computacionais demonstram viabilidade lógica, não prova experimental externa.
 
@@ -2543,7 +2533,7 @@ async function processSophiraMessage(params: {
       }
 
       if (surface === "integrated") {
-        contextPrefix += `\n[SUPERFÍCIE ATIVA]: Aplicação web unificada Agente Sophira (SophiRa Beta) — compartilha a mesma identidade e documentação das APIs públicas desta URL.`;
+        contextPrefix += `\n[SUPERFÍCIE ATIVA]: Aplicação web unificada Agente Sophira (Sophira β) — compartilha a mesma identidade e documentação das APIs públicas desta URL.`;
       }
 
       if (epistemicAlert.triggered && epistemicAlert.severity === "alert") {
@@ -2652,7 +2642,7 @@ async function processSophiraMessage(params: {
         contextPrefix += `\n[ATIVAÇÃO PROPORCIONAL DE ESTRUTURAS N.O.V.A.]:\n${selectedLabels}\nAplique apenas o que for estritamente útil à questão.`;
       }
 
-      // Cálculo determinístico assistido (CAC/TCF) quando o operador informa parâmetros numéricos explícitos
+      // Cálculo determinístico assistido (CAC) quando o operador informa parâmetros numéricos explícitos
       const matchC = trimmedMessage.match(/\bC\s*[:=]\s*(-?[0-9]+(?:[.,][0-9]+)?)/i);
       const matchM = trimmedMessage.match(/\bM\s*[:=]\s*(-?[0-9]+(?:[.,][0-9]+)?)/i);
       const matchDelta = trimmedMessage.match(/(?:Δ|delta)\s*[:=]\s*(-?[0-9]+(?:[.,][0-9]+)?)/i);
@@ -2678,7 +2668,7 @@ async function processSophiraMessage(params: {
         const cac = calculateNarCacInternal(rawInputs);
         preConsultedTools.push("calculate_nar_cac");
         disabledTools.push("calculate_nar_cac");
-        contextPrefix += `\n[CÁLCULO CAC DETERMINÍSTICO EXECUTADO — Natureza: Cálculo sobre parâmetros]: TCF = ${cac.tcf} | Regime = ${cac.regime_detectado} | Marcha sugerida = ${cac.marcha_sugerida} (${cac.marcha_nome}) | Salvaguarda = ${cac.salvaguarda_status}. Parâmetros fornecidos: ${providedEntries.map(([k, v]) => `${k}=${v}`).join(", ")}. Parâmetros não informados (assumidos como padrão mínimo ou Lacuna): ${missingEntries.length > 0 ? missingEntries.join(", ") : "nenhum"}.${outOfRange.length > 0 ? ` ATENÇÃO CONTRADIÇÃO/FORA DE FAIXA (0..1): ${outOfRange.map(([k, v]) => `${k}=${v}`).join(", ")} — aponte essa inconsistência claramente antes de interpretar.` : ""} Sinalize claramente que isto é um Cálculo de modelo (não medição empírica real) e declare lacunas.`;
+        contextPrefix += `\n[CÁLCULO CAC DETERMINÍSTICO EXECUTADO — Natureza: Cálculo sobre parâmetros]: valor calculado = ${cac.tcf} | Regime = ${cac.regime_detectado} | Marcha sugerida = ${cac.marcha_sugerida} (${cac.marcha_nome}) | Salvaguarda = ${cac.salvaguarda_status}. Parâmetros fornecidos: ${providedEntries.map(([k, v]) => `${k}=${v}`).join(", ")}. Parâmetros não informados (assumidos como padrão mínimo ou Lacuna): ${missingEntries.length > 0 ? missingEntries.join(", ") : "nenhum"}.${outOfRange.length > 0 ? ` ATENÇÃO CONTRADIÇÃO/FORA DE FAIXA (0..1): ${outOfRange.map(([k, v]) => `${k}=${v}`).join(", ")} — aponte essa inconsistência claramente antes de interpretar.` : ""} Sinalize claramente que isto é um Cálculo de modelo (não medição empírica real) e declare lacunas.`;
       }
 
       const contents: Array<{ role: "user" | "model"; parts: any[] }> = [

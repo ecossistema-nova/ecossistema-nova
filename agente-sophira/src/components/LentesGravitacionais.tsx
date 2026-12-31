@@ -119,7 +119,7 @@ export const LentesGravitacionais: React.FC = () => {
               />
             </div>
 
-            <h3 className="text-lg font-bold text-slate-100 mb-1">CMR (Compatibilidade Métrica)</h3>
+            <h3 className="text-lg font-bold text-slate-100 mb-1">CMR (Compatibilidade Métrica Ressonante)</h3>
             <p className="text-xs font-serif italic text-amber-300 mb-3">
               "O que acontece quando este sistema encontra atrito?"
             </p>

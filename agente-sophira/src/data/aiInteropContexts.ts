@@ -92,7 +92,7 @@ export const INTEROP_DEPTH_PRESETS: InteropDepthPreset[] = [
   {
     id: 'tecnico',
     label: 'Técnico',
-    resumo: 'Inclui formulações em Unicode, TCF/CAC e todos os endpoints públicos reais.',
+    resumo: 'Inclui formulações em Unicode, CAC e todos os endpoints públicos reais.',
     indicadoPara: 'Conectar agentes com acesso web, APIs REST, OpenAPI, Tools ou MCP'
   }
 ];
@@ -166,7 +166,6 @@ export function buildExportableContext(
   • CMR (Compatibilidade Métrica Ressonante): distingue Δ Estrutural, Instrumental e Dissipativo na relação Δ ⇄ ∇.
   • Lente dos Três Corpos: analisa coexistência entre múltiplos polos legítimos (M · C · λ).
 - Protocolo PATI (0 a 12): 13 etapas de leitura topológica informacional (nós, relações, fronteiras, lacunas) sem alucinação de dados.
-- Leitura Topológica (Geometria do Campo): Ciclo Recorrente, Bloqueio de Conexão, Fronteira Mal Definida, Gargalo e Trajetória de Alto Custo.
 - 8 Marchas Operacionais (M1 a M8) e Motores Normalizados (0,49 a 3,45 — Marcha ≠ λ e Marcha ≠ λ′):
   M1 Blindagem (0,49) · M2 Sustentação (0,56) · M3 Régua (0,66) · M4 Estrutura (0,75) · M5 Intervenção (1,81) · M6 Fluxo (2,42) · M7 Compressão (2,57) · M8 Vácuo/Nóstos (3,45).
 - Distinção λ/λ′ (Matriz §9): λ e λ′ são notações referentes à mesma grandeza; diferenciar co-presença no campo, acoplamento de λ/λ′ e dinâmicas de 1ª a 4ª potência.
@@ -184,13 +183,13 @@ export function buildExportableContext(
 ## 9. Recursos Públicos de Consulta
 - Guia Público (PDF): ${cleanOrigin}${GUIA_PUBLICO_PDF_PATH}
 - Contexto Markdown Integral: ${cleanOrigin}/ai/context
-- Corpus Completo (Markdown): ${cleanOrigin}/llms-full.txt`;
+- Síntese Estruturada (Markdown): ${cleanOrigin}/llms-full.txt`;
   }
 
   return `${operacionalBlock}
 
-## 9. Camada Computacional e Métrica CAC (Doc 11 & Doc 12)
-- Taxa de Coerência de Campo (TCF): TCF = (C · (λ + 0,1) · (1 + λ′)) / (Δ + 0,05)
+## 9. Camada Computacional e CAC (Doc 11 & Doc 12)
+- CAC — Calculadora de Alta-Reflexividade Causal (Doc 11): calcula R_calculado por regime LDC.
 - Regra de cálculo: Quando houver parâmetros numéricos fornecidos pelo operador, calcule explicitamente; quando ausentes, declare a análise como conceitual/estimativa e liste as lacunas sem inventar números.
 - Salvaguarda CAC: C = 0 ou acoplamento nulo sem variação sinaliza estagnação reflexiva (BLOQUEIO_ESTATICIDADE).
 
@@ -213,7 +212,7 @@ export function buildExportableContext(
 - Etapas PATI (0–12): ${cleanOrigin}/api/public/pati
 
 ### Execução e Processamento (POST JSON — requer cliente HTTP/Tools)
-- Sincronizador NAR / Calculadora CAC: POST ${cleanOrigin}/api/nar/sincronizar
+- Calculadora CAC (cálculo interno de regime): POST ${cleanOrigin}/api/nar/sincronizar
   Body JSON: { "coerencia": 0..1, "massa_causal": 0..1, "delta": 0..1, "nabla": 0..1, "lambda_acoplamento": 0..1, "lambda_prime": 0..1 }
 - Chat Reflexivo Sophira β: POST ${cleanOrigin}/api/sophira/chat
   Body JSON: { "message": "string", "marcha": "M1..M8", "regime": "LDC-I|LDC-II|LDC-III", "mode": "standard|pati|mpw" }
@@ -289,10 +288,10 @@ export const INTEROP_RESOURCE_GROUPS: InteropResourceGroup[] = [
         descricao: 'Mapa compacto de descoberta para indexadores e modelos de linguagem.'
       },
       {
-        label: 'Corpus Completo (/llms-full.txt)',
+        label: 'Síntese Estruturada (/llms-full.txt)',
         path: '/llms-full.txt',
         method: 'GET',
-        descricao: 'Texto integral estruturado da RRC, LDC I–III, Marchas, PATI e 12 Pontos.'
+        descricao: 'Síntese estruturada, sem texto integral dos documentos, da RRC, LDC I–III, Marchas, PATI e 12 Pontos.'
       },
       {
         label: 'Guia Técnico de Contexto (/ai/context)',
@@ -304,7 +303,7 @@ export const INTEROP_RESOURCE_GROUPS: InteropResourceGroup[] = [
         label: 'Documento Matriz Oficial (PDF)',
         path: GUIA_PUBLICO_PDF_PATH,
         method: 'PDF',
-        descricao: 'Documento Matriz oficial atualizado do Ecossistema N.O.V.A. (22 páginas, com logos oficiais, 5 selos das estruturas, Seções 9 e 10 e Mapa Mental).'
+        descricao: 'Documento Matriz oficial atualizado do Ecossistema N.O.V.A. (23 páginas, com logos oficiais, 5 selos das estruturas, Seções 9 e 10 e Mapa Mental).'
       },
       {
         label: 'Repositório Científico OSF (DOI)',
@@ -324,7 +323,7 @@ export const INTEROP_RESOURCE_GROUPS: InteropResourceGroup[] = [
         label: 'Corpus JSON (/api/public/corpus)',
         path: '/api/public/corpus',
         method: 'GET',
-        descricao: 'Retorna metadados oficiais, regime λ e Markdown completo em JSON.'
+        descricao: 'Retorna metadados oficiais, regime λ e a síntese estruturada em Markdown em JSON.'
       },
       {
         label: 'Marchas / 12 Pontos / PATI (/api/public/marchas)',
@@ -336,7 +335,7 @@ export const INTEROP_RESOURCE_GROUPS: InteropResourceGroup[] = [
         label: 'Calculadora CAC (POST /api/nar/sincronizar)',
         path: '/api/nar/sincronizar',
         method: 'POST',
-        descricao: 'Calcula TCF, detecta regime LDC, sugere Marcha e verifica salvaguardas.'
+        descricao: 'Cálculo interno de regime da CAC: detecta regime LDC, sugere Marcha e verifica salvaguardas.'
       },
       {
         label: 'Chat Reflexivo (POST /api/sophira/chat)',

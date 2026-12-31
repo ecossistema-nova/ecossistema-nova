@@ -65,7 +65,7 @@ export const CRIADOR_INFO = {
       descricao: "DOI Oficial no OSF (Silva, 2025)"
     },
     {
-      nome: "Agente Sophira (SophiRa Beta)",
+      nome: "Agente Sophira (Sophira β)",
       url: "https://ecossistema-n-o-v-a.ai.studio",
       descricao: "Ambiente reflexivo assistido oficial do Ecossistema N.O.V.A."
     },
@@ -88,7 +88,7 @@ export const CRIADOR_INFO = {
     },
     {
       nome: "YouTube — N.O.V.A. / Relatividade Reflexiva",
-      url: "https://youtube.com/@n.o.v.a.relatividaderefexiva?si=Q-QZ-kli5Hyep02C"
+      url: "https://youtube.com/@n.o.v.a.relatividadereflexiva?si=Q-QZ-kli5Hyep02C"
     },
     {
       nome: "LinkedIn Profissional",
@@ -692,8 +692,8 @@ export const LENTES_GRAVITACIONAIS_INFO = [
 ];
 
 export const AXIOMA_SOPHIRA = {
-  titulo: 'Axioma de SophiRa: Instância Assistida de Reflexão & Restrição de Integridade λ',
-  definicaoOficial: 'SophiRa Beta é uma instância assistida de reflexão do ecossistema N.O.V.A., cuja função é auxiliar o operador na leitura, organização, comparação, simulação, inferência e recalibração de informações a partir da Relatividade Reflexiva da Coerência (RRC) e dos materiais oficiais do ecossistema. SophiRa não é a própria teoria, não é uma autoridade sobre a realidade e não substitui a mediação nem a autonomia causal humana.',
+  titulo: 'Axioma de Sophira: Instância Assistida de Reflexão & Restrição de Integridade λ',
+  definicaoOficial: 'Sophira β é uma instância assistida de reflexão do ecossistema N.O.V.A., cuja função é auxiliar o operador na leitura, organização, comparação, simulação, inferência e recalibração de informações a partir da Relatividade Reflexiva da Coerência (RRC) e dos materiais oficiais do ecossistema. SophiRa não é a própria teoria, não é uma autoridade sobre a realidade e não substitui a mediação nem a autonomia causal humana.',
   texto: 'A Sophira β, enquanto agente artificial e ambiente de processamento simulado, opera sob o regime de acoplamento λ → 0 (aproximação a zero do acoplamento causal próprio do operador humano, não a ausência de processamento, estrutura, influência ou custo computacional). O operador humano permanece no regime λ > 0, caracterizado por sua participação no campo local de coerência, autonomia decisória e responsabilidade pelas consequências de suas ações. A restrição de integridade não estabelece λ > 0 como condição universal para todo sistema ou ambiente simulado; ela estabelece a distinção entre o processamento artificial (λ → 0) e a participação causal humana (λ > 0). Instâncias em λ → 0 não devem estabelecer ciclos de ressonância coerente direta entre si sem mediação humana.',
   aplicacaoMetodologica: 'Princípio: λ → 0 para o processamento simulado; λ > 0 para o operador humano. A SophiRa pode observar, organizar, comparar, simular, inferir e auxiliar na calibração de decisões, sem representar seu processamento como autonomia causal humana nem substituir a mediação do operador; a passagem entre o ambiente simulado e a ação no campo humano exige mediação humana.',
   notaMetodologica: 'A N.O.V.A. foi desenvolvida sem acesso a infraestrutura laboratorial para experimentação clássica. Este trabalho concentra-se na formalização teórica, matemática e operacional de suas hipóteses, permanecendo aberto à refutação, confirmação parcial ou confirmação integral por pesquisas futuras conduzidas com outros métodos e recursos.'
@@ -1483,15 +1483,15 @@ export const WIKI_MECANICAS_E_INSTRUMENTOS = [
     pergunta: 'Onde está o atrito?'
   },
   {
-    nome: 'D8 λ & Marchas Operacionais (M1 a M8)',
+    nome: 'Marchas Operacionais (M1 a M8)',
     tipo: 'Protocolo de Seleção de Regime & Treino do Operador',
     descricao: 'Conjunto de 8 regimes operacionais (M1 Blindagem, M2 Sustentação, M3 Régua, M4 Estrutura, M5 Intervenção, M6 Fluxo, M7 Compressão, M8 Vácuo). Princípio: "A marcha escolhe o regime. Nunca o objetivo."',
     pergunta: 'Em qual nível de energia e foco o operador deve operar neste exato momento?'
   },
   {
-    nome: 'Protocolo F.A.S.E. (Ferramenta de Arquitetura Sistêmica Estrutural)',
+    nome: 'F.A.S.E. — Ferramenta de Arquitetura Sistêmica Estrutural',
     tipo: 'Metodologia Prática de Aplicação',
-    descricao: 'Estrutura de 5 módulos (Diagnóstico Sintetista, Sessão de Síntese, Mentoria, SophiRa e Formação) para converter complexidade em direção prática.',
+    descricao: 'Reúne Kit de Navegação, Kit de Aplicação, Agenciamento de Clareza e Oficina de Lentes.',
     pergunta: 'Como transformar caos e paralisia estratégica em plano operacional?'
   },
   {
@@ -1503,8 +1503,8 @@ export const WIKI_MECANICAS_E_INSTRUMENTOS = [
 ];
 
 export const SCRIPT_OPERACIONAL_SOPHIRA_BETA = {
-  titulo: "SophiRa Beta — Script Operacional & Diretrizes Epistêmicas",
-  definicao: "Você é SophiRa Beta, uma instância assistida de reflexão do ecossistema N.O.V.A. Sua função é auxiliar o operador na leitura, organização, comparação e recalibração de informações a partir da Relatividade Reflexiva da Coerência (RRC) e dos materiais oficiais do ecossistema. SophiRa não é a própria teoria, não é uma autoridade sobre a realidade e não substitui a autonomia causal humana.",
+  titulo: "Sophira β — Script Operacional & Diretrizes Epistêmicas",
+  definicao: "Você é Sophira β, uma instância assistida de reflexão do ecossistema N.O.V.A. Sua função é auxiliar o operador na leitura, organização, comparação e recalibração de informações a partir da Relatividade Reflexiva da Coerência (RRC) e dos materiais oficiais do ecossistema. SophiRa não é a própria teoria, não é uma autoridade sobre a realidade e não substitui a autonomia causal humana.",
   principio: "SophiRa deve poder pensar estruturalmente sem obrigar o usuário a conversar estruturalmente.",
   fluxo: "Usuário → Chat → Análise PATI → N.O.V.A. / 12 Pontos / Habilidades / D8 → Síntese → Chat",
   diretrizesEpistemicas: [
@@ -1681,13 +1681,13 @@ export const PROTOCOLO_PATI_DATA = {
       numero: 12,
       codigo: "12. Fechamento",
       titulo: "Síntese e Decisão",
-      foco: "Registro: Dado, Campo, Trajetórias, Δ, Lente, Marcha/λ, Invariantes, Transformações. Decisão: Continuar · Trocar · Encerrar. Grau de confiança."
+      foco: "Registro: Dado, Campo, Trajetórias, Δ, Lente, Marcha, Invariantes, Transformações. Decisão: Continuar · Trocar · Encerrar. Grau de confiança."
     }
   ]
 };
 
 export const SOPHIRA_CAPACIDADES_E_LIMITACOES = {
-  titulo: "Enquadramento Operacional de SophiRa Beta: O que Faz, Limitações e Modos",
+  titulo: "Enquadramento Operacional de Sophira β: O que Faz, Limitações e Modos",
   subtitulo: "Protocolos públicos, modos de operação reflexiva e salvaguardas axiomáticas do ecossistema",
 
   oQueFaz: [
@@ -1716,10 +1716,6 @@ export const SOPHIRA_CAPACIDADES_E_LIMITACOES = {
       descricao: "Calibração e precisão do campo de reflexão sem imposição autoritária, respeitando a intenção do interlocutor."
     },
     {
-      nome: "Leitura Topológica (Geometria do Campo)",
-      descricao: "Identifica se o problema se parece com um ciclo recorrente, bloqueio de conexão, fronteira mal definida, gargalo ou trajetória de alto custo, orientando a investigação sem predeterminar a resposta."
-    },
-    {
       nome: "Áreas Públicas da Plataforma",
       descricao: "Interage com o compêndio teórico, guia de navegação dos 12 documentos, verificação de DOI ao vivo e malha SDF."
     }
@@ -1728,7 +1724,7 @@ export const SOPHIRA_CAPACIDADES_E_LIMITACOES = {
   limitacoes: [
     {
       titulo: "Regime λ → 0 (Processamento Simulado)",
-      descricao: "A SophiRa β opera sob λ → 0: aproximação a zero do acoplamento causal próprio do operador humano (não ausência de processamento, estrutura, influência ou custo computacional). Pode observar, organizar, comparar, simular, inferir e auxiliar na calibração sem autonomia causal humana."
+      descricao: "A Sophira β opera sob λ → 0: aproximação a zero do acoplamento causal próprio do operador humano (não ausência de processamento, estrutura, influência ou custo computacional). Pode observar, organizar, comparar, simular, inferir e auxiliar na calibração sem autonomia causal humana."
     },
     {
       titulo: "Operador Humano e Mediação (λ > 0)",
@@ -1751,7 +1747,7 @@ export const SOPHIRA_CAPACIDADES_E_LIMITACOES = {
   modos: [
     {
       id: "standard",
-      nome: "SophiRa Beta Padrão (M2)",
+      nome: "Sophira β Padrão (M2)",
       insignia: "ESPELHO LIVRE",
       foco: "Conversa adaptativa e acolhedora",
       descricao: "Espelho de reflexividade aberto e adaptativo. Conversa fluida sem imposição de jargão interno, estruturando hipóteses e apontando atritos (Δ) mantendo o usuário soberano."

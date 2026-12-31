@@ -17,7 +17,7 @@ const BRAND_SIZE_CLASSES: Record<NonNullable<SophiraBrandMarkProps['size']>, str
 };
 
 /**
- * Marca visual oficial da Sophira Beta extraída do Documento Matriz (p. 7).
+ * Marca visual oficial da Sophira β extraída do Documento Matriz (p. 7).
  * Preserva cores, proporções (1:1) e composição originais sem redesenho.
  */
 export const SophiraBrandMark: React.FC<SophiraBrandMarkProps> = ({
@@ -53,7 +53,7 @@ const RRC_SIZE_CLASSES: Record<NonNullable<SophiraRrcSignatureProps['size']>, st
 };
 
 /**
- * Assinatura visual oficial da RRC (R ≈ E²) correspondente à Sophira Beta (Matriz, p. 7).
+ * Assinatura visual oficial da RRC (R ≈ E²) correspondente à Sophira β (Matriz, p. 7).
  * Reservada exclusivamente para blocos de identificação teórica da RRC.
  */
 export const SophiraRrcSignature: React.FC<SophiraRrcSignatureProps> = ({

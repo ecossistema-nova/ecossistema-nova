@@ -1560,7 +1560,7 @@ Interface pública (Agente Sophira): https://ecossistema-n-o-v-a.ai.studio`;
                       <span className="font-bold text-slate-100 text-sm">PASSO 3: INTERVENÇÃO CAUSAL</span>
                     </div>
                     <span className="text-[11px] text-slate-400">
-                      Intervenção processada sob o regime <strong>{marchaAtiva} ({cartaAtualInfo.nome})</strong> · λ = {cartaAtualInfo.lambda}
+                      Intervenção processada sob o regime <strong>{marchaAtiva} ({cartaAtualInfo.nome})</strong> · Motor ≈ {cartaAtualInfo.lambda}
                     </span>
                   </div>
 

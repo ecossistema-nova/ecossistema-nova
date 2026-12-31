@@ -58,7 +58,7 @@ export const CalculadoraCAC: React.FC<CalculadoraCACProps> = ({ onRegisterLedger
         setResult(data);
       } catch (err: any) {
         if (err?.name !== 'AbortError') {
-          console.error('NAR calculation error', err);
+          console.error('CAC calculation error', err);
           setApiError('Não foi possível atualizar o cálculo agora. Mantendo o último diagnóstico válido.');
         }
       } finally {
@@ -89,7 +89,7 @@ export const CalculadoraCAC: React.FC<CalculadoraCACProps> = ({ onRegisterLedger
       onRegisterLedgerDelta(
         metrics.delta,
         deltaType,
-        `Calculadora CAC: Regime ${result.regime_detectado} (${result.marcha_sugerida}) - TCF ${result.tcf}`
+        `Calculadora CAC: Regime ${result.regime_detectado} (${result.marcha_sugerida}) - valor calculado ${result.tcf}`
       );
     }
   };
@@ -104,10 +104,10 @@ export const CalculadoraCAC: React.FC<CalculadoraCACProps> = ({ onRegisterLedger
           </div>
           <div>
             <h2 className="text-xl font-bold text-slate-100">
-              Calculadora CAC / Sincronizador NAR/SDF (LDC-Soberano)
+              CAC — Calculadora de Alta-Reflexividade Causal
             </h2>
             <p className="text-xs text-slate-400">
-              Calculadora de Alta-Reflexividade Causal e Ritmo Negentrópico
+              Calcula R_calculado por regime LDC (Doc 11)
             </p>
           </div>
         </div>
@@ -363,7 +363,7 @@ export const CalculadoraCAC: React.FC<CalculadoraCACProps> = ({ onRegisterLedger
 
               <div className="bg-slate-950 p-3.5 rounded-xl border border-slate-800">
                 <span className="text-[10px] font-mono text-slate-400 block mb-0.5">
-                  {hasUserEdited ? 'TCF (Taxa de Coerência)' : 'TCF do Preset'}
+                  {hasUserEdited ? 'Valor calculado' : 'Valor do Preset'}
                 </span>
                 <span className="text-base font-mono font-bold text-emerald-400">{result.tcf}</span>
               </div>

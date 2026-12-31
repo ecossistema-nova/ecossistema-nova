@@ -20,7 +20,7 @@ export interface NARResult {
   marcha_sugerida: MarchaType;
   marcha_nome?: string;
   comando_sophira: 'NORMAL' | 'SOLICITAR_COMPRESSÃO' | 'ANALISE_ESTRUTURAL';
-  tcf: number;               // Taxa de Coerencia do Campo
+  tcf: number;               // valor numerico calculado (campo tecnico legado)
   salvaguarda_status: 'PERMITIDO' | 'BLOQUEIO_ESTATICIDADE' | 'BLOQUEIO_SIMETRIA_CRITICA';
   mensagem_salvaguarda: string;
 }

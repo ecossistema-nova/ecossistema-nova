@@ -307,7 +307,7 @@ export const FACIAdminSophiraTab: React.FC<FACIAdminSophiraTabProps> = ({
           },
           {
             label: 'Consultar Instrumentos N.O.V.A.',
-            cmd: 'Consultar Marchas M1 e M5, Lentes Gravitacionais, 12 Pontos e calcular NAR/CAC com C=0.8, lambda=0.6, delta=0.15.',
+            cmd: 'Consultar Marchas M1 e M5, Lentes Gravitacionais, 12 Pontos e calcular CAC com C=0.8, lambda=0.6, delta=0.15.',
           },
           {
             label: 'Rascunhar Devolutiva',

@@ -41,7 +41,7 @@ export const Malha12Pontos: React.FC = () => {
     const md = `# PERFIL OPERACIONAL REFLEXIVO — N.O.V.A.
 **Data de Emissão**: ${new Date().toLocaleDateString('pt-BR')}  
 **Fonte Canônica**: ${MALHA_12_PONTOS_CATALOG_META.versaoMatriz} (${MALHA_12_PONTOS_CATALOG_META.matrizSecao})  
-**Arquitetura**: Agente Sophira (SophiRa Beta) + SDF (Malha dos 12 Pontos)  
+**Arquitetura**: Agente Sophira (Sophira β) + SDF (Malha dos 12 Pontos)  
 **Operador**: λ > 0 (Humano)  
 
 ---
@@ -66,7 +66,7 @@ ${pontes.map(p => `### ${p.id}. ${p.notacaoCanonica || p.nome} (\`${p.point_id |
 - **Regra λ/λ′**: ${MALHA_12_PONTOS_CATALOG_META.identidadeLambda.regra}
 - **Relação Fixadores/Pontes**: ${MALHA_12_PONTOS_CATALOG_META.relacaoFixadoresPontes.principio}
 
-*Documento gerado no Agente Sophira (SophiRa Beta) • Ecossistema N.O.V.A.*
+*Documento gerado no Agente Sophira (Sophira β) • Ecossistema N.O.V.A.*
 https://doi.org/10.17605/OSF.IO/7H5SZ`;
 
     setGeneratedMarkdown(md);

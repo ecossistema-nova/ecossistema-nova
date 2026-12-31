@@ -103,7 +103,7 @@ export const LlmInteroperabilityModal: React.FC<LlmInteroperabilityModalProps> =
         {/* Header */}
         <div className="flex items-start justify-between gap-4 border-b border-slate-800 pb-4">
           <div className="flex items-center gap-3 min-w-0">
-            <SophiraBrandMark size="md" alt="Logo oficial da SophiRa Beta — Ecossistema N.O.V.A." />
+            <SophiraBrandMark size="md" alt="Logo oficial da Sophira β — Ecossistema N.O.V.A." />
             <div className="min-w-0">
               <h2 id="interop-modal-title" className="text-base sm:text-lg font-mono font-bold text-slate-100 leading-tight">
                 Utilize com sua IA

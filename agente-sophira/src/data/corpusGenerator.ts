@@ -22,7 +22,8 @@ ${LICENCAS_OFICIAIS_TEXTO}
 DOI OSF Oficial: ${DOI_LINK}
 Interface Mínima: ${INTERFACE_MINIMA_LINK}
 Canais Oficiais: Instagram: @eu.wolvo | @teorianova | E-mail: treorianova@gmail.com
-GitHub — Ecossistema N.O.V.A.: https://github.com/ecossistema-nova/ecossistema-nova — documentos públicos e código-fonte abertos para consulta.
+GitHub — Ecossistema N.O.V.A.: https://github.com/ecossistema-nova/ecossistema-nova — repositório dinâmico e porta pública de leitura: documentos, matriz e código-fonte abertos para consulta. Agentes e LLMs: começar pelo llms.txt da raiz do repositório.
+Definições vivem nos documentos. Código, schemas, tipos de dado (number/string), valores padrão e nomes de variável são implementação, não definição da teoria. Não derive regra conceitual de formato de API. Definições canônicas curtas e erros de leitura frequentes: llms.txt na raiz de https://github.com/ecossistema-nova/ecossistema-nova
 
 ---
 
@@ -148,7 +149,7 @@ ${ENSINAMENTO_PERGUNTAS_E_RESOLUCAO.possibilidadesAtuacao.map((pos) => `  - ${po
 
 ---
 
-## 10. SCRIPT OPERACIONAL DO AGENTE SOPHIRA BETA
+## 10. SCRIPT OPERACIONAL DO AGENTE SOPHIRA β
 - **Definição Operacional**: ${SCRIPT_OPERACIONAL_SOPHIRA_BETA.definicao}
 - **Princípio**: ${SCRIPT_OPERACIONAL_SOPHIRA_BETA.principio}
 - **Fluxo Causal**: \`${SCRIPT_OPERACIONAL_SOPHIRA_BETA.fluxo}\`
@@ -239,11 +240,11 @@ ${SOPHIRA_CAPACIDADES_E_LIMITACOES.oQueFaz.map((item) => `- **${item.nome}**: ${
 ### Limitações Operacionais & Salvaguardas
 ${SOPHIRA_CAPACIDADES_E_LIMITACOES.limitacoes.map((item) => `- **${item.titulo}**: ${item.descricao}`).join('\n')}
 
-### Axioma de SophiRa
+### Axioma de Sophira
 - **${AXIOMA_SOPHIRA.titulo}**: ${AXIOMA_SOPHIRA.texto}
 - **Aplicação Metodológica**: ${AXIOMA_SOPHIRA.aplicacaoMetodologica}
 
-### Script Operacional SophiRa Beta
+### Script Operacional Sophira β
 - **Definição**: ${SCRIPT_OPERACIONAL_SOPHIRA_BETA.definicao}
 - **Princípio**: ${SCRIPT_OPERACIONAL_SOPHIRA_BETA.principio}
 - **Fluxo**: \`${SCRIPT_OPERACIONAL_SOPHIRA_BETA.fluxo}\`
@@ -265,18 +266,7 @@ ${ENSINAMENTO_PERGUNTAS_E_RESOLUCAO.paragrafos.join('\n\n')}
 `;
 
     case 'topologia':
-      return `${header}
-## LEITURA TOPOLÓGICA (GEOMETRIA DO CAMPO)
-- **Princípio Fundamental**: "A geometria orienta a investigação, mas não predetermina a resposta."
-- **Pergunta Diretora**: «Qual relação precisa ser alterada, preservada ou estabilizada?»
-
-### Os 5 Padrões Geométricos Fundamentais:
-1. **Ciclo Recorrente**: Loop fechado sem ganho estrutural; oscilação polar periódica.
-2. **Bloqueio de Conexão**: Fluxo obstruído entre partes que deveriam operar acopladas.
-3. **Fronteira Mal Definida**: Limites, papéis ou escopos difusos gerando vazamento de energia (Δ).
-4. **Gargalo**: Afunilamento concentrando pressão excessiva sobre um único nó crítico.
-5. **Trajetória de Alto Custo**: Percurso longo e tortuoso cujo custo estrutural é desproporcional ao ganho.
-`;
+      return header;
 
     case 'ldc':
       return `${header}

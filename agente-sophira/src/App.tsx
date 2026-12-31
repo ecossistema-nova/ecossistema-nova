@@ -148,7 +148,7 @@ export default function App() {
               <SophiraBrandMark size="sm" />
               <div>
                 <h1 className="text-xs sm:text-sm font-bold font-mono text-slate-100 tracking-tight leading-tight">
-                  Agente Sophira (SophiRa Beta)
+                  Agente Sophira (Sophira β)
                 </h1>
                 <p className="text-[9px] sm:text-[10px] font-mono text-slate-400">
                   N.O.V.A. · Processador Causal Reflexivo
@@ -217,7 +217,7 @@ export default function App() {
                   ? 'bg-amber-500 text-slate-950 font-bold shadow-md shadow-amber-500/20'
                   : 'text-slate-300 hover:text-slate-100 hover:bg-slate-800'
               }`}
-              title="O que o Agente Sophira (SophiRa Beta) faz, diretrizes epistêmicas e limites"
+              title="O que o Agente Sophira (Sophira β) faz, diretrizes epistêmicas e limites"
             >
               <HelpCircle className="w-3.5 h-3.5 shrink-0" />
               <span className="sm:hidden">Sobre</span>

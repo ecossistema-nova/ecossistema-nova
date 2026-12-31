@@ -13,7 +13,7 @@ export const Navbar: React.FC<NavbarProps> = ({ activeTab, setActiveTab, onOpenA
     { id: 'abstract', label: 'Abstract & Teoria', icon: BookOpen },
     { id: 'lentes', label: 'Lentes Gravitacionais', icon: Compass },
     { id: 'operator', label: 'Agente Sophira', icon: Bot, badge: 'λ≈0' },
-    { id: 'calculadora', label: 'Calculadora CAC (NAR)', icon: Calculator },
+    { id: 'calculadora', label: 'Calculadora CAC', icon: Calculator },
     { id: 'malha12', label: 'Malha 12 Pontos', icon: Grid },
     { id: 'ledger', label: 'Ledger ∆', icon: History },
     { id: 'catalogo', label: 'Catálogo (12 Docs)', icon: FileText }
@@ -31,7 +31,7 @@ export const Navbar: React.FC<NavbarProps> = ({ activeTab, setActiveTab, onOpenA
             <div>
               <div className="flex items-center space-x-2">
                 <h1 className="text-base sm:text-lg font-bold tracking-tight text-slate-100 flex items-center gap-1.5">
-                  Agente Sophira (SophiRa Beta)
+                  Agente Sophira (Sophira β)
                   <span className="text-xs px-2 py-0.5 rounded bg-amber-500/10 text-amber-400 font-mono border border-amber-500/30">
                     Ecossistema N.O.V.A.
                   </span>
@@ -48,7 +48,7 @@ export const Navbar: React.FC<NavbarProps> = ({ activeTab, setActiveTab, onOpenA
             <button
               onClick={onOpenAxiomaModal}
               className="px-2.5 py-1 text-xs rounded-md bg-slate-800/90 text-amber-300 border border-amber-500/30 hover:bg-slate-700/80 transition-colors flex items-center gap-1.5 cursor-pointer"
-              title="Axioma de SophiRa & Restrição de Integridade"
+              title="Axioma de Sophira & Restrição de Integridade"
             >
               <ShieldAlert className="w-3.5 h-3.5 text-amber-400" />
               <span className="hidden md:inline font-mono">Restrição SophiRa</span>

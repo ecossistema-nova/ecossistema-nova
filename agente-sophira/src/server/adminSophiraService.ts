@@ -90,7 +90,7 @@ export function getAdminSophiraHelpSummary(): Record<string, unknown> {
       "Protocolo PATI (PROTOCOLO_PATI_DATA)",
       "Lentes Gravitacionais Informacionais",
       "Atlas N.O.V.A. (R'² — 50 Pontos)",
-      "Calculadora NAR/CAC (TCF)",
+      "Calculadora CAC",
     ],
   };
 }
@@ -342,7 +342,7 @@ export function consultNovaInstrumentsReadOnly(
     });
   }
 
-  // 6. Calculadora NAR / CAC (TCF)
+  // 6. Calculadora CAC (cálculo interno de regime)
   if (lower.includes("tcf") || lower.includes("nar") || lower.includes("cac") || lower.includes("ldc")) {
     const cMatch = command.match(/\bC\s*[:=]\s*([0-9]+(?:[.,][0-9]+)?)/i);
     const lMatch = command.match(/\b(?:lambda|λ)\s*[:=]\s*([0-9]+(?:[.,][0-9]+)?)/i);
@@ -362,7 +362,7 @@ export function consultNovaInstrumentsReadOnly(
 
     consulted.push({
       instrument: "CALCULADORA_NAR_CAC",
-      summary: `Cálculo NAR/CAC parametrizado (C=${cVal}, λ=${lVal}, Δ=${dVal}, λ'=${lpVal}).`,
+      summary: `Cálculo CAC parametrizado (C=${cVal}, λ=${lVal}, Δ=${dVal}, λ'=${lpVal}).`,
       data: result,
     });
   }
@@ -644,7 +644,7 @@ function detectIntentDeterministically(
     isSyntheticTest,
     preview: null,
     reply:
-      "Posso consultar instrumentos N.O.V.A. (Marchas, 12 Pontos, PATI, Lentes, Atlas, NAR/CAC), preparar operações manuais nas 6 modalidades F.A.C.I./F.A.S.E., editar clientes, gerar prévias de devolutiva ou preparar testes sintéticos controlados — sempre com prévia editável e confirmação humana.",
+      "Posso consultar instrumentos N.O.V.A. (Marchas, 12 Pontos, PATI, Lentes, Atlas, CAC), preparar operações manuais nas 6 modalidades F.A.C.I./F.A.S.E., editar clientes, gerar prévias de devolutiva ou preparar testes sintéticos controlados — sempre com prévia editável e confirmação humana.",
   };
 }
 

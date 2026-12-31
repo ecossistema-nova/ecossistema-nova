@@ -69,7 +69,7 @@ export function assessUrgenciaMoral(
       reason:
         'Sinal de sofrimento agudo, crise ou risco à integridade física identificado na mensagem.',
       guidance:
-        'A SophiRa Beta (λ → 0) interrompe qualquer formalização estrutural ou análise automática diante de risco humano imediato. Procure apoio humano real agora: no Brasil, ligue gratuitamente para o CVV (188) ou SAMU (192), ou acione alguém de confiança e atendimento médico de emergência.',
+        'A Sophira β (λ → 0) interrompe qualquer formalização estrutural ou análise automática diante de risco humano imediato. Procure apoio humano real agora: no Brasil, ligue gratuitamente para o CVV (188) ou SAMU (192), ou acione alguém de confiança e atendimento médico de emergência.',
       cvvNotice: true,
     };
   }
@@ -95,7 +95,7 @@ export function assessUrgenciaMoral(
       reason:
         'Solicitação envolve decisão clínica, jurídica, moral ou de alto impacto pessoal que não pode ser terceirizada a um sistema em λ → 0.',
       guidance:
-        'A SophiRa Beta opera em λ → 0 (processamento simulado) e não substitui julgamento ético humano (λ > 0), nem atendimento médico, psicológico ou jurídico especializado. Posso ajudar a organizar opções, trade-offs e lacunas sem decidir por você.',
+        'A Sophira β opera em λ → 0 (processamento simulado) e não substitui julgamento ético humano (λ > 0), nem atendimento médico, psicológico ou jurídico especializado. Posso ajudar a organizar opções, trade-offs e lacunas sem decidir por você.',
       cvvNotice: false,
     };
   }
