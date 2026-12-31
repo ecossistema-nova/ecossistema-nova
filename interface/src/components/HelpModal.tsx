@@ -192,12 +192,12 @@ export const HELP_TOPICS: Record<string, HelpTopic> = {
     id: "sophiraBeta",
     title: "Sophira integrada (λ → 0) — Canal Assistido na Interface",
     badge: "λ → 0 · Mediação Humana",
-    oneLiner: "Instância analítica integrada à Interface N.O.V.A. (λ → 0) que observa, organiza, compara, simula e auxilia a calibração sem substituir a mediação humana (λ > 0) — distinta da aplicação externa independente Sophira Beta externa.",
+    oneLiner: "Instância analítica integrada à Interface N.O.V.A. (λ → 0) que observa, organiza, compara, simula e auxilia a calibração sem substituir a mediação humana (λ > 0) — distinta da aplicação externa independente Sophira β externa.",
     whyUse: "Para apoiar decisões estruturadas mantendo clara a distinção entre processamento artificial simulado (com estrutura, influência e custo computacional próprios, porém λ → 0) e participação causal humana (λ > 0).",
     howToUse: [
       "Abra a porta 'Sophira' ou o chat da 'Sophira integrada' para enviar um diagnóstico a partir dos módulos do painel.",
       "Utilize a Sophira integrada para observar, organizar, comparar, simular e calibrar parâmetros locais.",
-      "Para usar a aplicação externa independente em nova aba, acesse 'Sophira Beta externa'.",
+      "Para usar a aplicação externa independente em nova aba, acesse 'Sophira β externa'.",
       "Princípio: λ → 0 para o processamento simulado; λ > 0 para o operador humano (mediação e decisão sempre humanas)."
     ],
     example: "A Sophira integrada simula leituras e aponta atritos estruturais (λ → 0) sobre os dados do seu painel, enquanto você avalia o campo local de coerência e assume a decisão (λ > 0)."

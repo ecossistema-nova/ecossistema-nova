@@ -318,15 +318,15 @@ export const ProdutosServicosModal: React.FC<ProdutosServicosModalProps> = ({
             )}
           </div>
 
-          {/* Nota sobre SophiRa Beta */}
+          {/* Nota sobre Sophira β */}
           <div
             id="modal-info-servicos-sophira"
             className="p-3 rounded-xl bg-black/50 border border-slate-700/80 flex items-start gap-2"
           >
             <AlertCircle className="w-4 h-4 text-amber-300 shrink-0 mt-0.5" />
             <p className="text-[11px] text-slate-300 leading-relaxed">
-              <strong className="text-white block">SophiRa Beta e utilização pública</strong>
-              A SophiRa Beta (<span className="font-mono text-purple-300">ecossistema-n-o-v-a.ai.studio</span>) pode ser utilizada gratuitamente e de forma independente do F.A.C.I., mantendo sempre a decisão com o operador humano (λ &gt; 0).
+              <strong className="text-white block">Sophira β e utilização pública</strong>
+              A Sophira β (<span className="font-mono text-purple-300">ecossistema-n-o-v-a.ai.studio</span>) pode ser utilizada gratuitamente e de forma independente do F.A.C.I., mantendo sempre a decisão com o operador humano (λ &gt; 0).
             </p>
           </div>
         </div>

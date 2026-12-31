@@ -157,7 +157,7 @@ export const SophiraDoorModal: React.FC<SophiraDoorModalProps> = ({
             <div className="flex items-start gap-3 min-w-0">
               <img
                 src={BRAND_ASSETS.sophiraBetaLogo}
-                alt="SophiRa Beta externa"
+                alt="Sophira β externa"
                 width={40}
                 height={40}
                 className="w-10 h-10 aspect-square rounded-full object-contain bg-[#040712] ring-1 ring-amber-400/40 shrink-0 select-none mt-0.5"
@@ -165,7 +165,7 @@ export const SophiraDoorModal: React.FC<SophiraDoorModalProps> = ({
               <div className="space-y-1 min-w-0">
                 <div className="flex flex-wrap items-center gap-2">
                   <span className="text-sm font-display font-bold text-white">
-                    Sophira Beta externa
+                    Sophira β externa
                   </span>
                   <span className="text-[10px] font-mono text-cyan-200/90">
                     nova aba

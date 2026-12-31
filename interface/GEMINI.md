@@ -13,7 +13,7 @@ Ser a porta de entrada do ecossistema N.O.V.A.:
 - **Relatividade Reflexiva da Coerência (RRC)**: Núcleo teórico formal do ecossistema.
 - Estruturas fundamentais:
   - Reflexo ($R$): $R \to E^2$ (onde $E^2 \equiv (mc^2) \cdot (mc^2) \equiv m^2c^4$, Axioma do Reflexo e Custo Estrutural; todo "novo estado" é também um novo $R$ no eixo causal)
-  - Leis da Dinâmica da Coerência (LDC I–III como a mesma estrutura causal em resoluções sucessivas de complexidade: **LDC I: $R = E^2$**, **LDC II: $R(t) = mc^2 \cdot mc^2$**, **LDC III: $R(t)^2 = m^2c^4$**)
+  - Leis da Dinâmica Causal (LDC I–III como a mesma estrutura causal em resoluções sucessivas de complexidade: **LDC I: $R = E^2$**, **LDC II: $R(t) = mc^2 \cdot mc^2$**, **LDC III: $R(t)^2 = m^2c^4$**)
   - $\Delta$ (Diferença / Atrito), $\nabla$ (Gradiente / Direção)
   - $\lambda$ (Acoplamento): parâmetro/regime de acoplamento, persistência, direção ou relação entre elementos do sistema
   - $\lambda'$ (Fechamento Reflexivo): condição/operador de fechamento de segunda ordem, associado à reflexividade sobre a própria dinâmica

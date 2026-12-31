@@ -170,7 +170,7 @@ export const CONTEXTOS_ESPECIALIZADOS: ContextoEspecializado[] = [
       passosFormularioRelevantes: [1, 2, 4, 6],
       etapasSugeridas: [
         "1. Realize o diagnóstico no Radar de Δ com foco em 'Relacionamentos' e 'Tempo'.",
-        "2. Utilize a Sala Circular para testar a taxa de coerência (TCF) do plano integrado.",
+        "2. Utilize a Sala Circular para avaliar se vale o processamento do plano integrado.",
         "3. Verifique na Malha o nó 6 (∇ Estabilizado) para firmar os acordos de trabalho.",
         "4. No Sincronizador de Fase (SDF), verifique se a latência entre fases está sob controle."
       ]
@@ -340,7 +340,7 @@ export const CONTEXTOS_ESPECIALIZADOS: ContextoEspecializado[] = [
     id: "educacao_formacao",
     nome: "9. Educação e Formação",
     descricao: "Design instrucional, mentoria, transmissão de conhecimento, desenvolvimento de competências e retenção.",
-    focoOperacional: "Ajustar o nível de desafio e carga cognitiva à capacidade do aprendiz, maximizando a taxa de coerência estrutural.",
+    focoOperacional: "Ajustar o nível de desafio e carga cognitiva à capacidade do aprendiz, maximizando a coerência estrutural.",
     questoesChave: [
       "A complexidade do conteúdo está calibrada com o nível atual do aluno?",
       "Onde ocorrem os principais nós de ruído ou incompreensão conceitual?",

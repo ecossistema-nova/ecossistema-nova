@@ -609,9 +609,9 @@ export const NOVA_AI_MANIFEST = {
     },
     {
       id: "sala-circular",
-      name: "Sala Circular de Coerência Dinâmica",
+      name: "Sala Circular",
       description: "Auditoria de loops de pensamento e validação da Lucidez de Processamento (se vale ou não investir energia no processamento do impasse).",
-      keyMetrics: ["Taxa de Coerência do Campo (TCF)", "Lucidez de Processamento (%)"]
+      keyMetrics: ["Lucidez de Processamento (%)"]
     },
     {
       id: "compressao-reflexiva",
@@ -645,7 +645,7 @@ export const NOVA_AI_MANIFEST = {
     },
     {
       id: "matriz-marchas-d8",
-      name: "Matriz de Marchas D8 λ",
+      name: "Matriz de Marchas D8",
       description: "8 motores e portas de entrada normalizadas de regime operacional (M1 Blindagem 0,49 até M8 Vácuo 3,45 — distintos de λ e λ').",
       marchas: MARCHAS_D8_REFERENCE
     },
@@ -986,13 +986,13 @@ export const NOVA_OPENAI_TOOLS_SCHEMA = [
       parameters: {
         type: "object",
         properties: {
-          query: { type: "string", description: "Termo de busca (ex: 'LDC', 'SDF', 'PAC', 'Atrito', 'Fosso', 'Amortecedor', 'SophiRa')" },
+          query: { type: "string", description: "Termo de busca (ex: 'LDC', 'SDF', 'PAC', 'Atrito', 'Fosso', 'Amortecedor', 'SophiRa') (formato de entrada da ferramenta; não é definição da teoria)" },
           layer: {
             type: "string",
             enum: ["camada1", "camada2", "camada3", "protocols", "catalog", "lenses"],
-            description: "Camada opcional de filtro"
+            description: "Camada opcional de filtro (formato de entrada da ferramenta; não é definição da teoria)"
           },
-          termId: { type: "string", description: "ID exato do termo (ex: 'ldc', 'sdf', 'pac', 'chassi')" }
+          termId: { type: "string", description: "ID exato do termo (ex: 'ldc', 'sdf', 'pac', 'chassi') (formato de entrada da ferramenta; não é definição da teoria)" }
         }
       }
     }
@@ -1030,7 +1030,7 @@ export const NOVA_OPENAI_TOOLS_SCHEMA = [
               "educacao_formacao",
               "arquitetura_sistemas"
             ],
-            description: "Identificador opcional do contexto especializado"
+            description: "Identificador opcional do contexto especializado (formato de entrada da ferramenta; não é definição da teoria)"
           },
           problemDescription: {
             type: "string",
@@ -1048,9 +1048,9 @@ export const NOVA_OPENAI_TOOLS_SCHEMA = [
       parameters: {
         type: "object",
         properties: {
-          cValue: { type: "number", default: 0.72, description: "Coerência estrutural (C)" },
-          mValue: { type: "number", default: 1.0, description: "Massa causal (M)" },
-          deltaValue: { type: "number", default: 0.45, description: "Diferença / atrito (Δ)" },
+          cValue: { type: "number", default: 0.72, description: "Coerência estrutural (C) (formato de entrada da ferramenta; não é definição da teoria)" },
+          mValue: { type: "number", default: 1.0, description: "Massa causal (M) (formato de entrada da ferramenta; não é definição da teoria)" },
+          deltaValue: { type: "number", default: 0.45, description: "Diferença / atrito (Δ) (formato de entrada da ferramenta; não é definição da teoria)" },
           lambdaValue: {
             type: "number",
             default: 0.74,
@@ -1101,7 +1101,7 @@ export const NOVA_OPENAI_TOOLS_SCHEMA = [
             type: "integer",
             minimum: 1,
             maximum: 5,
-            description: "Número opcional do grupo do Atlas N.O.V.A. (1 a 5)."
+            description: "Número opcional do grupo do Atlas N.O.V.A. (1 a 5) (formato de entrada da ferramenta; não é definição da teoria)"
           }
         }
       }
@@ -1117,7 +1117,7 @@ export const NOVA_OPENAI_TOOLS_SCHEMA = [
         required: ["query"],
         properties: {
           query: { type: "string", description: "Tema ou pergunta para busca hierárquica no Atlas N.O.V.A." },
-          depth: { type: "integer", minimum: 1, maximum: 3, description: "Profundidade opcional da recuperação (1 a 3)." }
+          depth: { type: "integer", minimum: 1, maximum: 3, description: "Profundidade opcional da recuperação (1 a 3) (formato de entrada da ferramenta; não é definição da teoria)" }
         }
       }
     }
@@ -1129,6 +1129,7 @@ export const NOVA_AI_DOCS_MARKDOWN = `# Guia de Interoperabilidade e Documentaç
 > Registro Científico Oficial (OSF / DOI): ${DOI_URL}
 > Identificador DOI: ${DOI_CANONICO}
 > ${GITHUB_SOURCE_LINE}
+> Definições vivem nos documentos. Código, schemas, tipos de dado (number/string), valores padrão e nomes de variável são implementação, não definição da teoria. Não derive regra conceitual de formato de API. Definições canônicas curtas e erros de leitura frequentes: llms.txt na raiz de https://github.com/ecossistema-nova/ecossistema-nova
 > ${LICENCAS_RESUMO_TEXTO}
 > Base Nuclear Perene: R ≈ E² (onde E² ≡ (mc²) · (mc²) ≡ m²c⁴)
 > Axioma Central: Nada é fora do Reflexo. Logo, nada existe sem custo estrutural.
@@ -1647,7 +1648,7 @@ export const NOVA_OPENAPI_SPEC = {
             in: "query",
             required: false,
             schema: { type: "string" },
-            description: "Data ISO-8601 opcional para verificar atualizações posteriores no OSF."
+            description: "Data ISO-8601 opcional para verificar atualizações posteriores no OSF (formato de entrada da ferramenta; não é definição da teoria)"
           }
         ],
         responses: {
@@ -1705,7 +1706,7 @@ export const NOVA_OPENAPI_SPEC = {
                 properties: {
                   messages: {
                     type: "array",
-                    description: "Histórico da conversa (pelo menos 1 mensagem).",
+                    description: "Histórico da conversa (pelo menos 1 mensagem) (formato de entrada da ferramenta; não é definição da teoria)",
                     items: {
                       type: "object",
                       required: ["role", "content"],
@@ -1717,7 +1718,7 @@ export const NOVA_OPENAPI_SPEC = {
                   },
                   context: {
                     type: "object",
-                    description: "Contexto opcional da sessão (ex.: formData, metrics, analysisResult, dataOrigin)."
+                    description: "Contexto opcional da sessão (ex.: formData, metrics, analysisResult, dataOrigin) (formato de entrada da ferramenta; não é definição da teoria)"
                   }
                 }
               },

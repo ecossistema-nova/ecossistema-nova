@@ -9,7 +9,7 @@
  *  - Camada de Execução: Schemas, endpoints e contratos reais de API
  */
 
-import { DOI_CANONICO, DOI_URL, OSF_PROJETO_URL } from "./config/doiConfig.ts";
+import { DOI_CANONICO, DOI_URL, GITHUB_SOURCE_LINE, OSF_PROJETO_URL } from "./config/doiConfig.ts";
 
 export const PUBLIC_NOVA_CANONICAL_URL =
   "https://ais-pre-dzkosieb3nzprpmk2fut6f-824134146807.us-east1.run.app";
@@ -121,7 +121,7 @@ export const API_ENDPOINTS_LIST: ApiEndpointDoc[] = [
       properties: {
         radarDelta: {
           type: "object",
-          description: "Níveis de atrito de 0 a 10 nos 6 vetores de realidade",
+          description: "Níveis de atrito de 0 a 10 nos 6 vetores de realidade (formato de entrada da ferramenta; não é definição da teoria)",
           properties: {
             energia: { type: "number", minimum: 0, maximum: 10, default: 5 },
             tempo: { type: "number", minimum: 0, maximum: 10, default: 5 },
@@ -133,7 +133,7 @@ export const API_ENDPOINTS_LIST: ApiEndpointDoc[] = [
         },
         identificadores: {
           type: "object",
-          description: "Métricas de dispersão entrópica (0 a 10)",
+          description: "Métricas de dispersão entrópica (0 a 10) (formato de entrada da ferramenta; não é definição da teoria)",
           properties: {
             ruidos: { type: "number", default: 4 },
             inconsistencias: { type: "number", default: 3 },
@@ -446,9 +446,9 @@ export const API_ENDPOINTS_LIST: ApiEndpointDoc[] = [
     inputSchema: {
       type: "object",
       properties: {
-        query: { type: "string", description: "Termo de busca (ex: LDC, SDF, PAC, SophiRa, Atrito, Fosso)" },
+        query: { type: "string", description: "Termo de busca (ex: LDC, SDF, PAC, SophiRa, Atrito, Fosso) (formato de entrada da ferramenta; não é definição da teoria)" },
         layer: { type: "string", enum: ["camada1", "camada2", "camada3", "protocols", "catalog", "lenses"] },
-        termId: { type: "string", description: "ID exato do termo" }
+        termId: { type: "string", description: "ID exato do termo (formato de entrada da ferramenta; não é definição da teoria)" }
       }
     },
     outputSchema: {
@@ -525,8 +525,8 @@ export const API_ENDPOINTS_LIST: ApiEndpointDoc[] = [
     inputSchema: {
       type: "object",
       properties: {
-        contextId: { type: "string", description: "Identificador opcional (ex: analise_projetos, gestao_projetos_complexos)" },
-        problemDescription: { type: "string", description: "Descrição em linguagem natural do problema" }
+        contextId: { type: "string", description: "Identificador opcional (ex: analise_projetos, gestao_projetos_complexos) (formato de entrada da ferramenta; não é definição da teoria)" },
+        problemDescription: { type: "string", description: "Descrição em linguagem natural do problema (formato de entrada da ferramenta; não é definição da teoria)" }
       }
     },
     outputSchema: {
@@ -565,7 +565,7 @@ export const TECHNICAL_DOC_12_SECTIONS = [
 
 Sua finalidade primária é tornar o N.O.V.A. encontrável, compreensível e atravessável, fornecendo:
 - Um ambiente visual e algorítmico de triagem de atrito operacional (Δ);
-- Instrumentos de estabilização de coerência (C) e rotação de campo (Ω);
+- Instrumentos de estabilização de coerência (C);
 - Medição e amortecimento de risco térmico biofísico de esgotamento/burnout (Simulador de Chassi — quatro potências (C¹–C⁴ / c¹–c⁴) baseadas nas LDCs, com pesos heurísticos no chassi 1, 4, 9 e 16);
 - Topologia causal de 12 Pontos de Acoplamento λ;
 - Descarte de vazamentos cognitivos via Fosso de Drenagem;
@@ -580,11 +580,11 @@ A interface opera sob dois pilares fundamentais de igual importância:
     title: "2. Funcionalidades e Módulos Disponíveis",
     content: `A interface possui 6 módulos centrais de processamento interligados:
 1. Radar de Δ (Atrito Operacional): Coleta níveis de atrito (0 a 10) em 6 dimensões vitais (Energia, Tempo, Dinheiro, Relacionamentos, Projeto, Saúde) e 5 identificadores de dispersão (Ruídos, Inconsistências, Custos Ocultos, Fragilidades, Saturação).
-2. Sala Circular de Coerência Dinâmica: Avalia se o impasse justifica investimento cognitivo (Lucidez de Processamento) através de quatro verificações (Coerência Estrutural, Custo Energético, Recorrência, Valor).
+2. Sala Circular: Avalia se o impasse justifica investimento cognitivo (Lucidez de Processamento) através de quatro verificações (Coerência Estrutural, Custo Energético, Recorrência, Valor).
 3. Câmara de Compressão Reflexiva (c²): Condensa a narrativa prolixa em um Axioma Sintético e uma Regra Prática Imediata.
 4. Malha dos 12 Pontos de Acoplamento: Mapeia 6 Fixadores de continuidade (R prévio, M, R em interação, R pós-², R → E², ∇ estabilizado) e 6 Pontes de transmutação (λ inicial, P, ⇄, Δ, ², λ′ — onde λ e λ′ referem-se à mesma grandeza conforme a Seção 9.2 da Matriz).
 5. Fosso Operativo de Drenagem: Ejeta 4 categorias de resíduo: Massas Não Recorrentes, Redundâncias, Ruídos Residuais e Análises sem Retorno.
-6. Travessia Operacional & Sincronizador de Fase (SDF v1.1): Integra os dados para calcular a Taxa de Coerência de Campo (TCF), a Sincronia de Fase e o índice PAC de Carga Térmica.`
+6. Travessia Operacional & Sincronizador de Fase (SDF v1.1): Integra os dados para calcular a Sincronia de Fase e o índice PAC de Carga Térmica.`
   },
   {
     number: 3,
@@ -708,7 +708,7 @@ Response (200 OK):
    - Chamar POST /api/tools/calculate-metrics passando o relato de atritos do usuário (radarDelta) para obter atrito médio Δ, proporção de base e taxa PAC.
 
 2. Etapa de Calibração de Regime:
-   - Se o atrito Δ > 70% ou PAC ≥ 0.90, recomendar redução de marcha chamando POST /api/tools/calculate-marcha com λ = 0.49 (M1 Blindagem).
+   - Se o atrito Δ > 70% ou PAC ≥ 0.90, recomendar redução de marcha chamando POST /api/tools/calculate-marcha com motor = 0.49 (M1 Blindagem).
    - Simular o risco térmico do operador via POST /api/tools/calculate-chassis-risk para verificar déficit de amortecedores táticos.
 
 3. Etapa de Descompressão e Síntese:
@@ -901,10 +901,10 @@ export const INTEROP_RESOURCE_GROUPS: InteropResourceGroup[] = [
         id: "guia-publico-pdf",
         label: "Documento Matriz Oficial (PDF)",
         method: "PDF",
-        path: "/assets/aistudio/ECOSSISTEMA_N.O.V.A.__matriz__3742a5b2.pdf",
+        path: "/assets/aistudio/ECOSSISTEMA_N.O.V.A.__matriz__31c97da4.pdf",
         format: "application/pdf",
         audience: "Documentação",
-        description: "ECOSSISTEMA N.O.V.A. — O que tentamos demonstrar, como fazemos e onde aprofundar (23 páginas · versão 3742a5b2, incluindo os 3 Selos das Lentes na p. 4 e os 12 Selos da Malha na p. 17).",
+        description: "ECOSSISTEMA N.O.V.A. — O que tentamos demonstrar, como fazemos e onde aprofundar (23 páginas · versão 31c97da4, incluindo os 3 Selos das Lentes na p. 4 e os 12 Selos da Malha na p. 17).",
         prerequisite: "Abertura no navegador ou download para anexar em ChatGPT/Claude/NotebookLM.",
         limitation: "Arquivo documental estático."
       },
@@ -915,7 +915,7 @@ export const INTEROP_RESOURCE_GROUPS: InteropResourceGroup[] = [
         path: "/assets/seals/lentes-gravitacionais-selos-3742a5b2.png",
         format: "image/png",
         audience: "Documentação",
-        description: "Faixa visual oficial consolidada 3×1 (2048×683 PNG) das 3 Lentes Gravitacionais Informacionais (Pedra de Prometheus, CMR e Lente dos Três Corpos) extraída da p. 4 do Documento Matriz 3742a5b2. Os 3 recortes individuais ficam em /assets/seals/lentes/.",
+        description: "Faixa visual oficial consolidada 3×1 (2048×683 PNG) das 3 Lentes Gravitacionais Informacionais (Pedra de Prometheus, CMR e Lente dos Três Corpos) idêntica à p. 4 do Documento Matriz 31c97da4. Os 3 recortes individuais ficam em /assets/seals/lentes/.",
         prerequisite: "Acesso público estático.",
         limitation: "Referência visual oficial; as definições estruturais permanecem regidas pelo texto da Seção 3.B e da Wiki."
       },
@@ -926,7 +926,7 @@ export const INTEROP_RESOURCE_GROUPS: InteropResourceGroup[] = [
         path: "/assets/seals/malha-12-pontos-selos-40feae49.png",
         format: "image/png",
         audience: "Documentação",
-        description: "Grade visual oficial consolidada 4×3 (2048×1536 PNG) dos 12 Pontos de Acoplamento Reflexivo extraída da p. 17 do Documento Matriz (idêntica na versão 3742a5b2).",
+        description: "Grade visual oficial consolidada 4×3 (2048×1536 PNG) dos 12 Pontos de Acoplamento Reflexivo extraída da p. 17 do Documento Matriz (idêntica na versão 31c97da4).",
         prerequisite: "Acesso público estático.",
         limitation: "Referência visual oficial; as definições estruturais permanecem regidas pelo texto da Seção 10.5."
       }
@@ -1115,6 +1115,8 @@ export function buildExportableContexts(
   const essentialContent = `# CONTEXTO ESSENCIAL — ECOSSISTEMA N.O.V.A. (RRC)
 ${headerContext}
 Registro científico (DOI): ${DOI_URL}
+${GITHUB_SOURCE_LINE}
+Definições vivem nos documentos. Código, schemas, tipos de dado (number/string), valores padrão e nomes de variável são implementação, não definição da teoria. Não derive regra conceitual de formato de API. Definições canônicas curtas e erros de leitura frequentes: llms.txt na raiz de https://github.com/ecossistema-nova/ecossistema-nova
 
 1. O QUE É O N.O.V.A.
 N.O.V.A. significa Núcleo de Observação Vibracional e Ação. Seu núcleo teórico é a Relatividade Reflexiva da Coerência (RRC), que investiga como sistemas produzem, processam e reorganizam informação, energia, coerência e transformação — assumindo que toda interação implica custo estrutural.
@@ -1141,6 +1143,8 @@ Com base exclusivamente nesta estrutura conceitual (sem inventar dogmas nem subs
   const operationalContent = `# CONTEXTO OPERACIONAL — INSTRUMENTOS E DISTINÇÕES DO N.O.V.A.
 ${headerContext}
 Registro científico (DOI): ${DOI_URL}
+${GITHUB_SOURCE_LINE}
+Definições vivem nos documentos. Código, schemas, tipos de dado (number/string), valores padrão e nomes de variável são implementação, não definição da teoria. Não derive regra conceitual de formato de API. Definições canônicas curtas e erros de leitura frequentes: llms.txt na raiz de https://github.com/ecossistema-nova/ecossistema-nova
 
 1. NÚCLEO E REGIME DE INTEGRIDADE λ
 - Base RRC: R ≈ E² | Axioma Central: Nada é fora do Reflexo (sempre há custo estrutural).
@@ -1179,6 +1183,8 @@ Ao analisar meu problema: (a) mapeie atrito (Δ) e invariantes, (b) indique qual
   const technicalContent = `# CONTEXTO TÉCNICO — FORMULAÇÕES, ENDPOINTS E CONTRATOS DE API (N.O.V.A.)
 ${headerContext}
 Registro científico (DOI): ${DOI_URL}
+${GITHUB_SOURCE_LINE}
+Definições vivem nos documentos. Código, schemas, tipos de dado (number/string), valores padrão e nomes de variável são implementação, não definição da teoria. Não derive regra conceitual de formato de API. Definições canônicas curtas e erros de leitura frequentes: llms.txt na raiz de https://github.com/ecossistema-nova/ecossistema-nova
 
 1. FUNDAMENTAÇÃO FORMAL (LDC I–III & AUDITORIAS)
 - Base RRC: R ≈ E² (onde E² ≡ (mc²) · (mc²) ≡ m²c⁴; com transições vetoriais R → E²).
@@ -1186,7 +1192,6 @@ Registro científico (DOI): ${DOI_URL}
 - LDC II (Dinâmica Causal): R(t) = λ · C · M · ((P ⇄ R) ± (Δ ⇄ ∇))² = mc² · mc²
 - LDC III (Alta Reflexividade / λ'): R(t)² = λ · C · M · ((P ⇄ R) ± (Δ ⇄ ∇))² | λ' = m²c⁴
 - Auditoria de Carga Biológica (PAC): P_carga = R² / (c¹ · (Δ · λ)) — alerta de queima em P_carga ≥ 0.90.
-- Taxa de Coerência do Campo (TCF): TCF = (C · λ · Ω · SDF) / Δ.
 - Notação estrutural da configuração:
   * λ: → (acoplamento entre configurações).
   * λ′: ⇄ (fechamento reflexivo da configuração).
@@ -1206,7 +1211,7 @@ Descoberta e Documentação:
 - GET ${cleanOrigin}/ai/openapi.json (especificação OpenAPI 3.1.0)
 - GET ${cleanOrigin}/ai/tools.json (schemas Function Calling / MCP)
 - GET ${cleanOrigin}/api/wiki (Wiki JSON completa em 6 camadas)
-- PDF Matriz Oficial (3742a5b2, 23p): ${cleanOrigin}/assets/aistudio/ECOSSISTEMA_N.O.V.A.__matriz__3742a5b2.pdf
+- PDF Matriz Oficial (31c97da4, 23p): ${cleanOrigin}/assets/aistudio/ECOSSISTEMA_N.O.V.A.__matriz__31c97da4.pdf
 - 3 Selos das Lentes Gravitacionais (Imagem Oficial): ${cleanOrigin}/assets/seals/lentes-gravitacionais-selos-3742a5b2.png
 - 12 Selos da Malha (Imagem Oficial): ${cleanOrigin}/assets/seals/malha-12-pontos-selos-40feae49.png
 
@@ -1252,10 +1257,10 @@ Se você não tiver acesso HTTP ativo para chamar esses endpoints, informe clara
     {
       id: "tecnico",
       title: "Contexto Técnico",
-      subtitle: "Formulações LDC I–III, PAC, TCF e endpoints públicos reais",
+      subtitle: "Formulações LDC I–III, PAC e endpoints públicos reais",
       audienceHint: "Para agentes com HTTP/MCP, OpenAPI e leitura técnica aprofundada",
       includes: [
-        "Equações LDC I–III, PAC e TCF",
+        "Equações LDC I–III e PAC",
         "Lista auditada de endpoints (/ai/*, /llms.txt, /api/tools/*, /api/atlas/*)",
         "Limites stateless e restrições de execução externa"
       ],

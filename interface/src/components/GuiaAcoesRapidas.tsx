@@ -92,13 +92,13 @@ export const GuiaAcoesRapidas: React.FC<GuiaAcoesRapidasProps> = ({
       icon: Bot,
       iconColor: "text-pink-400",
       borderColor: "hover:border-pink-500/80",
-      description: "Consulte a Sophira integrada dentro desta interface para apoio contextual ou acesse a aplicação independente Sophira Beta externa.",
+      description: "Consulte a Sophira integrada dentro desta interface para apoio contextual ou acesse a aplicação independente Sophira β externa.",
       buttonLabel: "Abrir Sophira integrada",
       action: () => {
         onOpenSophiraChat();
       },
       externalHref: "https://ecossistema-n-o-v-a.ai.studio/",
-      externalLabel: "Sophira Beta externa"
+      externalLabel: "Sophira β externa"
     },
     {
       id: "usos_especializados",

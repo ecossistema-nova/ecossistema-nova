@@ -392,7 +392,7 @@ export function identifyRelatedDocuments(responseText: string): RelatedDocument[
 
 /**
  * Helper to build the text string in the exact desired format:
- * [Resposta da SophiRa Beta]
+ * [Resposta da Sophira β]
  * 
  * Documentos relacionados:
  * [Documento] — [relação com a resposta]

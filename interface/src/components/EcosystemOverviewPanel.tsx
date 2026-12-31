@@ -608,7 +608,7 @@ export const EcosystemOverviewPanel: React.FC<EcosystemOverviewPanelProps> = ({
                   onOpenSophiraChat();
                 }
               }}
-              title="Abrir a porta única da Sophira para escolher entre Sophira integrada e Sophira Beta externa"
+              title="Abrir a porta única da Sophira para escolher entre Sophira integrada e Sophira β externa"
               className="min-h-[42px] px-4 py-2 rounded-lg bg-violet-950/45 hover:bg-violet-950/70 border border-violet-500/50 hover:border-violet-400 text-violet-100 hover:text-white font-mono font-semibold text-xs uppercase tracking-wider flex items-center justify-center gap-2 transition-colors cursor-pointer"
             >
               <Bot className="w-4 h-4 text-nova-purple shrink-0" />
@@ -1911,9 +1911,9 @@ export const DeepenAndApplyHub: React.FC<DeepenAndApplyHubProps> = ({
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex-1 min-h-[34px] px-2 py-1 rounded bg-black/40 hover:bg-cyan-500/15 border border-white/15 hover:border-cyan-400/45 text-slate-200 hover:text-white text-[10.5px] font-mono font-bold transition-colors flex items-center justify-center gap-1 text-center leading-tight"
-                  title="Abrir Sophira Beta externa em aplicação independente (nova aba)"
+                  title="Abrir Sophira β externa em aplicação independente (nova aba)"
                 >
-                  <span>Sophira Beta externa</span>
+                  <span>Sophira β externa</span>
                   <ExternalLink className="w-2.5 h-2.5 shrink-0" />
                 </a>
               </div>

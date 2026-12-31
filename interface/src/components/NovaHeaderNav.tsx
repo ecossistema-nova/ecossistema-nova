@@ -599,7 +599,7 @@ export const NovaHeaderNav: React.FC<NovaHeaderNavProps> = ({
         },
         {
           id: "nav-btn-explorar-sophira-beta",
-          label: "Sophira Beta externa",
+          label: "Sophira β externa",
           description: "Aplicação externa independente (ecossistema-n-o-v-a.ai.studio, nova aba)",
           icon: ExternalLink,
           href: "https://ecossistema-n-o-v-a.ai.studio/",

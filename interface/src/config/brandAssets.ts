@@ -12,6 +12,6 @@ export const BRAND_ASSETS = {
   novaInstitutionalSeal: "/assets/branding/nova-institucional-selo.jpg",
   /** Marca institucional horizontal/retangular N.O.V.A. — Núcleo de Observação Vibracional e Ação. */
   novaInstitutionalBanner: "/assets/branding/nova-institucional-banner.jpg",
-  /** Logo oficial da SophiRa Beta (uso exclusivo na referência à aplicação externa). */
+  /** Logo oficial da Sophira β (uso exclusivo na referência à aplicação externa). */
   sophiraBetaLogo: "/assets/branding/sophira-beta-logo.jpg",
 } as const;

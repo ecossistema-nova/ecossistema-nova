@@ -707,7 +707,7 @@ export const PONTES_METADATA = [
   {
     key: "projecaoP",
     labelStrong: "P",
-    labelSub: "Processamento / pressão atuante",
+    labelSub: "Projeção",
     nodeNum: "NÓ II.2",
     placeholder: "Ex: Proposta de nova rotina de reuniões estruturais diárias...",
     helpKey: "projecaoP"
@@ -2558,7 +2558,7 @@ export default function App() {
         setChatError(data?.degradedReason || "Sophira remota indisponível; resposta gerada em Modo Local / Degradado (sem consulta completa).");
       } else if (resolvedOrigin === "composite-degraded") {
         setLastChatOrigin("composite-degraded");
-        setChatError(data?.degradedReason || "Consulta composta parcial: sincronização externa NAR/SDF indisponível nesta tentativa.");
+        setChatError(data?.degradedReason || "Consulta composta parcial: sincronização externa SDF/CAC indisponível nesta tentativa.");
       } else {
         setLastChatOrigin("sophira-live");
         setChatError(null);
@@ -8757,9 +8757,9 @@ Filtros de Exportação Ativos: ${selectedWikiCats.join(", ").toUpperCase()}
             target="_blank"
             rel="noopener noreferrer"
             className="text-purple-300 hover:text-white hover:underline flex items-center gap-1 transition-colors font-semibold"
-            title="Abrir aplicação externa independente Sophira Beta externa em nova aba"
+            title="Abrir aplicação externa independente Sophira β externa em nova aba"
           >
-            <span>Sophira Beta externa</span>
+            <span>Sophira β externa</span>
           </a>
           <span className="text-slate-600 hidden sm:inline">•</span>
           <button
@@ -8832,7 +8832,7 @@ Filtros de Exportação Ativos: ${selectedWikiCats.join(", ").toUpperCase()}
         </div>
       )}
 
-      {/* Porta Única da Sophira — Escolha explícita entre Sophira integrada e Sophira Beta externa */}
+      {/* Porta Única da Sophira — Escolha explícita entre Sophira integrada e Sophira β externa */}
       <SophiraDoorModal
         isOpen={isSophiraDoorOpen}
         onClose={() => setIsSophiraDoorOpen(false)}
@@ -10008,7 +10008,7 @@ Filtros de Exportação Ativos: ${selectedWikiCats.join(", ").toUpperCase()}
                                     {msg.canceled
                                       ? "Consulta Interrompida pelo Operador"
                                       : msg.origin === "composite-degraded"
-                                        ? "Consulta Composta Parcial (NAR indisponível)"
+                                        ? "Consulta Composta Parcial (SDF indisponível)"
                                         : "Modo Local / Degradado (sem consulta remota completa)"}
                                   </strong>
                                   {msg.degradedReason && (

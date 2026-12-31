@@ -299,7 +299,7 @@ export const MATRIX_SECTIONS: MatrixSectionItem[] = [
     keyItems: [
       "01 Fundamentos: RRC, Axioma R ≈ E², Custo Estrutural, Campo Local, Massa Causal e LDC I–III.",
       "02 Lentes: Pedra de Prometheus, CMR e Lente dos Três Corpos conectadas às resoluções LDC II e III.",
-      "03 Operacionalização: PATI, Atlas (12 pontos: 6 fixadores + 6 pontes), Habilidades/Amortecedores, 8 Marchas e Protocolo de Saída.",
+      "03 Operacionalização: PATI, Malha dos 12 Pontos (6 fixadores + 6 pontes); Atlas N.O.V.A. (50 pontos em 5 grupos), Habilidades/Amortecedores, 8 Marchas e Protocolo de Saída.",
       "04 Governança e Aplicações: Sophira β, Interface N.O.V.A. Mínima, SDF + CAC, Manifestos 01–02 e ciclo RAD → SAL → CAM → MAL → FOS → OUT -. retroalimentação .-> RAD.",
     ],
     connections: [

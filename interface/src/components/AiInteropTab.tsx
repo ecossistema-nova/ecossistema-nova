@@ -178,7 +178,7 @@ export const AiInteropTab: React.FC<AiInteropTabProps> = ({
               <div className="space-y-0.5">
                 <span className="text-slate-200 font-medium">Sophira integrada</span> (conversa dentro da Interface N.O.V.A.)
                 <span className="mx-2 text-slate-600">·</span>
-                <span className="text-slate-200 font-medium">Sophira Beta externa</span> (aplicação externa independente em{" "}
+                <span className="text-slate-200 font-medium">Sophira β externa</span> (aplicação externa independente em{" "}
                 <a
                   href="https://ecossistema-n-o-v-a.ai.studio/"
                   target="_blank"
@@ -205,7 +205,7 @@ export const AiInteropTab: React.FC<AiInteropTabProps> = ({
                   rel="noopener noreferrer"
                   className="min-h-[38px] inline-flex items-center text-xs font-medium text-purple-300 hover:text-white transition-colors"
                 >
-                  Sophira Beta externa ↗
+                  Sophira β externa ↗
                 </a>
               </div>
             </div>

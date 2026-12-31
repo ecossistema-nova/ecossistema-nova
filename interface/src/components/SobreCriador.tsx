@@ -217,7 +217,7 @@ export const SobreCriador: React.FC<SobreCriadorProps> = ({ onBackToChat }) => {
             </a>
 
             <a
-              href="https://youtube.com/@n.o.v.a.relatividaderefexiva?si=Q-QZ-kli5Hyep02C"
+              href="https://youtube.com/@n.o.v.a.relatividadereflexiva?si=Q-QZ-kli5Hyep02C"
               target="_blank"
               rel="noopener noreferrer"
               className="p-2.5 rounded bg-black/40 hover:bg-red-500/10 border border-nova-border/70 hover:border-red-500/40 transition-all flex items-center justify-between group cursor-pointer"

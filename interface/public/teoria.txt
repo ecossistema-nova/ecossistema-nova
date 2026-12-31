@@ -144,9 +144,6 @@ Repositório Central & Registro Científico (DOI): https://doi.org/10.17605/OSF.
    Função: materializar computacionalmente a arquitetura. Entrega: infraestrutura técnica, calculadora causal e protocolos de implementação. Escopo: conecta a teoria a ferramentas de aplicação prática.
 12. Síntese de Regimes Físicos no Modelo λCΔR
    Função: condensar a arquitetura em alta densidade informacional. Entrega: interface vetorizada para comunicação, revisão e apresentação externa. Escopo: sintetiza os principais operadores, relações e regimes da teoria em um formato compacto.
-13. Protocolo de Estado Operacional da N.O.V.A.
-   Função: registrar quais componentes do ecossistema já possuem existência documental, funcional ou operacional. Entrega: mapeamento transparente da maturidade em 10 níveis da arquitetura (formalização → documentação → observação → protocolo → ferramenta → interface → assistência → tradução → aplicação → produto → treinamento operacional).
-
 🛡️ Axioma Central da Relatividade Reflexiva da Coerência
 "Nada é fora do Reflexo. Logo, nada existe sem custo estrutural."
 
@@ -160,16 +157,15 @@ Sua estrutura contempla 8 marchas funcionais (M1 Blindagem, M2 Sustentação, M3
 Princípio fundamental: "A marcha escolhe o regime. Nunca o objetivo."
 Inclui os procedimentos de Lançamento, Habitação, Fechamento e Registro de Ciclo para calibração pessoal do operador.
 
-### PROTOCOLO DE ATUAÇÃO — F.A.S.E. (FERRAMENTAS DE ARQUITETURA SISTÊMICA ESTRUTURAL)
+### PROTOCOLO DE ATUAÇÃO — F.A.S.E. (FERRAMENTA DE ARQUITETURA SISTÊMICA ESTRUTURAL)
 A F.A.S.E. existe para transformar complexidade em direção operacional através da aplicação de síntese estrutural em sistemas humanos, organizacionais, criativos, tecnológicos e estratégicos.
 Toda atuação operacionaliza a função do **Sintetista** (operador matemático responsável pela operação de síntese no âmbito das LDCs — designando uma função operatória, não um tipo de pessoa ou identidade pessoal), responsável por identificar, integrar e reorganizar elementos dispersos para produzir coerência operacional.
 
-Módulos da F.A.S.E.:
-- Módulo I — Diagnóstico Sintetista (Relatório de Síntese Estrutural)
-- Módulo II — Sessão de Síntese Operacional (Mapa Estrutural e Relações Causais Relevantes)
-- Módulo III — Mentoria de Arquitetura (Acompanhamento e Recalibração Contínua)
-- Módulo IV — Sophira (Suporte Contínuo por Operador Assistido)
-- Módulo V — Formação de Sintetistas (Capacitação Nível I a IV para o exercício humano da função operatória de síntese)
+Composição da F.A.S.E.:
+- Kit de Navegação
+- Kit de Aplicação
+- Agenciamento de Clareza
+- Oficina de Lentes
 
 Princípio Fundamental:
 "A N.O.V.A. fornece a arquitetura. A F.A.S.E. fornece os protocolos. O Sintetista realiza a aplicação. O valor emerge da transformação de complexidade em direção operacional."
@@ -188,7 +184,9 @@ Baseado na arquitetura N.O.V.A.
 Objetivo: Permitir navegação e análise assistida do ecossistema (λ → 0 sob soberania humana λ > 0).
 Aplicação Externa Independente: https://ecossistema-n-o-v-a.ai.studio
 
-GitHub — Ecossistema N.O.V.A.: https://github.com/ecossistema-nova/ecossistema-nova — documentos públicos e código-fonte abertos para consulta.
+GitHub — Ecossistema N.O.V.A.: https://github.com/ecossistema-nova/ecossistema-nova — repositório dinâmico e porta pública de leitura: documentos, matriz e código-fonte abertos para consulta. Agentes e LLMs: começar pelo llms.txt da raiz do repositório.
+
+Definições vivem nos documentos. Código, schemas, tipos de dado (number/string), valores padrão e nomes de variável são implementação, não definição da teoria. Não derive regra conceitual de formato de API. Definições canônicas curtas e erros de leitura frequentes: llms.txt na raiz de https://github.com/ecossistema-nova/ecossistema-nova
 
 --------------------------------------------------------------------------------
 Referência Bibliográfica Oficial:

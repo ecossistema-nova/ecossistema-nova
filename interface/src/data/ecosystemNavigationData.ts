@@ -121,7 +121,7 @@ export const ENTRY_NEEDS: EntryNeedItem[] = [
     dimensionTag: "Fundamentação · Visão Geral",
     shortHint: "Entenda o propósito, o núcleo RRC (R ≈ E²) e o mapa do ecossistema sem jargões.",
     explanation:
-      "Ideal para o primeiro contato: apresenta o Documento Matriz de 20 páginas, o significado de Núcleo de Observação Vibracional e Ação e a estrutura que conecta teoria, lentes e prática.",
+      "Ideal para o primeiro contato: apresenta o Documento Matriz de 23 páginas, o significado de Núcleo de Observação Vibracional e Ação e a estrutura que conecta teoria, lentes e prática.",
     whatYouFind:
       "Explorador do Documento Matriz (Seções 1–10 + Mapa Mental), Abstract Estendido (Doc. 1), Guia de Leitura Operacional (Doc. 3) e Teoria RRC (LDC I–III).",
     accentBorder: "border-nova-cyan/50",
@@ -357,7 +357,7 @@ export const ENTRY_NEEDS: EntryNeedItem[] = [
         kind: "pdf",
         label: "Abrir Guia Público / Matriz (PDF)",
         note: "ECOSSISTEMA N.O.V.A. — 23 páginas originais",
-        href: "/assets/aistudio/ECOSSISTEMA_N.O.V.A.__matriz__3742a5b2.pdf",
+        href: "/assets/aistudio/ECOSSISTEMA_N.O.V.A.__matriz__31c97da4.pdf",
       },
       {
         kind: "homeBlock",
@@ -410,7 +410,7 @@ export const ECOSYSTEM_RELATIONS_NODES: EcosystemNodeItem[] = [
     secondaryAction: {
       kind: "pdf",
       label: "Abrir PDF Original (23 págs.)",
-      href: "/assets/aistudio/ECOSSISTEMA_N.O.V.A.__matriz__3742a5b2.pdf",
+      href: "/assets/aistudio/ECOSSISTEMA_N.O.V.A.__matriz__31c97da4.pdf",
     },
   },
   {

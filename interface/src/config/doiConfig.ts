@@ -16,7 +16,7 @@ export const OSF_API_NODE_URL = `https://api.osf.io/v2/nodes/${OSF_PROJETO_ID}/`
 
 export const GITHUB_REPO_URL = "https://github.com/ecossistema-nova/ecossistema-nova" as const;
 export const GITHUB_SOURCE_LINE =
-  "GitHub — Ecossistema N.O.V.A.: https://github.com/ecossistema-nova/ecossistema-nova — documentos públicos e código-fonte abertos para consulta." as const;
+  "GitHub — Ecossistema N.O.V.A.: https://github.com/ecossistema-nova/ecossistema-nova — repositório dinâmico e porta pública de leitura: documentos, matriz e código-fonte abertos para consulta. Agentes e LLMs: começar pelo llms.txt da raiz do repositório." as const;
 
 /**
  * Links diretos oficiais de cada um dos 12 documentos constitutivos no OSF (projeto 7h5sz).
