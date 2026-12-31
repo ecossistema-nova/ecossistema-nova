@@ -21,7 +21,9 @@ import {
   OSF_PROJETO_URL,
   getOsfDocumentUrl,
   LICENCAS_RESUMO_TEXTO,
-  LICENCAS_POR_DOCUMENTO
+  LICENCAS_POR_DOCUMENTO,
+  GITHUB_REPO_URL,
+  GITHUB_SOURCE_LINE
 } from "../src/config/doiConfig.ts";
 
 export const NOVA_METADATA = {
@@ -31,6 +33,7 @@ export const NOVA_METADATA = {
   doi: DOI_CANONICO,
   doiUrl: DOI_URL,
   osfRepository: OSF_PROJETO_URL,
+  githubRepository: GITHUB_REPO_URL,
   author: "Matheus Alexandre Gomes Dutra da Silva (Matheus P. Wolvo)",
   year: 2025,
   coreAxiom: "Nada é fora do Reflexo. Logo, nada existe sem custo estrutural. | Base RRC: R ≈ E² (onde E² ≡ (mc²) · (mc²) ≡ m²c⁴; LDC I: R = C · mc² ± Δ = E²)",
@@ -583,6 +586,7 @@ export const NOVA_AI_MANIFEST = {
     doi: NOVA_METADATA.doi,
     doiUrl: NOVA_METADATA.doiUrl,
     osfRepository: NOVA_METADATA.osfRepository,
+    githubRepository: NOVA_METADATA.githubRepository,
     author: NOVA_METADATA.author,
     year: NOVA_METADATA.year,
     license: LICENCAS_RESUMO_TEXTO,
@@ -1124,6 +1128,7 @@ export const NOVA_AI_DOCS_MARKDOWN = `# Guia de Interoperabilidade e Documentaç
 ## Sistema N.O.V.A. (Núcleo de Observação Vibracional e Ação)
 > Registro Científico Oficial (OSF / DOI): ${DOI_URL}
 > Identificador DOI: ${DOI_CANONICO}
+> ${GITHUB_SOURCE_LINE}
 > ${LICENCAS_RESUMO_TEXTO}
 > Base Nuclear Perene: R ≈ E² (onde E² ≡ (mc²) · (mc²) ≡ m²c⁴)
 > Axioma Central: Nada é fora do Reflexo. Logo, nada existe sem custo estrutural.

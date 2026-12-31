@@ -32,7 +32,9 @@ import {
   OSF_PROJETO_URL,
   OSF_DOCUMENT_URLS,
   getOsfDocumentUrl,
-  LICENCAS_RESUMO_TEXTO
+  LICENCAS_RESUMO_TEXTO,
+  GITHUB_REPO_URL,
+  GITHUB_SOURCE_LINE
 } from "./src/config/doiConfig.ts";
 import {
   NOVA_AI_MANIFEST,
@@ -492,6 +494,7 @@ Fonte Estrutural
 Este documento integra o Ecossistema N.O.V.A. (Núcleo de Observação Vibracional e Ação), tendo como fundamento principal a formalização:
 Teoria N.O.V.A. — A Relatividade Reflexiva da Coerência
 DOI (OSF): ${DOI_URL}
+${GITHUB_SOURCE_LINE}
 
 Seu conteúdo deve ser compreendido como uma camada operacional, conceitual ou aplicada dentro de uma arquitetura maior, preservando conexão com seus princípios, instrumentos e desenvolvimentos derivados.
 O compartilhamento deste documento representa uma ponte de acesso ao ecossistema, não uma separação de sua estrutura de origem.
@@ -580,6 +583,7 @@ function getFullCompiledTheoryHtml(): string {
     <h1>Teoria N.O.V.A. — Relatividade Reflexiva da Coerência (RRC)</h1>
     <div class="meta-box">
       <p><strong>Registro Científico Oficial (OSF / DOI):</strong> <a href="${DOI_URL}" target="_blank" rel="noopener noreferrer">${DOI_URL}</a></p>
+      <p>GitHub — Ecossistema N.O.V.A.: <a href="${GITHUB_REPO_URL}" target="_blank" rel="noopener noreferrer">${GITHUB_REPO_URL}</a> — documentos públicos e código-fonte abertos para consulta.</p>
       <p><strong>Autor:</strong> Silva, M. A. G. D. (Matheus Alexandre Gomes Dutra da Silva / Matheus P. Wolvo), 2025.</p>
       <p><strong>Obra:</strong> A Relatividade Reflexiva da Coerência (RRC). OSF.</p>
     </div>
@@ -791,6 +795,9 @@ O ecossistema descreve a realidade como um sistema dinâmico de energia refletid
 - **Terminologia oficial**: Priorizar conceitos, nomenclaturas e linhas de raciocínio próprios do N.O.V.A. (RRC, Reflexo R, LDC I–III, Δ, ∇, λ, λ', Quatro Potências C¹–C⁴, Oito Marchas D8, PATI, SDF, Pedra de Prometheus, CMR, Três Corpos, Sintetista) sem substituí-los por equivalentes genéricos.
 - **Referência inicial (DOI Abstract)**: Usar o Abstract oficial em ${DOI_URL} (Doc. 1 — Abstract Estendido) como referência inicial e consultar os documentos/links públicos no OSF (${OSF_PROJETO_URL}) ou endpoints da Interface quando precisar de maior precisão, sem reproduzir toda a documentação nas instruções.
 - **Acessibilidade sem diluição**: Simplificar a explicação, nunca a identidade dos conceitos. Manter sempre a distinção entre Interface N.O.V.A. Mínima (arquitetura de leitura/circulação), Sophira Integrada (painel assistido nesta interface) e Sophira β (aplicação externa independente em λ → 0).
+
+## Fontes Oficiais
+${GITHUB_SOURCE_LINE}
 
 ## Endpoints e Documentação Integral
 - [Texto Completo da Teoria e Wiki Integral](/teoria.txt): Documentação integral consolidada em texto plano.
@@ -1054,6 +1061,7 @@ const handleAiManifest = (req: express.Request, res: express.Response) => {
       <span class="badge">AI DISCOVERY & MCP INTEROPERABILITY</span>
       <h1>${NOVA_AI_MANIFEST.identity.name}</h1>
       <p>DOI: <a href="${NOVA_AI_MANIFEST.identity.doiUrl}" target="_blank" style="color: var(--cyan);">${NOVA_AI_MANIFEST.identity.doi}</a> | Autor: ${NOVA_AI_MANIFEST.identity.author} (2025)</p>
+      <p style="font-size: 0.85rem; color: var(--muted);">GitHub — Ecossistema N.O.V.A.: <a href="${GITHUB_REPO_URL}" target="_blank" rel="noopener noreferrer" style="color: var(--cyan);">${GITHUB_REPO_URL}</a> — documentos públicos e código-fonte abertos para consulta.</p>
       <p style="font-size: 0.85rem; color: var(--muted);">${LICENCAS_RESUMO_TEXTO}</p>
       <p>${NOVA_AI_MANIFEST.purpose}</p>
 
@@ -1888,7 +1896,7 @@ function getSophiRaFallbackResponse(
       query
     );
 
-  // Malha dos 12 Pontos — Fonte Canônica (Matriz 3742a5b2, 23p, Seção 10.5 pp. 17–19 + 12 selos oficiais na p. 17)
+  // Malha dos 12 Pontos — Fonte Canônica (Matriz 31c97da4, 23p, Seção 10.5 pp. 17–19 + 12 selos oficiais na p. 17)
   if (!isAtlasExplicit && (isMesh12General || matchedMesh12Points.length > 0)) {
     const showAll = matchedMesh12Points.length === 0 || isMesh12General;
     const focusBlock =

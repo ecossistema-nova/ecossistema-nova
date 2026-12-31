@@ -901,10 +901,10 @@ export const INTEROP_RESOURCE_GROUPS: InteropResourceGroup[] = [
         id: "guia-publico-pdf",
         label: "Documento Matriz Oficial (PDF)",
         method: "PDF",
-        path: "/assets/aistudio/ECOSSISTEMA_N.O.V.A.__matriz__3742a5b2.pdf",
+        path: "/assets/aistudio/ECOSSISTEMA_N.O.V.A.__matriz__31c97da4.pdf",
         format: "application/pdf",
         audience: "Documentação",
-        description: "ECOSSISTEMA N.O.V.A. — O que tentamos demonstrar, como fazemos e onde aprofundar (23 páginas · versão 3742a5b2, incluindo os 3 Selos das Lentes na p. 4 e os 12 Selos da Malha na p. 17).",
+        description: "ECOSSISTEMA N.O.V.A. — O que tentamos demonstrar, como fazemos e onde aprofundar (23 páginas · versão 31c97da4, incluindo os 3 Selos das Lentes na p. 4 e os 12 Selos da Malha na p. 17).",
         prerequisite: "Abertura no navegador ou download para anexar em ChatGPT/Claude/NotebookLM.",
         limitation: "Arquivo documental estático."
       },
@@ -915,7 +915,7 @@ export const INTEROP_RESOURCE_GROUPS: InteropResourceGroup[] = [
         path: "/assets/seals/lentes-gravitacionais-selos-3742a5b2.png",
         format: "image/png",
         audience: "Documentação",
-        description: "Faixa visual oficial consolidada 3×1 (2048×683 PNG) das 3 Lentes Gravitacionais Informacionais (Pedra de Prometheus, CMR e Lente dos Três Corpos) extraída da p. 4 do Documento Matriz 3742a5b2. Os 3 recortes individuais ficam em /assets/seals/lentes/.",
+        description: "Faixa visual oficial consolidada 3×1 (2048×683 PNG) das 3 Lentes Gravitacionais Informacionais (Pedra de Prometheus, CMR e Lente dos Três Corpos) idêntica à p. 4 do Documento Matriz 31c97da4. Os 3 recortes individuais ficam em /assets/seals/lentes/.",
         prerequisite: "Acesso público estático.",
         limitation: "Referência visual oficial; as definições estruturais permanecem regidas pelo texto da Seção 3.B e da Wiki."
       },
@@ -926,7 +926,7 @@ export const INTEROP_RESOURCE_GROUPS: InteropResourceGroup[] = [
         path: "/assets/seals/malha-12-pontos-selos-40feae49.png",
         format: "image/png",
         audience: "Documentação",
-        description: "Grade visual oficial consolidada 4×3 (2048×1536 PNG) dos 12 Pontos de Acoplamento Reflexivo extraída da p. 17 do Documento Matriz (idêntica na versão 3742a5b2).",
+        description: "Grade visual oficial consolidada 4×3 (2048×1536 PNG) dos 12 Pontos de Acoplamento Reflexivo extraída da p. 17 do Documento Matriz (idêntica na versão 31c97da4).",
         prerequisite: "Acesso público estático.",
         limitation: "Referência visual oficial; as definições estruturais permanecem regidas pelo texto da Seção 10.5."
       }
@@ -1206,7 +1206,7 @@ Descoberta e Documentação:
 - GET ${cleanOrigin}/ai/openapi.json (especificação OpenAPI 3.1.0)
 - GET ${cleanOrigin}/ai/tools.json (schemas Function Calling / MCP)
 - GET ${cleanOrigin}/api/wiki (Wiki JSON completa em 6 camadas)
-- PDF Matriz Oficial (3742a5b2, 23p): ${cleanOrigin}/assets/aistudio/ECOSSISTEMA_N.O.V.A.__matriz__3742a5b2.pdf
+- PDF Matriz Oficial (31c97da4, 23p): ${cleanOrigin}/assets/aistudio/ECOSSISTEMA_N.O.V.A.__matriz__31c97da4.pdf
 - 3 Selos das Lentes Gravitacionais (Imagem Oficial): ${cleanOrigin}/assets/seals/lentes-gravitacionais-selos-3742a5b2.png
 - 12 Selos da Malha (Imagem Oficial): ${cleanOrigin}/assets/seals/malha-12-pontos-selos-40feae49.png
 

@@ -15,13 +15,13 @@ export interface LensSealRecord {
 export const LENS_SEALS_BANNER = {
   status: "official_image_available" as const,
   imageRef: "/assets/seals/lentes-gravitacionais-selos-3742a5b2.png",
-  imageVersion: "matriz-3742a5b2-p4",
+  imageVersion: "matriz-31c97da4-p4",
   dimensions: { width: 2048, height: 683, grid: "3x1" as const },
   pageRef: "p. 4",
   sourceRef:
-    "ECOSSISTEMA_N.O.V.A.__matriz__3742a5b2.pdf · Seção 3.B (pp. 3–4, selos oficiais na p. 4)",
+    "ECOSSISTEMA_N.O.V.A.__matriz__31c97da4.pdf · Seção 3.B (pp. 3–4, selos oficiais na p. 4)",
   note:
-    "Faixa oficial consolidada dos 3 selos das Lentes Gravitacionais Informacionais (2048×683 PNG sem perdas, extraída da p. 4 da Matriz 3742a5b2) e 3 recortes individuais em /assets/seals/lentes/. As definições estruturais permanecem regidas pelo texto da Seção 3.B e da Wiki.",
+    "Faixa oficial consolidada dos 3 selos das Lentes Gravitacionais Informacionais (2048×683 PNG sem perdas, idêntica à p. 4 da Matriz 31c97da4) e 3 recortes individuais em /assets/seals/lentes/. As definições estruturais permanecem regidas pelo texto da Seção 3.B e da Wiki.",
 } as const;
 
 export const LENS_SEALS: readonly LensSealRecord[] = [

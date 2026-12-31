@@ -24,7 +24,7 @@ const ROUTE_RULES: RouteRule[] = [
   {
     id: "route-matrix",
     label: "Documento Matriz (Seções 1–10 + Mapa)",
-    description: "Mapa estrutural central do ecossistema (23 páginas · versão 3742a5b2)",
+    description: "Mapa estrutural central do ecossistema (23 páginas · versão 31c97da4)",
     patterns: [/documento\s+matriz/i, /se[cç][aã]o\s+(?:10|[1-9])/i, /por\s+onde\s+come[cç]ar/i, /ecossistema\s+n\.o\.v\.a/i],
     target: {
       kind: "homeBlock",

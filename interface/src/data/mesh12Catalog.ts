@@ -53,17 +53,17 @@ export interface Mesh12PointRecord {
 }
 
 export const MATRIX_SOURCE_VERSION = {
-  id: "matriz-3742a5b2-23p",
+  id: "matriz-31c97da4-23p",
   title: "ECOSSISTEMA N.O.V.A.",
   subtitle: "O que tentamos demonstrar, como fazemos e onde aprofundar",
-  pdfPath: "/assets/aistudio/ECOSSISTEMA_N.O.V.A.__matriz__3742a5b2.pdf",
-  sha256Prefix: "3742a5b2",
+  pdfPath: "/assets/aistudio/ECOSSISTEMA_N.O.V.A.__matriz__31c97da4.pdf",
+  sha256Prefix: "31c97da4",
   totalPages: 23,
   doi: DOI_CANONICO,
   doiUrl: DOI_URL,
   authorRef: "Silva, Matheus A. G. D. (2025). A Relatividade Reflexiva da Coerência. OSF.",
   previousPdfRef:
-    "/assets/aistudio/ECOSSISTEMA_N.O.V.A.__matriz__570749e1.pdf (22p, versão anterior sem os 3 selos das Lentes Gravitacionais Informacionais na p. 4; substituído como fonte ativa)",
+    "/assets/aistudio/ECOSSISTEMA_N.O.V.A.__matriz__3742a5b2.pdf (23p, versão anterior sem o bloco GitHub na p. 7; substituído como fonte ativa)",
   lensSealsBanner: {
     status: LENS_SEALS_BANNER.status,
     imageRef: LENS_SEALS_BANNER.imageRef,
@@ -80,14 +80,14 @@ export const MATRIX_SOURCE_VERSION = {
   },
   sealFamilyStatus: "official_image_available" as const,
   sealFamilyImageRef: "/assets/seals/malha-12-pontos-selos-40feae49.png",
-  sealFamilyImageVersion: "matriz-3742a5b2-p17",
+  sealFamilyImageVersion: "matriz-31c97da4-p17",
   sealFamilyImageDimensions: { width: 2048, height: 1536, grid: "4x3", tileSize: 512 },
   sealFamilyNote:
-    "Imagem oficial consolidada dos 12 selos da Malha (idêntica byte a byte à p. 17 do Documento Matriz 3742a5b2, 2048×1536 PNG, grade 4×3). O selo da estrutura-mãe 'Malha dos 12 Pontos' permanece na faixa das 5 estruturas (p. 14). A faixa oficial dos 3 selos das Lentes Gravitacionais Informacionais foi incorporada na p. 4 (2048×683 PNG).",
+    "Imagem oficial consolidada dos 12 selos da Malha (idêntica byte a byte à p. 17 do Documento Matriz 31c97da4, 2048×1536 PNG, grade 4×3). O selo da estrutura-mãe 'Malha dos 12 Pontos' permanece na faixa das 5 estruturas (p. 14). A faixa oficial dos 3 selos das Lentes Gravitacionais Informacionais foi incorporada na p. 4 (2048×683 PNG).",
   officialSources: [
     {
       role: "Documento Matriz (porta de entrada, 3 selos das Lentes na p. 4, 5 estruturas na p. 14 e 12 selos da Malha na p. 17)",
-      ref: "/assets/aistudio/ECOSSISTEMA_N.O.V.A.__matriz__3742a5b2.pdf",
+      ref: "/assets/aistudio/ECOSSISTEMA_N.O.V.A.__matriz__31c97da4.pdf",
       pages: 23,
     },
     {
@@ -127,7 +127,7 @@ export const MESH12_CANONICAL_RULES = [
 ] as const;
 
 const SOURCE_PP17_19 =
-  "ECOSSISTEMA_N.O.V.A.__matriz__3742a5b2.pdf · Seção 10.5 (pp. 17–19)";
+  "ECOSSISTEMA_N.O.V.A.__matriz__31c97da4.pdf · Seção 10.5 (pp. 17–19)";
 
 export const MESH12_CATALOG: readonly Mesh12PointRecord[] = [
   // FIXADORES — CONTINUIDADE ESTRUTURAL (1–6)
@@ -145,7 +145,7 @@ export const MESH12_CATALOG: readonly Mesh12PointRecord[] = [
     relations: ["malha_02_m", "malha_03_r_interacao", "malha_07_lambda_inicial"],
     sealImageLegend: "Configuração anterior à interação considerada.",
     sealVisualRef: "/assets/seals/pontos/01-r-previo.png",
-    sealVisualVersion: "matriz-3742a5b2-p17",
+    sealVisualVersion: "matriz-31c97da4-p17",
     parentStructureSealId: "malha_12_pontos",
     contexts: ["Módulo 4 (Malha dos 12 Pontos)", "Diagnóstico pré-interação", "Comparação antes/depois"],
     sourceRef: SOURCE_PP17_19,
@@ -163,7 +163,7 @@ export const MESH12_CATALOG: readonly Mesh12PointRecord[] = [
     keywords: ["m", "massa", "massa estrutural", "massa persistente", "inércia", "inercia", "n02", "fixador 2"],
     relations: ["malha_01_r_previo", "malha_03_r_interacao", "malha_08_p"],
     sealVisualRef: "/assets/seals/pontos/02-m.png",
-    sealVisualVersion: "matriz-3742a5b2-p17",
+    sealVisualVersion: "matriz-31c97da4-p17",
     parentStructureSealId: "malha_12_pontos",
     contexts: ["Módulo 4 (Malha dos 12 Pontos)", "Avaliação de lastro e capacidade de absorção", "Relação com Fosso (dissipação de massa não recorrente)"],
     sourceRef: SOURCE_PP17_19,
@@ -181,7 +181,7 @@ export const MESH12_CATALOG: readonly Mesh12PointRecord[] = [
     keywords: ["r em interação", "r em interacao", "r interação", "r interacao", "relações em operação", "acoplamentos em operação", "n03", "fixador 3"],
     relations: ["malha_01_r_previo", "malha_02_m", "malha_09_troca", "malha_10_delta"],
     sealVisualRef: "/assets/seals/pontos/03-r-em-interacao.png",
-    sealVisualVersion: "matriz-3742a5b2-p17",
+    sealVisualVersion: "matriz-31c97da4-p17",
     parentStructureSealId: "malha_12_pontos",
     contexts: ["Módulo 4 (Malha dos 12 Pontos)", "Leitura de relações ativas", "Articulação com Radar Δ"],
     sourceRef: SOURCE_PP17_19,
@@ -199,7 +199,7 @@ export const MESH12_CATALOG: readonly Mesh12PointRecord[] = [
     keywords: ["r pós-²", "r pos-2", "r pós 2", "r pos 2", "pós-reflexo", "pos-reflexo", "processamento reflexivo", "n04", "fixador 4"],
     relations: ["malha_03_r_interacao", "malha_11_quadrado", "malha_05_r_e2"],
     sealVisualRef: "/assets/seals/pontos/04-r-pos-2.png",
-    sealVisualVersion: "matriz-3742a5b2-p17",
+    sealVisualVersion: "matriz-31c97da4-p17",
     parentStructureSealId: "malha_12_pontos",
     contexts: ["Módulo 4 (Malha dos 12 Pontos)", "Síntese após operação de segunda ordem (²)"],
     sourceRef: SOURCE_PP17_19,
@@ -217,7 +217,7 @@ export const MESH12_CATALOG: readonly Mesh12PointRecord[] = [
     keywords: ["r → e²", "r -> e2", "r→e²", "r e2", "expansão cumulativa", "expansao cumulativa", "realidade reorganizada", "n05", "fixador 5"],
     relations: ["malha_04_r_pos_2", "malha_06_nabla_estabilizado", "malha_12_lambda_linha"],
     sealVisualRef: "/assets/seals/pontos/05-r-e2.png",
-    sealVisualVersion: "matriz-3742a5b2-p17",
+    sealVisualVersion: "matriz-31c97da4-p17",
     parentStructureSealId: "malha_12_pontos",
     contexts: ["Módulo 4 (Malha dos 12 Pontos)", "Acompanhamento de expansão e custo estrutural (RRC)"],
     sourceRef: SOURCE_PP17_19,
@@ -235,7 +235,7 @@ export const MESH12_CATALOG: readonly Mesh12PointRecord[] = [
     keywords: ["∇ estabilizado", "nabla estabilizado", "nabla", "∇", "conversão de delta", "estabilidade suficiente", "sustentar continuidade", "n06", "fixador 6"],
     relations: ["malha_05_r_e2", "malha_10_delta", "malha_12_lambda_linha"],
     sealVisualRef: "/assets/seals/pontos/06-nabla-estabilizado.png",
-    sealVisualVersion: "matriz-3742a5b2-p17",
+    sealVisualVersion: "matriz-31c97da4-p17",
     parentStructureSealId: "malha_12_pontos",
     contexts: ["Módulo 4 (Malha dos 12 Pontos)", "Verificação de conversão Δ → ∇", "Consolidação de continuidade"],
     sourceRef: SOURCE_PP17_19,
@@ -255,7 +255,7 @@ export const MESH12_CATALOG: readonly Mesh12PointRecord[] = [
     keywords: ["λ inicial", "lambda inicial", "acoplamento inicial", "ativação", "ativacao", "n07", "ponte 1", "pontes"],
     relations: ["malha_01_r_previo", "malha_08_p", "malha_12_lambda_linha"],
     sealVisualRef: "/assets/seals/pontos/07-lambda-inicial.png",
-    sealVisualVersion: "matriz-3742a5b2-p17",
+    sealVisualVersion: "matriz-31c97da4-p17",
     parentStructureSealId: "malha_12_pontos",
     contexts: ["Módulo 4 (Malha dos 12 Pontos)", "Início de acoplamento — mesma grandeza λ/λ′ (Seção 9.2 da Matriz)"],
     sourceRef: SOURCE_PP17_19,
@@ -273,7 +273,7 @@ export const MESH12_CATALOG: readonly Mesh12PointRecord[] = [
     keywords: ["p", "projeção", "projecao", "tentativa", "impulso", "projeção p", "projecao p", "n08", "ponte 2"],
     relations: ["malha_07_lambda_inicial", "malha_02_m", "malha_09_troca"],
     sealVisualRef: "/assets/seals/pontos/08-p.png",
-    sealVisualVersion: "matriz-3742a5b2-p17",
+    sealVisualVersion: "matriz-31c97da4-p17",
     parentStructureSealId: "malha_12_pontos",
     contexts: ["Módulo 4 (Malha dos 12 Pontos)", "Leitura de pressão e processamento na Sala Circular"],
     sourceRef: SOURCE_PP17_19,
@@ -291,7 +291,7 @@ export const MESH12_CATALOG: readonly Mesh12PointRecord[] = [
     keywords: ["⇄", "troca", "percepção e reflexão", "percepcao e reflexao", "relação reflexiva", "acoplamento", "n09", "ponte 3"],
     relations: ["malha_08_p", "malha_03_r_interacao", "malha_10_delta"],
     sealVisualRef: "/assets/seals/pontos/09-troca.png",
-    sealVisualVersion: "matriz-3742a5b2-p17",
+    sealVisualVersion: "matriz-31c97da4-p17",
     parentStructureSealId: "malha_12_pontos",
     contexts: ["Módulo 4 (Malha dos 12 Pontos)", "Articulação percepção ⇄ reflexão nas LDC II–III"],
     sourceRef: SOURCE_PP17_19,
@@ -309,7 +309,7 @@ export const MESH12_CATALOG: readonly Mesh12PointRecord[] = [
     keywords: ["Δ", "∆", "delta", "variação", "variacao", "atrito", "sob teste", "n10", "ponte 4"],
     relations: ["malha_09_troca", "malha_03_r_interacao", "malha_11_quadrado", "malha_06_nabla_estabilizado"],
     sealVisualRef: "/assets/seals/pontos/10-delta.png",
-    sealVisualVersion: "matriz-3742a5b2-p17",
+    sealVisualVersion: "matriz-31c97da4-p17",
     parentStructureSealId: "malha_12_pontos",
     contexts: ["Módulo 4 (Malha dos 12 Pontos)", "Conexão com Radar Δ e Lente CMR"],
     sourceRef: SOURCE_PP17_19,
@@ -327,7 +327,7 @@ export const MESH12_CATALOG: readonly Mesh12PointRecord[] = [
     keywords: ["²", "segunda ordem", "operação reflexiva", "operacao reflexiva", "elevação", "elevacao", "()²", "n11", "ponte 5"],
     relations: ["malha_10_delta", "malha_04_r_pos_2", "malha_12_lambda_linha"],
     sealVisualRef: "/assets/seals/pontos/11-quadrado.png",
-    sealVisualVersion: "matriz-3742a5b2-p17",
+    sealVisualVersion: "matriz-31c97da4-p17",
     parentStructureSealId: "malha_12_pontos",
     contexts: ["Módulo 4 (Malha dos 12 Pontos)", "Diferenciação entre processamento simples e reflexão de 2ª ordem"],
     sourceRef: SOURCE_PP17_19,
@@ -345,7 +345,7 @@ export const MESH12_CATALOG: readonly Mesh12PointRecord[] = [
     keywords: ["λ′", "λ'", "lambda linha", "lambda prima", "fechamento reflexivo", "seleção da configuração", "n12", "ponte 6"],
     relations: ["malha_07_lambda_inicial", "malha_11_quadrado", "malha_05_r_e2", "malha_06_nabla_estabilizado"],
     sealVisualRef: "/assets/seals/pontos/12-lambda-linha.png",
-    sealVisualVersion: "matriz-3742a5b2-p17",
+    sealVisualVersion: "matriz-31c97da4-p17",
     parentStructureSealId: "malha_12_pontos",
     contexts: ["Módulo 4 (Malha dos 12 Pontos)", "Fechamento reflexivo — mesma grandeza λ/λ′ (Seção 9.2 da Matriz)"],
     sourceRef: SOURCE_PP17_19,
@@ -402,5 +402,5 @@ ${MESH12_PONTES.map((p) => `  ${p.order}. ${p.notation}: ${p.description}${p.sea
 REGRAS DE RIGOR (Seções 9 e 10.5 da Matriz):
 - λ e λ′ são notações referentes à mesma grandeza nesta formulação: 'λ inicial' (ponte 7) e 'λ′' (ponte 12) não devem ser inventadas como grandezas independentes.
 - Distinga rigorosamente Fixadores (continuidade), Pontes (transmutação), Oito Marchas M1–M8 (motores normalizados 0,49–3,45) e as 5 Estruturas Operacionais (Radar Δ, Sala Circular, Câmara de Compressão, Malha dos 12 Pontos, Fosso).
-- Referências visuais oficiais disponíveis na Matriz 3742a5b2: 3 selos das Lentes Gravitacionais Informacionais (${LENS_SEALS_BANNER.imageRef}, p. 4 + 3 recortes em /assets/seals/lentes/), grade consolidada dos 12 selos da Malha (${MATRIX_SOURCE_VERSION.sealFamilyImageRef}, p. 17), e faixa das 5 estruturas operacionais (p. 14). Baseie toda definição no texto estruturado da Matriz, nunca em interpretação visual improvisada.
+- Referências visuais oficiais disponíveis na Matriz 31c97da4: 3 selos das Lentes Gravitacionais Informacionais (${LENS_SEALS_BANNER.imageRef}, p. 4 + 3 recortes em /assets/seals/lentes/), grade consolidada dos 12 selos da Malha (${MATRIX_SOURCE_VERSION.sealFamilyImageRef}, p. 17), e faixa das 5 estruturas operacionais (p. 14). Baseie toda definição no texto estruturado da Matriz, nunca em interpretação visual improvisada.
 `.trim();

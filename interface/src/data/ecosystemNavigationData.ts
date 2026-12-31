@@ -357,7 +357,7 @@ export const ENTRY_NEEDS: EntryNeedItem[] = [
         kind: "pdf",
         label: "Abrir Guia Público / Matriz (PDF)",
         note: "ECOSSISTEMA N.O.V.A. — 23 páginas originais",
-        href: "/assets/aistudio/ECOSSISTEMA_N.O.V.A.__matriz__3742a5b2.pdf",
+        href: "/assets/aistudio/ECOSSISTEMA_N.O.V.A.__matriz__31c97da4.pdf",
       },
       {
         kind: "homeBlock",
@@ -410,7 +410,7 @@ export const ECOSYSTEM_RELATIONS_NODES: EcosystemNodeItem[] = [
     secondaryAction: {
       kind: "pdf",
       label: "Abrir PDF Original (23 págs.)",
-      href: "/assets/aistudio/ECOSSISTEMA_N.O.V.A.__matriz__3742a5b2.pdf",
+      href: "/assets/aistudio/ECOSSISTEMA_N.O.V.A.__matriz__31c97da4.pdf",
     },
   },
   {

@@ -22,6 +22,7 @@ ${LICENCAS_OFICIAIS_TEXTO}
 DOI OSF Oficial: ${DOI_LINK}
 Interface Mínima: ${INTERFACE_MINIMA_LINK}
 Canais Oficiais: Instagram: @eu.wolvo | @teorianova | E-mail: treorianova@gmail.com
+GitHub — Ecossistema N.O.V.A.: https://github.com/ecossistema-nova/ecossistema-nova — documentos públicos e código-fonte abertos para consulta.
 
 ---
 

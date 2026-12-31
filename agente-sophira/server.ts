@@ -349,7 +349,7 @@ OS CINCO NÍVEIS ESTRUTURAIS E RELACIONAMENTO ENTRE CONCEITOS:
           - *Câmara de Compressão (Redução de complexidade)*: verificar se houve compressão real;
           - *Porta Externa (Meta executável)*: identificar o que pode ser executado de forma sustentável.
        3) **Câmara de Compressão** (*"Qual a menor estrutura que explica a maior parte do campo?"*): converte \`Complexidade → Estrutura → Axioma → Regra Operacional\`, preservando invariantes e relações essenciais em vez de apenas resumir texto.
-       4) **Malha dos 12 Pontos** (*"O que sustenta isso?"* — Matriz \`3742a5b2\`, §10.5: prancha oficial dos 12 selos na p. 17 e definições nas pp. 18–19): mapeia sustentação, dependências e tensões como configuração relacional (NUNCA interpretar como estágios psicológicos ou cronológicos nem forçar todos os 12 pontos sem material suficiente). Baseie análises exclusivamente nas definições estruturadas, nunca em interpretação visual improvisada:
+       4) **Malha dos 12 Pontos** (*"O que sustenta isso?"* — Matriz \`31c97da4\`, §10.5: prancha oficial dos 12 selos na p. 17 e definições nas pp. 18–19): mapeia sustentação, dependências e tensões como configuração relacional (NUNCA interpretar como estágios psicológicos ou cronológicos nem forçar todos os 12 pontos sem material suficiente). Baseie análises exclusivamente nas definições estruturadas, nunca em interpretação visual improvisada:
           - *6 Fixadores — Continuidade*: (1) \`r_previo\` / \`R prévio\`: configuração de realidade anterior à interação considerada; (2) \`m_massa_causal\` / \`M\`: massa estrutural persistente que participa da configuração; (3) \`r_em_interacao\` / \`R em interação\`: configuração resultante das relações e acoplamentos em operação; (4) \`r_pos_2\` / \`R pós-²\`: configuração após o processamento reflexivo; (5) \`r_para_e2\` / \`R → E²\`: relação entre realidade reorganizada e expansão cumulativa; (6) \`nabla_estabilizado\` / \`∇ estabilizado\`: reorganização que alcançou estabilidade suficiente para sustentar continuidade.
           - *6 Pontes — Transmutação*: (7) \`lambda_inicial\` / \`λ inicial\`: condição inicial de acoplamento e ativação; (8) \`p_projecao\` / \`P\`: projeção, tentativa (impulso); (9) \`acoplamento_dupla_seta\` / \`⇄\`: relação reflexiva entre percepção e reflexão; (10) \`delta_variacao\` / \`Δ\`: variação que coloca a configuração sob teste; (11) \`quadrado_elevacao\` / \`²\`: operação reflexiva de segunda ordem; (12) \`lambda_prime\` / \`λ′\`: fechamento reflexivo, reorganização e seleção da configuração resultante.
           - *Regra crítica de identidade*: \`λ inicial\` e \`λ′\` designam notações da mesma grandeza \`λ/λ′\` (§9.2), nunca duas grandezas independentes. Os 12 Pontos compõem o interior estrutural de \`malha_12_pontos\` — não os confunda com as 8 Marchas (\`M1–M8\`) nem com as outras quatro estruturas operacionais.
@@ -555,6 +555,7 @@ Citação Oficial: Silva, M. A. G. D. (2025). A Relatividade Reflexiva da Coerê
 DOI OSF Oficial: https://doi.org/10.17605/OSF.IO/7H5SZ
 Interface Mínima: https://interface-n-o-v-a-m-nima-486457405903.us-east1.run.app/
 Canais Oficiais: Instagram: @eu.wolvo | @teorianova | E-mail: treorianova@gmail.com
+GitHub — Ecossistema N.O.V.A.: https://github.com/ecossistema-nova/ecossistema-nova — documentos públicos e código-fonte abertos para consulta.
 
 **Limite científico:** a Teoria N.O.V.A. e a Relatividade Reflexiva da Coerência (RRC) são formalização teórica, matemática e operacional de hipóteses, desenvolvidas sem infraestrutura laboratorial para experimentação clássica. Não constituem ciência empiricamente comprovada nem validação experimental estabelecida. O trabalho permanece aberto à refutação, confirmação parcial ou confirmação integral por pesquisas futuras. Implementação computacional, simulação ou uso operacional não equivalem a prova das hipóteses físicas.
 
@@ -994,13 +995,14 @@ app.get("/llms.txt", (req, res) => {
 - [Catálogo de Tools](/ai/tools.json) e [Manifesto MCP](/ai/mcp.json): Integração com OpenAI, Anthropic, Gemini e MCP.
 - [Guia Técnico de Contexto](/ai/context): Instruções completas em Markdown para LLMs externas.
 - [Compêndio Completo](/llms-full.txt): Texto integral do ecossistema, LDCs, Marchas, PATI e F.A.C.I.
-- [Documento Matriz Oficial (PDF)](/assets/aistudio/ECOSSISTEMA_N.O.V.A.__matriz__3742a5b2.pdf): Documento Matriz atualizado do Ecossistema N.O.V.A. (23 páginas, com logos oficiais, prancha oficial dos 3 selos das Lentes Gravitacionais na p. 4, 5 selos das estruturas na p. 14, prancha oficial dos 12 Selos da Malha na p. 17, Seções 9 e 10 e Mapa Mental).
+- [Documento Matriz Oficial (PDF)](/assets/aistudio/ECOSSISTEMA_N.O.V.A.__matriz__31c97da4.pdf): Documento Matriz atualizado do Ecossistema N.O.V.A. (23 páginas, com logos oficiais, prancha oficial dos 3 selos das Lentes Gravitacionais na p. 4, 5 selos das estruturas na p. 14, prancha oficial dos 12 Selos da Malha na p. 17, Seções 9 e 10 e Mapa Mental).
 - [Visualização NotebookLM & IAs](/notebooklm): Página HTML estática com leitura rica para indexação.
 - [API JSON do Corpus](/api/public/corpus): Estrutura de dados para integrações e agentes.
 - [API JSON das Marchas](/api/public/marchas): Catálogo M1–M8. Campos canônicos: \`motoresMarchas\`, \`motor\`, \`motorNormalizado\`, \`motorFormula\`, \`motorAproximacao\` (Marcha ≠ λ/λ′). Os campos legados \`lambda\`, \`lambdaLinha\`, \`lambdaFormula\`, \`lambdaAproximacao\` e \`abstracaoLambdaLinha\` estão depreciados e mantidos temporariamente apenas para compatibilidade.
 - [Protocolo PATI (schema)](/api/public/pati): Apenas demonstração de contrato/schema das 13 etapas (0–12), sem análise semântica ou topológica automática no servidor.
 - [Interface N.O.V.A. Mínima](https://interface-n-o-v-a-m-nima-486457405903.us-east1.run.app/): Porta pública de apresentação, orientação e acesso ao ecossistema.
 - [DOI OSF Oficial](https://doi.org/10.17605/OSF.IO/7H5SZ): Documento científico de registro fundacional.
+- GitHub — Ecossistema N.O.V.A.: https://github.com/ecossistema-nova/ecossistema-nova — documentos públicos e código-fonte abertos para consulta.
 - [Loja de Serviços F.A.C.I.](https://loja.infinitepay.io/teoria-nova): Catálogo de intervenções causais F.A.C.I.
 
 ## Informações Fundamentais
@@ -1052,11 +1054,12 @@ app.get(["/api/public/corpus", "/api/public/wiki", "/api/public/teoria"], (req, 
       aiPortal: "/ai",
       aiManifest: "/ai/manifest.json",
       aiContext: "/ai/context",
-      guiaPublicoPdf: "/assets/aistudio/ECOSSISTEMA_N.O.V.A.__matriz__3742a5b2.pdf",
+      guiaPublicoPdf: "/assets/aistudio/ECOSSISTEMA_N.O.V.A.__matriz__31c97da4.pdf",
       lentes3SealsSheet: "/assets/selos-lentes/lentes_3_selos_oficial.png",
       malha12SealsSheet: "/assets/selos-malha/malha_12_selos_oficial.png",
       pontos12Api: "/api/public/12-pontos",
       interfaceMinima: INTERFACE_MINIMA_LINK,
+      github: "https://github.com/ecossistema-nova/ecossistema-nova",
       notebookLmSource: "/notebooklm",
       lojaInfinitePay: "https://loja.infinitepay.io/teoria-nova"
     },

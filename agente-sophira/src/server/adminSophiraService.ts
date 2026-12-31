@@ -285,7 +285,7 @@ export function consultNovaInstrumentsReadOnly(
   ) {
     consulted.push({
       instrument: "PONTOS_ACOPLAMENTO_DATA",
-      summary: `Malha dos ${PONTOS_ACOPLAMENTO_DATA.length} Pontos de Acoplamento (6 Fixadores e 6 Pontes — Matriz 3742a5b2).`,
+      summary: `Malha dos ${PONTOS_ACOPLAMENTO_DATA.length} Pontos de Acoplamento (6 Fixadores e 6 Pontes — Matriz 31c97da4).`,
       data: PONTOS_ACOPLAMENTO_DATA.map((p) => ({
         point_id: p.point_id,
         codigo: p.codigo,

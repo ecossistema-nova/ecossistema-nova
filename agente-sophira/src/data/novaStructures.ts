@@ -23,11 +23,11 @@ export interface NovaStructureSpec {
   sequencia?: string;
 }
 
-export const NOVA_MATRIZ_PDF_PATH = '/assets/aistudio/ECOSSISTEMA_N.O.V.A.__matriz__3742a5b2.pdf';
+export const NOVA_MATRIZ_PDF_PATH = '/assets/aistudio/ECOSSISTEMA_N.O.V.A.__matriz__31c97da4.pdf';
 
 /**
  * Ativos visuais oficiais extraídos diretamente do Documento Matriz atualizado
- * (ECOSSISTEMA N.O.V.A. — 23 páginas, versão 3742a5b2 com prancha dos 3 selos das Lentes Gravitacionais na p. 4,
+ * (ECOSSISTEMA N.O.V.A. — 23 páginas, versão 31c97da4 com prancha dos 3 selos das Lentes Gravitacionais na p. 4,
  * 5 selos das estruturas na p. 14 e prancha dos 12 selos da Malha na p. 17).
  * Preservar cores, proporções e composição originais.
  */

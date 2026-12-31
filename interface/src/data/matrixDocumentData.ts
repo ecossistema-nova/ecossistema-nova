@@ -63,7 +63,7 @@ export const MATRIX_DOCUMENT_META = {
   doiUrl: DOI_URL,
   authorRef: "Silva, Matheus A. G. D. (2025). A Relatividade Reflexiva da Coerência. OSF.",
   canonicalNote:
-    "Referência estrutural central fora da numeração 1–12 (edição ativa de 23 páginas · versão 3742a5b2, Seções 1–10 + Logos oficiais + 3 Selos das Lentes Gravitacionais Informacionais na p. 4 + 5 Selos de Estruturas na p. 14 + 12 Selos da Malha na p. 17 + Mapa Mental). Os parâmetros e documentos aqui indexados atuam como referências operacionais provisórias e revisáveis. Conforme a Seção 9, as oito Marchas (M1–M8) são motores e portas de entrada distintos da dinâmica de λ/λ′, e λ e λ′ referem-se à mesma grandeza nesta formulação.",
+    "Referência estrutural central fora da numeração 1–12 (edição ativa de 23 páginas · versão 31c97da4, Seções 1–10 + Logos oficiais + 3 Selos das Lentes Gravitacionais Informacionais na p. 4 + 5 Selos de Estruturas na p. 14 + 12 Selos da Malha na p. 17 + Mapa Mental). Os parâmetros e documentos aqui indexados atuam como referências operacionais provisórias e revisáveis. Conforme a Seção 9, as oito Marchas (M1–M8) são motores e portas de entrada distintos da dinâmica de λ/λ′, e λ e λ′ referem-se à mesma grandeza nesta formulação.",
 };
 
 export const MATRIX_SECTIONS: MatrixSectionItem[] = [

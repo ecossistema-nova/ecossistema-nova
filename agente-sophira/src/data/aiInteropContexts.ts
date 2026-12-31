@@ -11,7 +11,7 @@ import {
 
 export type InteropContextDepth = 'essencial' | 'operacional' | 'tecnico';
 
-export const GUIA_PUBLICO_PDF_PATH = '/assets/aistudio/ECOSSISTEMA_N.O.V.A.__matriz__3742a5b2.pdf';
+export const GUIA_PUBLICO_PDF_PATH = '/assets/aistudio/ECOSSISTEMA_N.O.V.A.__matriz__31c97da4.pdf';
 
 export const PLATFORM_INTEROP_ROLES = {
   interfaceMinima: {

@@ -236,7 +236,7 @@ export const CAMADA_2_TERMS: WikiPage[] = [
     summary: "Impedir que elementos sem recorrência, sustentação ou retorno estrutural sejam acumulados desnecessariamente.",
     definition: "Função: impedir que elementos sem recorrência, sustentação ou retorno estrutural sejam acumulados desnecessariamente.\n\nPergunta estruturante: **\"O que pode ser descartado sem perda estrutural?\"**\n\nO Fosso atua sobre:\n- Massa não recorrente;\n- Redundância;\n- Ruído residual;\n- Processamentos sem retorno;\n- Elementos que não atravessaram Δ de maneira consistente;\n- Eventos que não precisam ser convertidos em estruturas permanentes.\n\nDissipar não significa negar, esquecer ou desconsiderar indiscriminadamente um acontecimento. Significa reconhecer que nem todo evento precisa adquirir massa estrutural. A decisão de não transformar algo em estrutura também é uma operação válida.",
     objective: "Reduzir a carga do campo por meio da dissipação consciente do que não precisa continuar acumulando massa estrutural.",
-    functioning: "Implementação operacional da dissipação consciente (Matriz 3742a5b2, Seção 10.6, p. 19), atuando em complementaridade com Radar Δ, Sala Circular, Câmara de Compressão e Malha dos 12 Pontos.",
+    functioning: "Implementação operacional da dissipação consciente (Matriz 31c97da4, Seção 10.6, p. 19), atuando em complementaridade com Radar Δ, Sala Circular, Câmara de Compressão e Malha dos 12 Pontos.",
     limitations: "Não deve ser utilizado para negar ou descartar indiscriminadamente eventos que possuem recorrência, sustentação ou retorno estrutural."
   }
 ];

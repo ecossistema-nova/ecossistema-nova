@@ -15,9 +15,10 @@ import {
   Copy,
   Check,
   ChevronDown,
-  ChevronUp
+  ChevronUp,
+  Code2
 } from "lucide-react";
-import { DOI_CANONICO, DOI_URL } from "../config/doiConfig";
+import { DOI_CANONICO, DOI_URL, GITHUB_REPO_URL } from "../config/doiConfig";
 import { COMMERCIAL_CATALOG_META } from "../data/commercialCatalog";
 
 interface SobreCriadorProps {
@@ -143,6 +144,24 @@ export const SobreCriador: React.FC<SobreCriadorProps> = ({ onBackToChat }) => {
                 </span>
                 <span className="font-mono text-[9px] text-slate-400 block">
                   Ambiente de leitura causal e travessia
+                </span>
+              </div>
+              <ExternalLink className="w-3.5 h-3.5 text-slate-500 group-hover:text-nova-cyan transition-colors shrink-0" />
+            </a>
+
+            <a
+              href={GITHUB_REPO_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="p-2.5 rounded bg-black/40 hover:bg-nova-purple/15 border border-nova-border/70 hover:border-nova-purple/50 transition-all flex items-center justify-between group cursor-pointer"
+            >
+              <div className="space-y-0.5">
+                <span className="font-medium text-[11px] text-white group-hover:text-nova-cyan transition-colors block flex items-center gap-1.5">
+                  <Code2 className="w-3.5 h-3.5 text-nova-cyan" />
+                  GitHub — Ecossistema N.O.V.A.
+                </span>
+                <span className="font-mono text-[9px] text-slate-400 block">
+                  github.com/ecossistema-nova/ecossistema-nova — documentos públicos e código-fonte abertos para consulta.
                 </span>
               </div>
               <ExternalLink className="w-3.5 h-3.5 text-slate-500 group-hover:text-nova-cyan transition-colors shrink-0" />

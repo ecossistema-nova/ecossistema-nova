@@ -188,6 +188,8 @@ Baseado na arquitetura N.O.V.A.
 Objetivo: Permitir navegação e análise assistida do ecossistema (λ → 0 sob soberania humana λ > 0).
 Aplicação Externa Independente: https://ecossistema-n-o-v-a.ai.studio
 
+GitHub — Ecossistema N.O.V.A.: https://github.com/ecossistema-nova/ecossistema-nova — documentos públicos e código-fonte abertos para consulta.
+
 --------------------------------------------------------------------------------
 Referência Bibliográfica Oficial:
 Silva, M. A. G. D. (2025). A Relatividade Reflexiva da Coerência. OSF.

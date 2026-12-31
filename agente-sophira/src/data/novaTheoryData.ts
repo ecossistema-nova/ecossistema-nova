@@ -628,8 +628,8 @@ export const LENTES_GRAVITACIONAIS_INFO = [
     foco: 'Investiga a permanência de uma estrutura através da transformação contínua.',
     officialSealPath: '/assets/selos-lentes/prometheus.png',
     sealSheetPath: '/assets/selos-lentes/lentes_3_selos_oficial.png',
-    versaoVisual: 'matriz-3742a5b2-p4-3-selos',
-    referenciaDocumental: 'ECOSSISTEMA_N.O.V.A.__matriz__3742a5b2.pdf (p. 3 §3.B · p. 4 selo oficial)',
+    versaoVisual: 'matriz-31c97da4-p4-3-selos',
+    referenciaDocumental: 'ECOSSISTEMA_N.O.V.A.__matriz__31c97da4.pdf (p. 3 §3.B · p. 4 selo oficial)',
     investigacao: [
       'O que muda no sistema;',
       'O que permanece inalterado;',
@@ -648,8 +648,8 @@ export const LENTES_GRAVITACIONAIS_INFO = [
     foco: 'Mede a capacidade do sistema de continuar processando diferenças sem interromper o aprendizado.',
     officialSealPath: '/assets/selos-lentes/cmr.png',
     sealSheetPath: '/assets/selos-lentes/lentes_3_selos_oficial.png',
-    versaoVisual: 'matriz-3742a5b2-p4-3-selos',
-    referenciaDocumental: 'ECOSSISTEMA_N.O.V.A.__matriz__3742a5b2.pdf (p. 3 §3.B · p. 4 selo oficial)',
+    versaoVisual: 'matriz-31c97da4-p4-3-selos',
+    referenciaDocumental: 'ECOSSISTEMA_N.O.V.A.__matriz__31c97da4.pdf (p. 3 §3.B · p. 4 selo oficial)',
     tiposDelta: [
       {
         tipo: '∆ Estrutural',
@@ -674,8 +674,8 @@ export const LENTES_GRAVITACIONAIS_INFO = [
     foco: 'Observa sistemas organizados por múltiplos centros simultâneos de atração estrutural.',
     officialSealPath: '/assets/selos-lentes/tres_corpos.png',
     sealSheetPath: '/assets/selos-lentes/lentes_3_selos_oficial.png',
-    versaoVisual: 'matriz-3742a5b2-p4-3-selos',
-    referenciaDocumental: 'ECOSSISTEMA_N.O.V.A.__matriz__3742a5b2.pdf (p. 3 §3.B · p. 4 selo oficial)',
+    versaoVisual: 'matriz-31c97da4-p4-3-selos',
+    referenciaDocumental: 'ECOSSISTEMA_N.O.V.A.__matriz__31c97da4.pdf (p. 3 §3.B · p. 4 selo oficial)',
     fatores: [
       'Massa (M): determina a influência estrutural e gravidade de cada corpo;',
       'Coerência (C): mede a compatibilidade entre seus objetivos e trajetórias;',
@@ -822,14 +822,14 @@ export const CATALOGO_DOCUMENTOS: DocumentoCatalogo[] = [
   }
 ];
 
-const MALHA_12_SELO_VISUAL_VERSION = 'matriz-3742a5b2-p17-12-selos';
+const MALHA_12_SELO_VISUAL_VERSION = 'matriz-31c97da4-p17-12-selos';
 const MALHA_12_FAMILY_SEAL_PATH = '/assets/selos/malha_12_pontos.png';
 const MALHA_12_FAMILY_SHEET_PATH = '/assets/selos-malha/malha_12_selos_oficial.png';
 const MALHA_12_SEAL_OFFICIAL_NOTE =
-  'Selo oficial extraído sem alterações da prancha 4×3 na página 17 do Documento Matriz ECOSSISTEMA_N.O.V.A.__matriz__3742a5b2.pdf (512×512 PNG sem perdas). Definição operacional preservada do texto canônico §10.5 (pp. 18–19), sem inferência baseada apenas na aparência visual.';
+  'Selo oficial extraído sem alterações da prancha 4×3 na página 17 do Documento Matriz ECOSSISTEMA_N.O.V.A.__matriz__31c97da4.pdf (512×512 PNG sem perdas). Definição operacional preservada do texto canônico §10.5 (pp. 18–19), sem inferência baseada apenas na aparência visual.';
 
 export const PONTOS_ACOPLAMENTO_BASE: PontoAcoplamento[] = [
-  // Seis Fixadores — Continuidade estrutural (Matriz 3742a5b2 §10.5.1, pp. 17–18)
+  // Seis Fixadores — Continuidade estrutural (Matriz 31c97da4 §10.5.1, pp. 17–18)
   {
     id: 1,
     point_id: 'r_previo',
@@ -859,7 +859,7 @@ export const PONTOS_ACOPLAMENTO_BASE: PontoAcoplamento[] = [
       notaVisual: MALHA_12_SEAL_OFFICIAL_NOTE
     },
     versaoVisual: MALHA_12_SELO_VISUAL_VERSION,
-    referenciaDocumental: 'ECOSSISTEMA_N.O.V.A.__matriz__3742a5b2.pdf (p. 17 selo · p. 18 §10.5.1) · DOI: https://doi.org/10.17605/OSF.IO/7H5SZ',
+    referenciaDocumental: 'ECOSSISTEMA_N.O.V.A.__matriz__31c97da4.pdf (p. 17 selo · p. 18 §10.5.1) · DOI: https://doi.org/10.17605/OSF.IO/7H5SZ',
     matrizSecao: '§10.5.1 (Fixador 1/6)'
   },
   {
@@ -891,7 +891,7 @@ export const PONTOS_ACOPLAMENTO_BASE: PontoAcoplamento[] = [
       notaVisual: MALHA_12_SEAL_OFFICIAL_NOTE
     },
     versaoVisual: MALHA_12_SELO_VISUAL_VERSION,
-    referenciaDocumental: 'ECOSSISTEMA_N.O.V.A.__matriz__3742a5b2.pdf (p. 17 selo · p. 18 §10.5.1) · DOI: https://doi.org/10.17605/OSF.IO/7H5SZ',
+    referenciaDocumental: 'ECOSSISTEMA_N.O.V.A.__matriz__31c97da4.pdf (p. 17 selo · p. 18 §10.5.1) · DOI: https://doi.org/10.17605/OSF.IO/7H5SZ',
     matrizSecao: '§10.5.1 (Fixador 2/6)'
   },
   {
@@ -923,7 +923,7 @@ export const PONTOS_ACOPLAMENTO_BASE: PontoAcoplamento[] = [
       notaVisual: MALHA_12_SEAL_OFFICIAL_NOTE
     },
     versaoVisual: MALHA_12_SELO_VISUAL_VERSION,
-    referenciaDocumental: 'ECOSSISTEMA_N.O.V.A.__matriz__3742a5b2.pdf (p. 17 selo · p. 18 §10.5.1) · DOI: https://doi.org/10.17605/OSF.IO/7H5SZ',
+    referenciaDocumental: 'ECOSSISTEMA_N.O.V.A.__matriz__31c97da4.pdf (p. 17 selo · p. 18 §10.5.1) · DOI: https://doi.org/10.17605/OSF.IO/7H5SZ',
     matrizSecao: '§10.5.1 (Fixador 3/6)'
   },
   {
@@ -955,7 +955,7 @@ export const PONTOS_ACOPLAMENTO_BASE: PontoAcoplamento[] = [
       notaVisual: MALHA_12_SEAL_OFFICIAL_NOTE
     },
     versaoVisual: MALHA_12_SELO_VISUAL_VERSION,
-    referenciaDocumental: 'ECOSSISTEMA_N.O.V.A.__matriz__3742a5b2.pdf (p. 17 selo · p. 18 §10.5.1) · DOI: https://doi.org/10.17605/OSF.IO/7H5SZ',
+    referenciaDocumental: 'ECOSSISTEMA_N.O.V.A.__matriz__31c97da4.pdf (p. 17 selo · p. 18 §10.5.1) · DOI: https://doi.org/10.17605/OSF.IO/7H5SZ',
     matrizSecao: '§10.5.1 (Fixador 4/6)'
   },
   {
@@ -987,7 +987,7 @@ export const PONTOS_ACOPLAMENTO_BASE: PontoAcoplamento[] = [
       notaVisual: MALHA_12_SEAL_OFFICIAL_NOTE
     },
     versaoVisual: MALHA_12_SELO_VISUAL_VERSION,
-    referenciaDocumental: 'ECOSSISTEMA_N.O.V.A.__matriz__3742a5b2.pdf (p. 17 selo · p. 18 §10.5.1) · DOI: https://doi.org/10.17605/OSF.IO/7H5SZ',
+    referenciaDocumental: 'ECOSSISTEMA_N.O.V.A.__matriz__31c97da4.pdf (p. 17 selo · p. 18 §10.5.1) · DOI: https://doi.org/10.17605/OSF.IO/7H5SZ',
     matrizSecao: '§10.5.1 (Fixador 5/6)'
   },
   {
@@ -1019,10 +1019,10 @@ export const PONTOS_ACOPLAMENTO_BASE: PontoAcoplamento[] = [
       notaVisual: MALHA_12_SEAL_OFFICIAL_NOTE
     },
     versaoVisual: MALHA_12_SELO_VISUAL_VERSION,
-    referenciaDocumental: 'ECOSSISTEMA_N.O.V.A.__matriz__3742a5b2.pdf (p. 17 selo · p. 18 §10.5.1) · DOI: https://doi.org/10.17605/OSF.IO/7H5SZ',
+    referenciaDocumental: 'ECOSSISTEMA_N.O.V.A.__matriz__31c97da4.pdf (p. 17 selo · p. 18 §10.5.1) · DOI: https://doi.org/10.17605/OSF.IO/7H5SZ',
     matrizSecao: '§10.5.1 (Fixador 6/6)'
   },
-  // Seis Pontes — Transmutação estrutural (Matriz 3742a5b2 §10.5.2, pp. 17–18)
+  // Seis Pontes — Transmutação estrutural (Matriz 31c97da4 §10.5.2, pp. 17–18)
   {
     id: 7,
     point_id: 'lambda_inicial',
@@ -1054,7 +1054,7 @@ export const PONTOS_ACOPLAMENTO_BASE: PontoAcoplamento[] = [
       notaVisual: MALHA_12_SEAL_OFFICIAL_NOTE
     },
     versaoVisual: MALHA_12_SELO_VISUAL_VERSION,
-    referenciaDocumental: 'ECOSSISTEMA_N.O.V.A.__matriz__3742a5b2.pdf (pp. 10–11 §9.2 · p. 17 selo · p. 18 §10.5.2) · DOI: https://doi.org/10.17605/OSF.IO/7H5SZ',
+    referenciaDocumental: 'ECOSSISTEMA_N.O.V.A.__matriz__31c97da4.pdf (pp. 10–11 §9.2 · p. 17 selo · p. 18 §10.5.2) · DOI: https://doi.org/10.17605/OSF.IO/7H5SZ',
     matrizSecao: '§10.5.2 (Ponte 1/6)'
   },
   {
@@ -1086,7 +1086,7 @@ export const PONTOS_ACOPLAMENTO_BASE: PontoAcoplamento[] = [
       notaVisual: MALHA_12_SEAL_OFFICIAL_NOTE
     },
     versaoVisual: MALHA_12_SELO_VISUAL_VERSION,
-    referenciaDocumental: 'ECOSSISTEMA_N.O.V.A.__matriz__3742a5b2.pdf (p. 17 selo · p. 18 §10.5.2) · DOI: https://doi.org/10.17605/OSF.IO/7H5SZ',
+    referenciaDocumental: 'ECOSSISTEMA_N.O.V.A.__matriz__31c97da4.pdf (p. 17 selo · p. 18 §10.5.2) · DOI: https://doi.org/10.17605/OSF.IO/7H5SZ',
     matrizSecao: '§10.5.2 (Ponte 2/6)'
   },
   {
@@ -1118,7 +1118,7 @@ export const PONTOS_ACOPLAMENTO_BASE: PontoAcoplamento[] = [
       notaVisual: MALHA_12_SEAL_OFFICIAL_NOTE
     },
     versaoVisual: MALHA_12_SELO_VISUAL_VERSION,
-    referenciaDocumental: 'ECOSSISTEMA_N.O.V.A.__matriz__3742a5b2.pdf (p. 17 selo · p. 18 §10.5.2) · DOI: https://doi.org/10.17605/OSF.IO/7H5SZ',
+    referenciaDocumental: 'ECOSSISTEMA_N.O.V.A.__matriz__31c97da4.pdf (p. 17 selo · p. 18 §10.5.2) · DOI: https://doi.org/10.17605/OSF.IO/7H5SZ',
     matrizSecao: '§10.5.2 (Ponte 3/6)'
   },
   {
@@ -1150,7 +1150,7 @@ export const PONTOS_ACOPLAMENTO_BASE: PontoAcoplamento[] = [
       notaVisual: MALHA_12_SEAL_OFFICIAL_NOTE
     },
     versaoVisual: MALHA_12_SELO_VISUAL_VERSION,
-    referenciaDocumental: 'ECOSSISTEMA_N.O.V.A.__matriz__3742a5b2.pdf (p. 17 selo · p. 18 §10.5.2) · DOI: https://doi.org/10.17605/OSF.IO/7H5SZ',
+    referenciaDocumental: 'ECOSSISTEMA_N.O.V.A.__matriz__31c97da4.pdf (p. 17 selo · p. 18 §10.5.2) · DOI: https://doi.org/10.17605/OSF.IO/7H5SZ',
     matrizSecao: '§10.5.2 (Ponte 4/6)'
   },
   {
@@ -1182,7 +1182,7 @@ export const PONTOS_ACOPLAMENTO_BASE: PontoAcoplamento[] = [
       notaVisual: MALHA_12_SEAL_OFFICIAL_NOTE
     },
     versaoVisual: MALHA_12_SELO_VISUAL_VERSION,
-    referenciaDocumental: 'ECOSSISTEMA_N.O.V.A.__matriz__3742a5b2.pdf (p. 17 selo · p. 18 §10.5.2) · DOI: https://doi.org/10.17605/OSF.IO/7H5SZ',
+    referenciaDocumental: 'ECOSSISTEMA_N.O.V.A.__matriz__31c97da4.pdf (p. 17 selo · p. 18 §10.5.2) · DOI: https://doi.org/10.17605/OSF.IO/7H5SZ',
     matrizSecao: '§10.5.2 (Ponte 5/6)'
   },
   {
@@ -1216,7 +1216,7 @@ export const PONTOS_ACOPLAMENTO_BASE: PontoAcoplamento[] = [
       notaVisual: MALHA_12_SEAL_OFFICIAL_NOTE
     },
     versaoVisual: MALHA_12_SELO_VISUAL_VERSION,
-    referenciaDocumental: 'ECOSSISTEMA_N.O.V.A.__matriz__3742a5b2.pdf (pp. 10–11 §9.2 · p. 17 selo · p. 18 §10.5.2) · DOI: https://doi.org/10.17605/OSF.IO/7H5SZ',
+    referenciaDocumental: 'ECOSSISTEMA_N.O.V.A.__matriz__31c97da4.pdf (pp. 10–11 §9.2 · p. 17 selo · p. 18 §10.5.2) · DOI: https://doi.org/10.17605/OSF.IO/7H5SZ',
     matrizSecao: '§10.5.2 (Ponte 6/6)'
   }
 ];
@@ -1231,15 +1231,15 @@ export const MALHA_12_PONTOS_CATALOG_META = {
   perguntaEstruturante: 'O que sustenta isso?',
   funcao: 'Mapear as coordenadas causais que sustentam a continuidade e permitem a transformação de uma configuração.',
   advertencia: 'Não representa doze etapas psicológicas, doze fases cronológicas ou uma escala de desenvolvimento pessoal.',
-  versaoMatriz: 'ECOSSISTEMA_N.O.V.A.__matriz__3742a5b2.pdf',
-  matrizPdfPath: '/assets/aistudio/ECOSSISTEMA_N.O.V.A.__matriz__3742a5b2.pdf',
+  versaoMatriz: 'ECOSSISTEMA_N.O.V.A.__matriz__31c97da4.pdf',
+  matrizPdfPath: '/assets/aistudio/ECOSSISTEMA_N.O.V.A.__matriz__31c97da4.pdf',
   matrizPaginas: 23,
   matrizSecao: '§10.5 (p. 17 prancha dos 12 selos · pp. 18–19 definições) e §9.2 (pp. 10–11)',
   fontesOficiais: [
     {
       tipo: 'documento_matriz',
       titulo: 'ECOSSISTEMA N.O.V.A. (matriz) — 23 páginas (com 3 Selos das Lentes Gravitacionais e 12 Selos da Malha)',
-      referencia: '/assets/aistudio/ECOSSISTEMA_N.O.V.A.__matriz__3742a5b2.pdf',
+      referencia: '/assets/aistudio/ECOSSISTEMA_N.O.V.A.__matriz__31c97da4.pdf',
       escopo: 'Fonte canônica dos 3 selos das Lentes Gravitacionais Informacionais (p. 4), 8 Marchas (p. 4), identidade λ/λ′ (pp. 10–11), 5 estruturas operacionais (p. 14), prancha visual dos 12 selos (p. 17) e definições da Malha (pp. 18–19).'
     },
     {
@@ -1251,7 +1251,7 @@ export const MALHA_12_PONTOS_CATALOG_META = {
     {
       tipo: 'guia_ecossistema',
       titulo: 'Guia do Ecossistema / Guia de Leitura Operacional',
-      referencia: '/assets/aistudio/ECOSSISTEMA_N.O.V.A.__matriz__3742a5b2.pdf',
+      referencia: '/assets/aistudio/ECOSSISTEMA_N.O.V.A.__matriz__31c97da4.pdf',
       escopo: 'Navegação, proposições fundamentais e encaminhamentos de leitura pública.'
     },
     {
@@ -1267,7 +1267,7 @@ export const MALHA_12_PONTOS_CATALOG_META = {
   individualSealsCountAvailable: 12,
   versaoVisual: MALHA_12_SELO_VISUAL_VERSION,
   notaVisual:
-    'Os 3 selos das Lentes Gravitacionais Informacionais (prancha 3×1, p. 4, 2048×683 sem perdas → 682×682 PNG individuais), os 5 selos das estruturas operacionais (p. 14) e os 12 selos individuais da Malha dos 12 Pontos (prancha 4×3, p. 17, 2048×1536 sem perdas) foram extraídos diretamente de ECOSSISTEMA_N.O.V.A.__matriz__3742a5b2.pdf preservando cores, proporções e legendas originais. As definições operacionais vêm do texto canônico §10.5 (pp. 18–19), mantendo registrada pequena variação literal de legenda observada em r_previo.',
+    'Os 3 selos das Lentes Gravitacionais Informacionais (prancha 3×1, p. 4, 2048×683 sem perdas → 682×682 PNG individuais), os 5 selos das estruturas operacionais (p. 14) e os 12 selos individuais da Malha dos 12 Pontos (prancha 4×3, p. 17, 2048×1536 sem perdas) foram extraídos diretamente de ECOSSISTEMA_N.O.V.A.__matriz__31c97da4.pdf preservando cores, proporções e legendas originais. As definições operacionais vêm do texto canônico §10.5 (pp. 18–19), mantendo registrada pequena variação literal de legenda observada em r_previo.',
   identidadeLambda: {
     regra: 'λ inicial e λ′ são notações referentes à mesma grandeza λ/λ′ na formulação da Matriz (§9.2).',
     proibicao: 'Nunca interpretar λ inicial e λ′ como duas grandezas independentes ou parâmetros necessariamente distintos, nem confundi-los com os valores normalizados dos 8 Motores das Marchas (0,49 a 3,45).',

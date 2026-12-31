@@ -819,13 +819,13 @@ describe("Sophira Beta — Resiliencia, Telemetria Limpa e Coerencia Externa vs 
     const indexHtml = fs.readFileSync(path.join(root, "index.html"), "utf-8");
     const calcSrc = fs.readFileSync(path.join(root, "src/components/CalculadoraCAC.tsx"), "utf-8");
 
-    assert.equal(GUIA_PUBLICO_PDF_PATH, "/assets/aistudio/ECOSSISTEMA_N.O.V.A.__matriz__3742a5b2.pdf");
+    assert.equal(GUIA_PUBLICO_PDF_PATH, "/assets/aistudio/ECOSSISTEMA_N.O.V.A.__matriz__31c97da4.pdf");
     assert.equal(NOVA_MATRIZ_PDF_PATH, GUIA_PUBLICO_PDF_PATH);
     assert.ok(fs.existsSync(path.join(root, "public", GUIA_PUBLICO_PDF_PATH.slice(1))));
     assert.doesNotMatch(serverSrc, /ECOSSISTEMA_N\.O\.V\.A\._5be72571\.pdf|ECOSSISTEMA_N\.O\.V\.A\.__matriz__4cb57a96\.pdf|ECOSSISTEMA_N\.O\.V\.A\.__matriz__9782da74\.pdf|ECOSSISTEMA_N\.O\.V\.A\.__matriz__40feae49\.pdf|ECOSSISTEMA_N\.O\.V\.A\.__matriz__570749e1\.pdf/);
     assert.doesNotMatch(indexHtml, /ECOSSISTEMA_N\.O\.V\.A\._5be72571\.pdf|ECOSSISTEMA_N\.O\.V\.A\.__matriz__4cb57a96\.pdf|ECOSSISTEMA_N\.O\.V\.A\.__matriz__9782da74\.pdf|ECOSSISTEMA_N\.O\.V\.A\.__matriz__40feae49\.pdf|ECOSSISTEMA_N\.O\.V\.A\.__matriz__570749e1\.pdf/);
-    assert.match(serverSrc, /ECOSSISTEMA_N\.O\.V\.A\.__matriz__3742a5b2\.pdf/);
-    assert.match(indexHtml, /ECOSSISTEMA_N\.O\.V\.A\.__matriz__3742a5b2\.pdf/);
+    assert.match(serverSrc, /ECOSSISTEMA_N\.O\.V\.A\.__matriz__31c97da4\.pdf/);
+    assert.match(indexHtml, /ECOSSISTEMA_N\.O\.V\.A\.__matriz__31c97da4\.pdf/);
     assert.match(indexHtml, /\/assets\/branding\/sophira_beta_logo\.jpg/);
 
     assert.deepEqual(
@@ -861,7 +861,7 @@ describe("Sophira Beta — Resiliencia, Telemetria Limpa e Coerencia Externa vs 
     assert.doesNotMatch(calcSrc, /rounded-full/);
   });
 
-  it("sincroniza os 3 selos oficiais das Lentes Gravitacionais Informacionais e os 12 Pontos da Malha da Matriz 3742a5b2", async () => {
+  it("sincroniza os 3 selos oficiais das Lentes Gravitacionais Informacionais e os 12 Pontos da Malha da Matriz 31c97da4", async () => {
     const {
       LENTES_GRAVITACIONAIS_INFO,
       PONTOS_ACOPLAMENTO_BASE,
@@ -884,7 +884,7 @@ describe("Sophira Beta — Resiliencia, Telemetria Limpa e Coerencia Externa vs 
     }
 
     assert.equal(PONTOS_ACOPLAMENTO_BASE.length, 12);
-    assert.equal(MALHA_12_PONTOS_CATALOG_META.versaoMatriz, "ECOSSISTEMA_N.O.V.A.__matriz__3742a5b2.pdf");
+    assert.equal(MALHA_12_PONTOS_CATALOG_META.versaoMatriz, "ECOSSISTEMA_N.O.V.A.__matriz__31c97da4.pdf");
     assert.equal(MALHA_12_PONTOS_CATALOG_META.matrizPaginas, 23);
     assert.equal(PONTOS_ACOPLAMENTO_BASE.find((p) => p.point_id === "p_projecao")?.descricao, "Projeção, tentativa (impulso).");
     assert.equal(MALHA_12_PONTOS_CATALOG_META.individualSealsStatus, "official");
@@ -921,7 +921,7 @@ describe("Sophira Beta — Resiliencia, Telemetria Limpa e Coerencia Externa vs 
     }
 
     const manifest = getAiDiscoveryManifest("https://ecossistema-n-o-v-a.ai.studio");
-    assert.equal(manifest.canonicalSources.versaoMatriz, "ECOSSISTEMA_N.O.V.A.__matriz__3742a5b2.pdf");
+    assert.equal(manifest.canonicalSources.versaoMatriz, "ECOSSISTEMA_N.O.V.A.__matriz__31c97da4.pdf");
     assert.equal(manifest.canonicalSources.matrizPaginas, 23);
     assert.deepEqual(Object.keys(manifest.brandAssets.lentesSeals), ["prometheus", "cmr", "tres_corpos"]);
     assert.equal(

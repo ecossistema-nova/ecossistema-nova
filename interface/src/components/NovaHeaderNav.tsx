@@ -452,7 +452,7 @@ export const NovaHeaderNav: React.FC<NovaHeaderNavProps> = ({
           label: "Abrir PDF Original do Documento Matriz",
           description: "ECOSSISTEMA N.O.V.A. (matriz) · 23 páginas na íntegra",
           icon: ExternalLink,
-          href: "/assets/aistudio/ECOSSISTEMA_N.O.V.A.__matriz__3742a5b2.pdf",
+          href: "/assets/aistudio/ECOSSISTEMA_N.O.V.A.__matriz__31c97da4.pdf",
         },
         {
           id: "nav-btn-doi",

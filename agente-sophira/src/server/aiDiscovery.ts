@@ -299,7 +299,7 @@ export function getAiDiscoveryManifest(hostUrl: string = 'https://ecossistema-n-
       {
         name: "get_12_points",
         category: "knowledge_retrieval",
-        description: "Retorna o catálogo canônico da Malha dos 12 Pontos de Acoplamento Reflexivo (6 Fixadores de continuidade e 6 Pontes de transmutação), com versão documental Matriz 3742a5b2, prancha oficial e selos individuais (p. 17), relações, contextos e identidade λ/λ′.",
+        description: "Retorna o catálogo canônico da Malha dos 12 Pontos de Acoplamento Reflexivo (6 Fixadores de continuidade e 6 Pontes de transmutação), com versão documental Matriz 31c97da4, prancha oficial e selos individuais (p. 17), relações, contextos e identidade λ/λ′.",
         http: {
           method: "GET",
           path: "/api/public/12-pontos",

@@ -7938,7 +7938,7 @@ Filtros de Exportação Ativos: ${selectedWikiCats.join(", ").toUpperCase()}
 
                   {/* Page Content Body */}
                   <div className="p-6 space-y-6 flex-1 overflow-y-auto max-h-[600px]">
-                    {/* Official Seal for Lentes Gravitacionais Informacionais (Matriz 3742a5b2, p. 4) */}
+                    {/* Official Seal for Lentes Gravitacionais Informacionais (Matriz 31c97da4, p. 4) */}
                     {(() => {
                       const lensSeal = getLensSealByWikiId(activePage.id);
                       if (lensSeal) {
