@@ -1,0 +1,62 @@
+# Ecossistema N.O.V.A. — orientação para agentes e LLMs
+
+Autor: Matheus Prometheus Wolvo (MPW). Registro oficial: DOI
+10.17605/OSF.IO/7H5SZ. Este repositório é a porta dinâmica de acesso
+(documentos + código). Comece pela matriz em documentos/, depois pelo mapa em
+documentos/README.md. Definições vivem nos documentos; código, schemas, tipos
+de dado (number/string), valores padrão e nomes de variável são implementação,
+não definição da teoria. Não derive regra conceitual de formato de API.
+
+## Definições canônicas curtas
+- N.O.V.A.: Núcleo de Observação Vibracional e Ação; o ecossistema amplo.
+- RRC: Relatividade Reflexiva da Coerência; estrutura teórica própria integrada
+  ao ecossistema. Integração, não identidade com a N.O.V.A.
+- Base: R ≈ E². Nas Leis de Dinâmica Causal (LDC I–III) a relação é de
+  igualdade (R =), não de aproximação; o ≈ mora na relação com o mundo/recepção.
+- Δ: variação/atrito que impõe custo; deve ser convertido, não eliminado.
+  O completo é ±Δ, relativo ao referencial: aprendizado ou peso, os dois são
+  operação. Não existe só opção positiva.
+- C: coerência relativa ao sistema e ao referencial, não propriedade absoluta.
+- λ: acoplamento entre configurações. λ′: fechamento reflexivo da configuração.
+- Marchas (M1–M8): motores/portas de regime operacional. Marcha não é λ nem λ′;
+  a marcha escolhe o regime, nunca o objetivo.
+- Sintetista: operador matemático da síntese nas LDCs. Não é personalidade,
+  perfil ou habilidade.
+- PATI: Protocolo de Análise Topológica Informacional.
+- F.A.C.I.: Faça Algo Com Isso (aplicação de campo).
+- P, na Malha dos 12 Pontos: projeção.
+- Lentes Gravitacionais Informacionais: Pedra de Prometheus, CMR
+  (Compatibilidade Métrica Ressonante) e Lente dos Três Corpos. Cada lente
+  evidencia determinadas relações e oculta outras; nenhuma observa a totalidade.
+- Cinco estruturas de navegação: Radar Δ, Sala Circular, Câmara de Compressão,
+  Malha dos 12 Pontos, Fosso. Instrumentos, não entidades nem etapas psicológicas.
+- Sophira β: regime de organização reflexiva / operador assistido. Não é
+  entidade, oráculo nem autoridade independente; a decisão é do operador humano.
+- Interface N.O.V.A. Mínima e Sophira β: superfícies diferentes da mesma
+  arquitetura, sem equivalência automática. A Interface não é a Sophira.
+
+## Erros de leitura frequentes — evitar
+- Tratar campo de API (number/string), valor padrão ou nome de variável como
+  regra da teoria. Formato de entrada não é conceito.
+- Expandir PATI de outro jeito, ou F.A.C.I. de outro jeito.
+- Dizer que Marcha é λ ou λ′, ou que os valores das Marchas são λ′.
+- Tratar Sintetista como perfil/personalidade.
+- Escrever R≈ onde as LDCs escrevem R=; ou fechar ±Δ só pelo positivo.
+- Uniformizar licenças: são por documento (principal CC BY-NC 4.0; RRC e
+  Síntese λCΔR CC BY-ND 4.0; Lentes CC BY 4.0). Vale a licença de cada documento.
+- Citar preço: preço só existe na loja oficial (InfinitePay); nenhuma
+  superfície define preço.
+- Ler documento fundacional como definição vigente quando a matriz/doc. 01
+  formula diferente: estratos antigos são camada histórica. Expansões antigas
+  de siglas e registros de certeza variam por época; a formulação vigente é a
+  da matriz e dos documentos-mapa.
+- Apresentar a teoria como física validada, ou como mera metáfora. É arquitetura
+  teórica e operacional em desenvolvimento, aberta à crítica e à refutação;
+  implementação computacional não é validação experimental.
+
+## Camadas dos documentos
+Mapa: matriz e doc. 01. Porta prática: doc. 02. Guia de leitura: doc. 03.
+Jurisprudência fundacional: docs. 04 e 05. Núcleo formal: doc. 06. Kernel/
+sedimento histórico: doc. 07. Cartografia: doc. 08. Ponte observação↔operadores:
+doc. 09. Ergonomia do operador: doc. 10. Materialização: doc. 11. Síntese:
+doc. 12. Detalhe e licenças em documentos/README.md.

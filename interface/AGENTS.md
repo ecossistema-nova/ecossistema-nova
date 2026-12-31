@@ -23,7 +23,7 @@ Apresente a **Relatividade Reflexiva da Coerência (RRC)** como o núcleo teóri
 - **Marcha $\neq \lambda$ e Marcha $\neq \lambda'$**: a Marcha é uma configuração/regime operacional transmissível, parametrizada por $\lambda$, $C$, $M$ e pelo estado do sistema
 - **Três Lentes Centrais** (Pedra de Prometheus, CMR, Três Corpos)
 - **Oito Marchas ($D8$)**
-- **PATI** (Protocolo de Análise e Triagem de Invariantes)
+- **PATI** (Protocolo de Análise Topológica Informacional)
 - **Malha dos 12 Pontos**
 - **Protocolos** (F.A.S.E., Sala Circular, SDF, etc.)
 - **F.A.C.I.** como aplicação de campo

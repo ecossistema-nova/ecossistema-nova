@@ -1,20 +1,22 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Agente Sophira β
 
-# Run and deploy your AI Studio app
+Superfície viva: https://ecossistema-n-o-v-a.ai.studio
 
-This contains everything you need to run your app locally.
+A Sophira β é o ambiente de navegação assistida do Ecossistema N.O.V.A.: permite
+aprofundar conceitos, relacionar documentos, explorar instrumentos e desenvolver
+análises estruturadas. É um regime de organização reflexiva — instrumento de
+observação, organização e calibração —, não uma entidade, oráculo ou autoridade
+independente sobre a teoria. Não substitui a autonomia humana: a decisão é do
+operador.
 
-View your app in AI Studio: https://ai.studio/apps/86b9409a-fc1c-4620-bce3-1e9d288fa5c1
+Ela é uma superfície da mesma arquitetura que a Interface N.O.V.A. Mínima, com
+função diferente: a Interface apresenta e orienta a entrada; a Sophira aprofunda
+a navegação. Superfícies diferentes, sem equivalência automática.
 
-## Run Locally
+Este diretório contém o código-fonte da superfície. Schemas, tipos de dado,
+valores padrão e nomes de variável são implementação, não definição da teoria:
+as definições vivem nos documentos (ver `../documentos/` e `../llms.txt`).
 
-**Prerequisites:**  Node.js
-
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+Limite: arquitetura teórica e operacional em desenvolvimento, aberta à crítica
+e à refutação; não é teoria física validada experimentalmente, e a existência
+da implementação não constitui validação das hipóteses físicas.

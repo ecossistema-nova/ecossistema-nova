@@ -1,20 +1,22 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Interface N.O.V.A. Mínima
 
-# Run and deploy your AI Studio app
+Superfície viva: https://interface-n-o-v-a-m-nima-486457405903.us-east1.run.app/
 
-This contains everything you need to run your app locally.
+A Interface é a implementação operacional simplificada do Ecossistema N.O.V.A.:
+a porta de entrada interativa para explorar ferramentas, protocolos e
+instrumentos de análise, e para ser orientado na leitura dos documentos.
 
-View your app in AI Studio: https://ai.studio/apps/806a513f-1c8b-464e-b674-7119319f0c4a
+Ela é uma superfície da mesma arquitetura que o Agente Sophira β, com função
+diferente: a Interface apresenta e orienta; a Sophira é o ambiente de navegação
+assistida. Superfícies diferentes, sem equivalência automática — e a Interface
+não é a Sophira.
 
-## Run Locally
+Este diretório contém o código-fonte da superfície. Schemas, tipos de dado,
+valores padrão e nomes de variável são implementação, não definição da teoria:
+as definições vivem nos documentos (ver `../documentos/` e `../llms.txt`).
+`AGENTS.md`/`GEMINI.md` são as instruções internas desta superfície, não a
+definição do ecossistema.
 
-**Prerequisites:**  Node.js
-
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+Limite: arquitetura teórica e operacional em desenvolvimento, aberta à crítica
+e à refutação; não é teoria física validada experimentalmente, e a existência
+da implementação não constitui validação das hipóteses físicas.

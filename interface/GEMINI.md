@@ -21,7 +21,7 @@ Ser a porta de entrada do ecossistema N.O.V.A.:
   - Marcha $\neq \lambda$ e Marcha $\neq \lambda'$: a Marcha é uma configuração/regime operacional transmissível, parametrizada por $\lambda$, $C$, $M$ e pelo estado do sistema
   - Três Lentes Centrais (Pedra de Prometheus, CMR, Três Corpos)
   - Oito Marchas ($D8$)
-  - PATI (Protocolo de Análise e Triagem de Invariantes)
+  - PATI (Protocolo de Análise Topológica Informacional)
   - Malha dos 12 Pontos
   - Protocolos de Campo (F.A.S.E., Sala Circular, Sincronizador SDF)
   - F.A.C.I. como aplicação
