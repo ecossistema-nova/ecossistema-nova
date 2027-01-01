@@ -1786,7 +1786,7 @@ Documento 02: Protocolo de Saída N.O.V.A. — Define limites operacionais de in
     lower.includes("matheus p. wolvo") ||
     lower.includes("matheus p wolvo") ||
     lower.includes("matheus wolvo") ||
-    lower.includes("matheus a. g. d. silva") ||
+    lower.includes("matheus alexandre g. d. silva") ||
     lower.includes("matheus alexandre") ||
     lower.includes("m. a. g. d. silva") ||
     lower.includes("autor da teoria") ||
@@ -1795,7 +1795,7 @@ Documento 02: Protocolo de Saída N.O.V.A. — Define limites operacionais de in
     lower.includes("redes do criador") ||
     lower.includes("quem desenvolveu")
   ) {
-    return `**MATHEUS P. WOLVO (MATHEUS A. G. D. SILVA) — CRIADOR DO ECOSSISTEMA N.O.V.A.**
+    return `**MATHEUS P. WOLVO (MATHEUS ALEXANDRE G. D. SILVA) — CRIADOR DO ECOSSISTEMA N.O.V.A.**
 
 **Matheus P. Wolvo (Matheus Alexandre G. D. Silva)** é o criador do Núcleo de Observação Vibracional e Ação (N.O.V.A.) e o autor da formalização da **Relatividade Reflexiva da Coerência (RRC — base R ≈ E² = m²c⁴, com momentos dinâmicos de R → E²)**.
 
