@@ -8059,7 +8059,7 @@ Filtros de Exportação Ativos: ${selectedWikiCats.join(", ").toUpperCase()}
                     {/* Equations info for DOI Layer / Camada 3 */}
                     {wikiLayer === "camada3" && (
                       <div className="bg-slate-950/45 border border-nova-border rounded p-4 font-mono text-[9px] text-slate-500 flex items-center justify-between gap-4 mt-6">
-                        <span>ESTRUTURAS MATEMÁTICAS UNIFICADAS REGISTRADAS SOB CÓDIGO DOI: {DOI_CANONICO} — CRIADOR: MATHEUS ALEXANDRE GOMES DUTRA DA SILVA / MATHEUS P. WOLVO</span>
+                        <span>ESTRUTURAS MATEMÁTICAS UNIFICADAS REGISTRADAS SOB CÓDIGO DOI: {DOI_CANONICO} — CRIADOR: MATHEUS ALEXANDRE G. D. SILVA / MATHEUS P. WOLVO</span>
                         <HelpCircle className="w-4 h-4 text-slate-500 animate-pulse shrink-0" />
                       </div>
                     )}
@@ -11054,7 +11054,7 @@ Filtros de Exportação Ativos: ${selectedWikiCats.join(", ").toUpperCase()}
               {/* Footer Panel */}
               <div className="p-4 bg-slate-950 border-t border-nova-border shrink-0 flex flex-col sm:flex-row items-center justify-between gap-3 text-center sm:text-left select-none">
                 <span className="text-[9px] font-mono text-slate-500 uppercase">
-                  UNIFICAÇÃO DO ECOSSISTEMA N.O.V.A. © MATHEUS ALEXANDRE G. D. DA SILVA / MATHEUS P. WOLVO
+                  UNIFICAÇÃO DO ECOSSISTEMA N.O.V.A. © MATHEUS ALEXANDRE G. D. SILVA / MATHEUS P. WOLVO
                 </span>
                 <button
                   type="button"
